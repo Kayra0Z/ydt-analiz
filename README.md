@@ -1,29 +1,25 @@
 # İngilizce YDT Rehberi ve Soru Analizi (2018–2026)
 
-İngilizce YDT’de 80 soru için 120 dakikanız var. 2018’den 2026’ya kadar yapılan dokuz sınavda hangi soru türünden kaç tane sorulduğu hiç değişmedi. Yalnız, aynı 80 soruya epey daha fazla İngilizce sığmış.
+İngilizce YDT, Yükseköğretim Kurumları Sınavı’nın (YKS) 80 soruluk ve 120 dakikalık yabancı dil oturumudur. Bu çalışma, 2018–2026 arasında yapılan 9 İngilizce YDT’yi (720 soru) ve karşılaştırma için 19 İngilizce YDS’yi (1.520 soru) kapsar.
 
-2021 ve 2025’in okuma bölümlerini yan yana koyunca beş parçada **41 kelime** fark var. Seçeneklerde **498**.
+Dokuz YDT’nin tamamında soru türlerinin sayısı ve sırası sabit kaldı. Buna karşılık 2024–2026 kitapçıklarında 2018–2023 ortalamasına göre sınav başına yaklaşık **1.190 İngilizce kelime daha** yer alıyor (%16 artış). Bu artışın **787 kelimesi (%66,1)** seçeneklerden geliyor; kitapçıklardaki toplam İngilizce kelimenin **%57,2’si** ise 43. sorudan sonra bulunuyor.
+
+Tüm tablolar CC BY 4.0 lisansıyla ücretsizdir: [10 sayfalık Excel dosyası](ydt-analiz-2018-2026.xlsx) ve [17 CSV tablosu](data/README.md).
+
+- **Sınav incelemesi:** [Uzayan seçenekler](#90-saniye-80-soru-ve-giderek-uzayan-seçenekler), [Okumadan sonra kalan metin](#okuma-bölümü-43-soruda-bitiyor-peki-metnin-kalanı), [Kelime tekrarları](#çıkmış-kelimeler-tekrar-geliyor-mu), [YDT ve YDS karşılaştırması](#ydtye-hazırlanırken-yds-çözmeli-misiniz)
+- **Soru yapısı ve örnekler:** [1’den 80’e soru dağılımı](#1den-80e-soru-dağılımı), [Soru soru YDT](#soru-soru-ydt), [Deneme analizi ve çalışma notları](#deneme-analizi-ve-çalışma-notları), [Öğretmenler için](#öğretmenler-için)
+- **Temel bilgiler ve veri:** [Başvuru, puan hesabı ve tercihler](#başvuru-puan-hesabı-ve-tercihler), [Veriler, yöntem ve kaynaklar](#veriler-yöntem-ve-kaynaklar)
+
+## 90 saniye, 80 soru ve giderek uzayan seçenekler
+
+120 dakikayı 80’e bölerseniz soru başına 90 saniye düşüyor. [Kitapçık başına ortalama İngilizce kelime sayısı](data/yillik_kelime_sayilari.csv) 2018–2023’te **7.433** iken 2024–2026’da **8.623** oldu. Yaklaşık 1.190 kelimelik artışın (%16) **787 kelimesi, yani %66,1’i** seçeneklerden geliyor. Kelime sayısı tek başına bir sorunun ne kadar zor olduğunu ya da kaç saniyede çözüldüğünü göstermiyor.
+
+2021 ve 2025’in okuma bölümleri bu farkı doğrudan gösteriyor. Beş okuma parçasının toplamında **41 kelime** fark varken, bu parçaların 75 seçeneğinde fark **498 kelime** (soru başına ortalama 33 kelime daha fazla).
 
 | Okuma bölümündeki kelime sayısı | 2021 | 2025 | Fark |
 | --- | ---: | ---: | ---: |
 | Beş okuma parçası | 935 | 976 | +41 |
 | Bu parçaların 75 seçeneği | 618 | 1.116 | **+498** |
-
-2024–2026 YDT’lerinde 2018–2023 ortalamasına göre kitapçık başına yaklaşık **1.190 İngilizce kelime daha** saydım. Bunun **787 kelimesi** seçeneklerde.
-
-**9 İngilizce YDT · 720 soru** — Karşılaştırma için **19 İngilizce YDS · 1.520 soru**
-
-[10 sayfalık Excel dosyası](ydt-analiz-2018-2026.xlsx) · [17 CSV tablosu](data/README.md) · Ücretsiz, CC BY 4.0
-
-- **Sınava yeni başlıyorsanız** → [Başvuru, puan hesabı ve tercihler](#başvuru-puan-hesabı-ve-tercihler) · [Soru dağılımı](#1den-80e-soru-dağılımı)
-- **Soru soru örnekler** → [Kelime sorularından son paragrafa](#soru-soru-ydt)
-- **Öğretmenler ve veriler** → [Sınıf etkinlikleri](#öğretmenler-için) · [Veriler, yöntem ve kaynaklar](#veriler-yöntem-ve-kaynaklar)
-
-## 90 saniye, 80 soru ve giderek uzayan seçenekler
-
-120 dakikayı 80’e bölerseniz soru başına 90 saniye düşüyor. Yukarıdaki 498 kelimeyi de 15 okuma sorusuna bölün. 2025’te her sorunun altında 2021’e göre ortalama 33 kelime daha var.
-
-[Kitapçık başına ortalama İngilizce kelime sayısı](data/yillik_kelime_sayilari.csv) 2018–2023’te **7.433** iken 2024–2026’da **8.623** oldu. Yaklaşık 1.190 kelimelik artışın (%16) **787 kelimesi, yani %66,1’i** seçeneklerden geliyor. Kelime sayısı tek başına bir sorunun ne kadar zor olduğunu ya da kaç saniyede çözüldüğünü göstermiyor.
 
 ![2024–2026 YDT’lerinde kitapçık başına yaklaşık 1.190 kelimelik artışın %66,1’i seçeneklerden geliyor.](charts/01-kitapcik-uzunlugu.png)
 
@@ -55,8 +51,8 @@ Okumadaki artışı 15 soruya, diyalogdaki artışı 5 soruya bölünce sıralam
 | Sorular | Soruların payı | İngilizce metnin payı | 9 yılda İngilizce kelime |
 | --- | ---: | ---: | ---: |
 | 1–28 | %35,0 | %17,6 | 12.376 |
-| 29–43 · Okuma | %18,8 | %25,2 | 17.780 |
-| 44–63 · Diyalogdan paragraf tamamlamaya | %25,0 | **%38,6** | 27.184 |
+| 29–43 (Okuma) | %18,8 | %25,2 | 17.780 |
+| 44–63 (Diyalogdan paragraf tamamlamaya) | %25,0 | **%38,6** | 27.184 |
 | 64–80 | %21,3 | %18,6 | 13.128 |
 
 44–63 arasında soruların dörtte biri, İngilizce kelimelerin üçte birinden fazlası var. Bu iki haritadan ideal bir süre dağılımı çıkmıyor. Örneğin çeviride Türkçe cümleleri de okuyorsunuz ama o kelimeler tabloda yok.
@@ -134,7 +130,7 @@ Beşinci soruda bir öbek fiil arıyorsunuz. *Put off a meeting* bir toplantıy�
 
 Peki 14. sorudaki ikili bağlaçlarda da öyle mi? 9 YDT’nin 6’sında ve 19 YDS’nin 6’sında ikinci sütunda aynı ifade iki kez geçti. İkinci boşluktan emin olsanız da elinizde iki seçenek kalabiliyor.
 
-#### Yağmur yağıyor, maç devam ediyor
+#### Zıtlık bağlaçları ve cümle yapısı
 
 Cloze testiyle birlikte 9 YDT’de 36 bağlaç sorusu çıktı. Doğru cevapların **17’si zıtlık**, **9’u ikili bağlaç**, **5’i sebep–sonuç** grubunda.
 
@@ -187,7 +183,7 @@ Beş boşluk, tek metin. [En kısa metin 2021’de 105, en uzunu 2025’te 217 k
 
 > *The island has no airport. _____, most visitors arrive by ferry.*
 
-İkinci cümleyi tek başına okursanız başına *However* da gelir, *Therefore* da. İlk cümleyi de okuyunca *However* biraz tuhaf kaçıyor. Adada havaalanı yokken insanların feribotla gelmesine niye şaşıralım? Buraya *Therefore* uyuyor.
+İkinci cümleyi tek başına okursanız başına *However* da gelir, *Therefore* da. İlk cümleyle birlikte bakıldığında, adada havaalanı olmaması ziyaretçilerin çoğunun feribotla gelmesinin doğrudan nedenidir. Bu nedenle *Therefore* uygundur.
 
 ### 21–28. sorular: Cümle tamamlama
 
@@ -198,7 +194,7 @@ Beş boşluk, tek metin. [En kısa metin 2021’de 105, en uzunu 2025’te 217 k
 1. *the number of students visiting it in the evenings remained the same.*
 2. *the staff posted the new hours on the library website.*
 
-Kütüphanenin yeni saatlerini internet sitesinde duyurması gayet doğal. Peki daha uzun süre açık kalmasına **rağmen** saatlerini duyurması neden şaşırtıcı olsun? İlk seçenekteyse kütüphane daha uzun süre açık ama akşamları gelen öğrenci sayısı hâlâ aynı.
+Kütüphanenin yeni saatlerini internet sitesinde duyurması olağan bir durumdur; daha uzun süre açık kalmasına **rağmen** saatlerin duyurulması bir zıtlık kurmaz. İlk seçenekteyse kütüphane daha uzun süre açık kaldığı hâlde akşam gelen öğrenci sayısı aynı kalıyor.
 
 ### 29–43. sorular: Okuma parçaları
 
@@ -235,11 +231,11 @@ Parçada ilk cümleyi okudunuz, seçeneklerde ikincisini gördünüz. Yuva aynı
 <details>
 <summary>45 parçanın tamamı hangi konulardaydı?</summary>
 
-Şu üç parçada bir deneme yapın. Parçayı okumaya ve altındaki üç soruyu cevaplamaya ayırdığınız süreleri ayrı ayrı tutun.
+Farklı parça-seçenek dengelerini görmek için üç örnek set:
 
-- **2021, 29–31 · Louvre’da tablo hırsızlığı.** Parça 186, seçenekler toplam 83 kelime. Seçeneklere geçmeden önce parçayı bir cümleyle özetleyin.
-- **2024, 38–40 · Tarih öncesinde kadın avcılar.** Parça 203, seçenekler 307 kelime. Louvre’a göre parça yalnızca 17 kelime uzadı, seçenekler 224. Birbirine yakın bulduğunuz iki seçeneğin nerede ayrıldığını işaretleyin.
-- **2025, 29–31 · Veba ve genetik miras.** Parça 230, seçenekler 255 kelime. En uzun parça bu. Üç soruyu cevaplarken de en çok vakti burada mı harcadınız?
+- **2021, 29–31 (Louvre’da tablo hırsızlığı):** Parça 186, seçenekler toplam 83 kelime. Parça uzunluğuna göre seçeneklerin oldukça kısa olduğu bir set.
+- **2024, 38–40 (Tarih öncesinde kadın avcılar):** Parça 203, seçenekler 307 kelime. 2021’deki örneğe göre parça yalnızca 17 kelime daha uzun, ancak seçenekler 224 kelime daha fazla.
+- **2025, 29–31 (Veba ve genetik miras):** Parça 230, seçenekler 255 kelime. Dokuz yılın en uzun parçası; seçenekler de parça kadar yoğun.
 
 Konu başlıklarını parçaları kolayca bulmanız için yazdım. Toplama her parçayı bir kez, altındaki üç soru kökünü ve 15 seçeneği kattım.
 
@@ -303,7 +299,7 @@ Konu başlıklarını parçaları kolayca bulmanız için yazdım. Toplama her p
 >
 > **Ece** — Good idea. We won’t have to look for a parking space.
 
-*Let’s drive there* Ece’nin sorusuna cevap olurdu. Ama o zaman Ece niye park yeri aramayacaklarına seviniyor? *How about taking the metro?* iki repliğe de uyuyor. Taksi de olurdu. Ece’nin son sözünden hangi araca bineceklerini kesin olarak çıkaramıyoruz.
+*Let’s drive there* Ece’nin sorusuna cevap olurdu; ancak bu cevap, Ece’nin park yeri aramayacaklarına dair sonraki cümlesiyle çelişir. *How about taking the metro?* iki repliğe de uyuyor. Taksi de uyabilirdi; Ece’nin son sözünden hangi araca bineceklerini kesin olarak çıkaramıyoruz.
 
 [45 diyaloğun 43’ünde](data/bolum_ic_yapilari.csv) boşluktan sonra en az bir replik daha vardı. 2024–2026’daki **15 sorunun 15’inde de** dil modeli en az bir yanlış seçeneği “sonraki replikle uyuşmuyor” diye işaretledi. [60 yanlış seçeneğin 31’i](data/celdirici_ozet_2024_2026.csv) bu etiketi aldı. Öğrencilerin bu seçenekleri ne sıklıkla işaretlediğini bilmiyoruz.
 
@@ -333,7 +329,7 @@ Müzenin onarımı pazartesi bitmiş, müze cuma açılmış olsun. Yukarıdaki 
 
 Arkadaşınız sizi cumartesi kahve içmeye çağırdı. Bu kibar cevapta ne eksik? Soruda daveti nazikçe geri çevirip başka bir gün önermeniz isteniyor.
 
-Arkadaşınız cumartesi gelemeyeceğinizi anladı. Peki ajandasında hangi günü boş bıraksın?
+Arkadaşınız cumartesi gelemeyeceğinizi anlar, ancak başka bir gün önerisi eksik kalır.
 
 > *Thanks for asking, but I can’t make it on Saturday. How about Sunday afternoon?*
 
@@ -343,7 +339,7 @@ Arkadaşınız cumartesi gelemeyeceğinizi anladı. Peki ajandasında hangi gün
 
 > *For years, the town had just one public library. _____ These two new branches now serve more than 3,000 readers a month.*
 
-Boşluğa kütüphanenin geçen yıl genişletildiğini yazdınız diyelim. İyi de *these two new branches* nereden çıktı?
+Boşluğa yalnızca kütüphanenin geçen yıl genişletildiğini yazarsanız, sonraki cümledeki *these two new branches* ifadesinin metinde bir karşılığı kalmaz.
 
 > *Last year, the library opened one branch near the station and another by the river.*
 
@@ -467,7 +463,7 @@ Bu hesapta okuma parçalarını ASCII ile saydım. 2022–2026 için toplam 4.58
 
 2024–2026 YDT’lerindeki 45 okuma sorusunda hep en uzun seçeneği işaretleseydiniz ne olurdu? Eşitliklerde puanı paylaştırınca sonuç **9/45**. Beş seçenekten birini rastgele seçmenin beklenen puanı da tam 9.
 
-Sizce dokuz yılın ortalamasında hangisi önde? En uzun seçenek mi, en kısa seçenek mi, parçayla en çok kelimesi ortak olan mı?
+Dokuz yılın ortalamasında en uzun seçenek, en kısa seçenek ve ortak kelime kurallarının sonuçları aşağıda.
 
 <details>
 <summary>En uzun seçeneği işaretleseydiniz ne olurdu?</summary>
@@ -521,13 +517,13 @@ En uzun seçeneğin puanı dokuz yılın beşinde 3’ün üstünde, birinde tam
 
 Model sekiz bölümden aldığım 140 yanlış seçeneği ikinci kez sınıflandırdı. Aynı ana etiketi alanların oranı **125/140 = %89,3**. Son sütun her bölümde yeniden kontrol edilen tüm etiketleri kapsıyor. Bu oran iki değerlendirme arasındaki uyumu gösteriyor. Etiketlerin yüzde kaçının doğru olduğunu buradan bilemeyiz.
 
-[Sekiz bölümün özeti](data/celdirici_ozet_2024_2026.csv) · [Tüm etiketlerin yıllık dağılımı](data/celdirici_dagilimi_2024_2026.csv) · [Okumadaki 180 yanlış seçenek](data/okuma_celdirici_2024_2026.csv)
+Veri dosyaları: [sekiz bölümün özeti](data/celdirici_ozet_2024_2026.csv), [tüm etiketlerin yıllık dağılımı](data/celdirici_dagilimi_2024_2026.csv) ve [okumadaki 180 yanlış seçenek](data/okuma_celdirici_2024_2026.csv).
 
 </details>
 
 ## YDT’ye hazırlanırken YDS çözmeli misiniz?
 
-YDS’yi ek okuma ve soru kaynağı olarak kullanabilirsiniz. Süreli sınav provası içinse çıkmış YDT’leri ayırmak daha mantıklı.
+YDS ek okuma ve soru kaynağı olarak kullanılabilir. Süre ve soru dağılımı açısından sınav provasına en yakın malzeme ise çıkmış YDT’lerdir.
 
 | | YDT | YDS |
 | --- | --- | --- |
@@ -592,21 +588,17 @@ Her hedef YDT için önceki her takvim yılından bir YDT ve bir YDS aldım. Ayn
 
 YDS çözmek YDT puanınızı artırır mı? Burada yararlandığım çalışmalar arasında bunu doğrudan sınayan kontrollü bir araştırma yok.
 
-## Bir sonraki denemede 44. soruya geldiğinizde saate bakın
+## Deneme analizi ve çalışma notları
 
-Soruları sırayla çözüyorsanız **29, 44, 64 ve 76. sorulara** geçerken kitapçığın kenarına saati yazın. Hangisi daha uzun sürdü, okuma bölümü mü, hemen arkasından gelen 20 soru mu? 64’ten 76’ya kadar geçen süre de çeviriye kaç dakika ayırdığınızı söylüyor.
+Soruları sırayla çözüyorsanız **29, 44, 64 ve 76. sorulara** geçerken kitapçığın kenarına saati yazmak, hangi bölümün ne kadar sürdüğünü görmeyi kolaylaştırır. Böylece okuma bölümüne, ardından gelen 20 soruluk bloka ve çeviriye ayrılan süreler ayrı ayrı izlenebilir.
 
-Ben en çok 44’ü merak ediyorum. Beşinci parçanın son sorusunu işaretlediniz. Okuma bitti. Oysa dokuz YDT’de saydığım İngilizce kelimelerin **%57,2’si** 44. sorudan itibaren karşınıza çıkıyor.
+Özellikle 44. sorudaki zaman kaydı önemlidir: beş okuma parçası geride kalmış olsa da dokuz YDT’de sayılan İngilizce kelimelerin **%57,2’si** bu sorudan itibaren gelir.
 
-Sonra doğru yaptığınız hâlde iki seçenek arasında uzun süre kaldığınız bir soruya dönün. Bazen takıldığınız yerde bilmediğiniz tek kelime çıkmaz. Müze örneğini düşünün. Onarım pazartesi bitti, müze cuma açıldı. Aradaki dört günü hangi ifade siliyordu?
+Doğru yapılan ancak iki seçenek arasında uzun süre kalınan soruları incelemek de yararlıdır. Bazen takılınan yerde bilinmeyen bir kelime yoktur; müze örneğinde onarımın pazartesi bitip müzenin cuma açılmasına izin veren ifade farkında olduğu gibi, tek bir yapı anlamı değiştirir. Benzer biçimde, kelime sorularında yalnızca doğru cevaba değil, arada kalınan yanlış seçeneğin hangi bağlamda doğru olabileceğine de bakmak ayrımları netleştirir (ilk örnekte bekleme süresini azaltmak için *reduce*, ölçmek için *measure* kullanılması gibi).
 
-Bence İngilizce çalışmaya ayırdığınız vaktin büyük kısmında yine kitap okuyun. Bir romanda *as soon as* geçince durup “Burada hangi bağlaç kullanılmış?” diye düşünmezsiniz. Kapı açılır açılmaz içeri kimin girdiğini merak edersiniz. Denemenin güzel tarafıysa okurken nerede takıldığınızı bazen tek bir kelimeye kadar gösterebilmesi.
+Düzenli İngilizce okuma, bağlaç ve zaman kalıplarını doğal bağlamında görmeyi sağlar; deneme incelemesi ise hangi ayrıntının veya kelime farkının gözden kaçtığını somut olarak gösterir.
 
-Okurken tekrar bakmak istediğiniz kelimeleri [EnglishAFL Sözlük](https://sozluk.englishafl.site) üzerinden kaydedebilirsiniz. Denemeden sonra hangi konulara döneceğinize karar verirken [YDT Konuları ve Soru Dağılımı](https://englishafl.site/sayfalar/ydt-konulari-ve-soru-dagilimi/) ve [YDT’ye Nasıl Çalışılır?](https://englishafl.site/sayfalar/ydt-nasil-calisilir/) yazıları işinize yarayabilir. Yeni kaynaklar için bir de [Telegram kanalı](https://t.me/s/englishafl) var.
-
-Bir de otobüsleri hatırlayın. Bekleme süresini kısaltırken *reduce*, ölçerken *measure*.
-
-**Son denemenizde neredeyse işaretlediğiniz yanlış seçeneği bulun. Onu doğru cevap yapacak bir cümle yazabilir misiniz?**
+Okurken tekrar bakmak istediğiniz kelimeleri [EnglishAFL Sözlük](https://sozluk.englishafl.site) üzerinden kaydedebilirsiniz. Denemeden sonra hangi konulara döneceğinize karar verirken [YDT Konuları ve Soru Dağılımı](https://englishafl.site/sayfalar/ydt-konulari-ve-soru-dagilimi/) ve [YDT’ye Nasıl Çalışılır?](https://englishafl.site/sayfalar/ydt-nasil-calisilir/) sayfaları kullanılabilir. Yeni kaynaklar [Telegram kanalında](https://t.me/s/englishafl) paylaşılıyor.
 
 ### Öğretmenler için
 
@@ -641,32 +633,32 @@ Diploma notunuz 80 ise OBP’niz 400, katkısı **48 puan**. Bir önceki yıl Ö
 
 ### Hangi bölümleri tercih edebilirsiniz?
 
-Bir Amerikan romanının kahramanı eski bir tren garına giriyor. DİL puanıyla öğrenci alan altı farklı bölümde aynı sayfaya nasıl bakardınız?
+DİL puanıyla öğrenci alan başlıca lisans programları şunlardır:
 
-- **İngilizce Öğretmenliği** · Bu sayfayı öğrencilerinizin seviyesine nasıl uyarlarsınız?
-- **İngiliz Dili ve Edebiyatı** · Olayı kimin gözünden görüyoruz? Anlatıcı bizden ne saklıyor?
-- **Mütercim ve Tercümanlık (İngilizce)** · Anlatıcının alaycı üslubunu Türkçede nasıl korursunuz?
-- **Amerikan Kültürü ve Edebiyatı** · Gardaki yolcuların kimlerin yanında oturabildiği, romanın geçtiği dönem hakkında ne söylüyor?
-- **İngiliz Dilbilimi** · İlk cümleyi iki farklı anlamda okumamıza hangi sözdizimsel yapı izin veriyor?
-- **Turizm Rehberliği** · O tarihî garı gezen bir gruba binanın hikâyesini nasıl anlatırsınız?
+- **İngilizce Öğretmenliği:** Dil öğretim yöntemleri, müfredat ve sınıf içi uygulamalar.
+- **İngiliz Dili ve Edebiyatı:** İngilizce edebiyat tarihi, metin çözümlemesi ve eleştiri.
+- **Mütercim ve Tercümanlık (İngilizce):** Yazılı ve sözlü çeviri teknikleri, alan terminolojisi ve metin aktarımı.
+- **Amerikan Kültürü ve Edebiyatı:** Amerikan tarihi, toplumsal yapısı ve edebiyatı.
+- **İngiliz Dilbilimi:** Dilin ses, biçim, sözdizimi ve anlam yapısı.
+- **Turizm Rehberliği:** Yabancı dilde kültür, tarih ve alan rehberliği.
 
 [YÖK Atlas](https://yokatlas.yok.gov.tr/) üzerinden programları karşılaştırırken hazırlık sınıfı olup olmadığına da bakın. Başka bir dilde eğitim almayı düşünüyorsanız programın hangi sınav dilini kabul ettiğini ve özel koşullarını tercih kılavuzundan kontrol edin.
 
 ## Veriler, yöntem ve kaynaklar
 
-**Aralık 2026** · 2018–2026 arasında yapılan **9 İngilizce YDT’yi (720 soru)** ve **19 İngilizce YDS’yi (1.520 soru)** inceledim. Her hesapta bu sınavların tamamı yok. Kelime tekrarları için 2022–2026 YDT’lerinin ilk dört sorusunu, çeldiriciler için 2024–2026 YDT’lerinin sekiz bölümünü aldım. Paragrafı bozan cümlede köprü hesabına yalnızca doğru cevabı II, III veya IV olan 39 soru girdi.
+Aralık 2026 itibarıyla 2018–2026 arasında yapılan **9 İngilizce YDT’yi (720 soru)** ve **19 İngilizce YDS’yi (1.520 soru)** inceledim. Her hesapta bu sınavların tamamı yok. Kelime tekrarları için 2022–2026 YDT’lerinin ilk dört sorusunu, çeldiriciler için 2024–2026 YDT’lerinin sekiz bölümünü aldım. Paragrafı bozan cümlede köprü hesabına yalnızca doğru cevabı II, III veya IV olan 39 soru girdi.
 
-[10 sayfalık Excel çalışma kitabı](ydt-analiz-2018-2026.xlsx) · [Veri sözlüğü](data/README.md) · Aşağıdaki 17 CSV dosyasının tamamı ücretsiz.
+[10 sayfalık Excel çalışma kitabı](ydt-analiz-2018-2026.xlsx), [veri sözlüğü](data/README.md) ve aşağıdaki 17 CSV dosyasının tamamı ücretsizdir.
 
 | İncelemek istediğiniz konu | CSV dosyaları |
 | --- | --- |
-| Soru türleri ve sıralama | [Sınav yapısı](data/sinav_yapisi.csv) · [Bölümlerin iç yapıları](data/bolum_ic_yapilari.csv) |
-| Kitapçık uzunluğu | [Yıllık kelime sayıları](data/yillik_kelime_sayilari.csv) · [18 bölümün kelime payları](data/bolum_kelime_paylari.csv) |
-| Bölüm başına metin | [Ortak metin, soru kökü ve seçenekler](data/bolum_metin_yapisi.csv) · [45 okuma parçası](data/okuma_parcalari_45.csv) |
-| Kelime ve dil bilgisi | [Kelime tekrarları ve simülasyon](data/kelime_tekrarlari.csv) · [Cloze boşlukları](data/cloze_bosluk_turleri.csv) · [Bağlaçlar](data/dil_bilgisi_baglac.csv) · [Edatlar](data/dil_bilgisi_edat.csv) |
-| Yanlış seçenekler | [Sekiz bölümün özeti](data/celdirici_ozet_2024_2026.csv) · [Etiketlerin yıllık dağılımı](data/celdirici_dagilimi_2024_2026.csv) · [Okuma çeldiricileri](data/okuma_celdirici_2024_2026.csv) |
-| Kelime benzerliği ve tahmin kuralları | [Çeviri benzerliği ve okuma kestirmeleri](data/ceviri_ve_kisayollar.csv) · [Paragraf tutarlılığı](data/paragraf_tutarliligi.csv) |
-| YDT ve YDS | [Okuma karşılaştırması](data/ydt_yds_karsilastirma.csv) · [Eşit kelime bütçesi](data/ydt_yds_esit_butce.csv) |
+| Soru türleri ve sıralama | [Sınav yapısı](data/sinav_yapisi.csv), [Bölümlerin iç yapıları](data/bolum_ic_yapilari.csv) |
+| Kitapçık uzunluğu | [Yıllık kelime sayıları](data/yillik_kelime_sayilari.csv), [18 bölümün kelime payları](data/bolum_kelime_paylari.csv) |
+| Bölüm başına metin | [Ortak metin, soru kökü ve seçenekler](data/bolum_metin_yapisi.csv), [45 okuma parçası](data/okuma_parcalari_45.csv) |
+| Kelime ve dil bilgisi | [Kelime tekrarları ve simülasyon](data/kelime_tekrarlari.csv), [Cloze boşlukları](data/cloze_bosluk_turleri.csv), [Bağlaçlar](data/dil_bilgisi_baglac.csv), [Edatlar](data/dil_bilgisi_edat.csv) |
+| Yanlış seçenekler | [Sekiz bölümün özeti](data/celdirici_ozet_2024_2026.csv), [Etiketlerin yıllık dağılımı](data/celdirici_dagilimi_2024_2026.csv), [Okuma çeldiricileri](data/okuma_celdirici_2024_2026.csv) |
+| Kelime benzerliği ve tahmin kuralları | [Çeviri benzerliği ve okuma kestirmeleri](data/ceviri_ve_kisayollar.csv), [Paragraf tutarlılığı](data/paragraf_tutarliligi.csv) |
+| YDT ve YDS | [Okuma karşılaştırması](data/ydt_yds_karsilastirma.csv), [Eşit kelime bütçesi](data/ydt_yds_esit_butce.csv) |
 
 <details>
 <summary>Bu kelimeleri tam olarak nasıl saydım?</summary>
@@ -693,8 +685,8 @@ Dönem ortalamalarının farkını sayıları yuvarlamadan önce hesapladım. Bu
 
 ### Resmî kaynaklar
 
-- [ÖSYM YKS sayfası](https://www.osym.gov.tr/TR,8832/yks-yuksekogretim-kurumlari-sinavi.html) · Başvuru, sınav, puan hesabı ve tercih koşulları için ilgili yılın kılavuzları.
-- [YÖK Atlas](https://yokatlas.yok.gov.tr/) · Lisans programları, kontenjanlar ve geçmiş yılların yerleştirme bilgileri.
+- [ÖSYM YKS sayfası](https://www.osym.gov.tr/TR,8832/yks-yuksekogretim-kurumlari-sinavi.html): Başvuru, sınav, puan hesabı ve tercih koşulları için ilgili yılın kılavuzları.
+- [YÖK Atlas](https://yokatlas.yok.gov.tr/): Lisans programları, kontenjanlar ve geçmiş yılların yerleştirme bilgileri.
 
 ### Araştırmalar
 
