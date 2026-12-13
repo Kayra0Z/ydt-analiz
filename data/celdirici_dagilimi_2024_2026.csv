@@ -1,0 +1,41 @@
+soru_araligi,bolum_kodu,bolum_tr,etiket_kodu,etiket_tr,secenek_n,secenek_toplam,en_az_bir_soru,soru_toplam,yil_2024,yil_2025,yil_2026,uyum_n,uyum_toplam
+21-28,sentence_completion,Cümle tamamlama,SC_OFF_TOPIC_NON_SEQUITUR,Konu veya anlam bağlantısının kopması,69,96,23,24,20,24,25,20,20
+21-28,sentence_completion,Cümle tamamlama,SC_POLARITY_CONNECTOR,Bağlaç veya anlam yönü çelişkisi,23,96,15,24,10,8,5,20,20
+21-28,sentence_completion,Cümle tamamlama,SC_REFERENTIAL_TENSE,Gönderim veya zaman uyumsuzluğu,4,96,3,24,2,0,2,20,20
+29-43,reading_comprehension,Okuma parçaları,R_UNSTATED_OUTSIDE,Metin dışı / desteksiz ekleme,70,180,37,45,26,21,23,33,36
+29-43,reading_comprehension,Okuma parçaları,R_CONTRADICTION,Metinle doğrudan çelişki,53,180,25,45,13,20,20,33,36
+29-43,reading_comprehension,Okuma parçaları,R_ENTITY_CAUSAL_SWAP,Özne / sebep-sonuç kayması,27,180,19,45,11,13,3,33,36
+29-43,reading_comprehension,Okuma parçaları,R_SCOPE_NARROW_BROAD,Kapsam daraltma / genişletme,15,180,10,45,6,3,6,33,36
+29-43,reading_comprehension,Okuma parçaları,R_EXTREME_DISTORTION,Aşırı abartı,9,180,6,45,3,2,4,33,36
+29-43,reading_comprehension,Okuma parçaları,R_WRONG_ATTITUDE_PURPOSE,Yanlış tutum / amaç,6,180,4,45,1,1,4,33,36
+44-48,dialogue_completion,Diyalog tamamlama,D_AFTER_ANCHOR_BREAK,Sonraki konuşma sırasıyla uyumsuzluk,31,60,15,15,12,8,11,10,12
+44-48,dialogue_completion,Diyalog tamamlama,D_SUBTOPIC_SHIFT,Alt konu kayması,18,60,12,15,6,7,5,10,12
+44-48,dialogue_completion,Diyalog tamamlama,D_BEFORE_ANCHOR_BREAK,Önceki konuşma sırasıyla uyumsuzluk,8,60,7,15,2,4,2,10,12
+44-48,dialogue_completion,Diyalog tamamlama,D_ATTITUDE_POLARITY,Tutum veya anlam yönü uyumsuzluğu,3,60,3,15,0,1,2,10,12
+49-53,restatement,Anlamca en yakın cümle,RS_CONNECTOR_LOGIC,Bağlaç mantığının değişmesi,17,60,10,15,7,7,3,10,12
+49-53,restatement,Anlamca en yakın cümle,RS_OMISSION_ADDITION,Bilgi eksiltme veya ekleme,12,60,9,15,2,7,3,10,12
+49-53,restatement,Anlamca en yakın cümle,RS_QUANTIFIER_DEGREE,Niceleyici veya derece kayması,12,60,9,15,4,3,5,10,12
+49-53,restatement,Anlamca en yakın cümle,RS_MODALITY_INTENT,Kiplik veya niyet değişimi,10,60,9,15,4,2,4,10,12
+49-53,restatement,Anlamca en yakın cümle,RS_ENTITY_CAUSAL_SWAP,Özne / sebep-sonuç kayması,9,60,7,15,3,1,5,10,12
+54-58,situation,Duruma uygun düşen ifade,SIT_GOAL_UNDERMINED,İletişim amacının bozulması,23,60,9,15,10,7,6,13,16
+54-58,situation,Duruma uygun düşen ifade,SIT_TONE_REGISTER_WRONG,Üslup veya ton uyumsuzluğu,20,60,9,15,3,11,6,13,16
+54-58,situation,Duruma uygun düşen ifade,SIT_PREMISE_MISMATCH,Verilen ön koşulla uyumsuzluk,12,60,7,15,5,2,5,13,16
+54-58,situation,Duruma uygun düşen ifade,SIT_ABSURD_OVER_UNDER,Aşırı veya yetersiz tepki,5,60,4,15,2,0,3,13,16
+59-63,paragraph_completion,Paragraf tamamlama,PC_FORWARD_REF_BREAK,İleriye dönük bağlantının kopması,21,60,6,15,6,7,8,12,12
+59-63,paragraph_completion,Paragraf tamamlama,PC_TOPIC_TANGENT,Konu sapması,17,60,8,15,7,5,5,12,12
+59-63,paragraph_completion,Paragraf tamamlama,PC_LOGIC_DIRECTION,Mantık yönü çelişkisi,15,60,7,15,7,2,6,12,12
+59-63,paragraph_completion,Paragraf tamamlama,PC_BACKWARD_COHESION_BREAK,Önceki cümleyle uyumsuzluk,7,60,4,15,0,6,1,12,12
+64-69,translation_en_tr,İngilizceden Türkçeye çeviri,TR_SUBJECT_SWAP,Özne değişimi,20,72,12,18,6,7,7,13,16
+64-69,translation_en_tr,İngilizceden Türkçeye çeviri,TR_CONNECTOR_CLAUSE,Bağlaç veya yan cümle değişimi,19,72,12,18,4,7,8,13,16
+64-69,translation_en_tr,İngilizceden Türkçeye çeviri,TR_MODIFIER_ATTACHMENT,Niteleyici bağlantı kayması,19,72,12,18,7,5,7,13,16
+64-69,translation_en_tr,İngilizceden Türkçeye çeviri,TR_VOICE_CHANGE,Çatı (etken–edilgen) değişimi,7,72,5,18,4,2,1,13,16
+64-69,translation_en_tr,İngilizceden Türkçeye çeviri,TR_LEXICAL_MISTRANSLATION,Sözcük anlamı hatası,5,72,4,18,3,2,0,13,16
+64-69,translation_en_tr,İngilizceden Türkçeye çeviri,TR_MODALITY,Kiplik değişimi,2,72,2,18,0,1,1,13,16
+70-75,translation_tr_en,Türkçeden İngilizceye çeviri,TR_CONNECTOR_CLAUSE,Bağlaç veya yan cümle değişimi,30,72,16,18,9,7,14,14,16
+70-75,translation_tr_en,Türkçeden İngilizceye çeviri,TR_MODIFIER_ATTACHMENT,Niteleyici bağlantı kayması,12,72,7,18,5,5,2,14,16
+70-75,translation_tr_en,Türkçeden İngilizceye çeviri,TR_SUBJECT_SWAP,Özne değişimi,12,72,9,18,5,4,3,14,16
+70-75,translation_tr_en,Türkçeden İngilizceye çeviri,TR_VOICE_CHANGE,Çatı (etken–edilgen) değişimi,9,72,6,18,2,5,2,14,16
+70-75,translation_tr_en,Türkçeden İngilizceye çeviri,TR_MODALITY,Kiplik değişimi,4,72,4,18,2,1,1,14,16
+70-75,translation_tr_en,Türkçeden İngilizceye çeviri,TR_OMISSION_ADDITION,Bilgi eksiltme veya ekleme,2,72,2,18,1,1,0,14,16
+70-75,translation_tr_en,Türkçeden İngilizceye çeviri,TR_QUANTIFIER_DEGREE,Niceleyici veya derece kayması,2,72,1,18,0,0,2,14,16
+70-75,translation_tr_en,Türkçeden İngilizceye çeviri,TR_LEXICAL_MISTRANSLATION,Sözcük anlamı hatası,1,72,1,18,0,1,0,14,16

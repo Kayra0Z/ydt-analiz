@@ -1,0 +1,7 @@
+yil,onceki_ydt_sayisi,secenek_toplam,secenek_herhangi,secenek_metin_kok,secenek_yalniz_yanlis,secenek_yalniz_dogru,secenek_karma_secenek,secenek_gorulmedi,dogru_toplam,dogru_herhangi,dogru_metin_kok,dogru_yalniz_yanlis,sim1300_filtresiz_secenek,sim1300_filtresiz_dogru,sim1300_filtresiz_okuma,sim1300_filtreli_secenek,sim1300_filtreli_dogru,sim1300_filtreli_okuma,sim1300_okuma_toplam
+2022,4,20,6,4,2,0,0,14,4,3,1,2,6,2,630,8,4,149,818
+2023,5,20,12,8,3,0,1,8,4,2,2,0,5,1,674,9,2,131,880
+2024,6,20,8,4,3,0,1,12,4,3,3,0,4,2,740,8,3,144,1008
+2025,7,20,9,3,4,1,1,11,4,3,1,2,2,1,714,7,1,161,981
+2026,8,20,11,5,6,0,0,9,4,1,1,0,2,1,670,4,1,193,896
+2022-2026,4-8,100,46,24,18,1,3,54,20,12,8,4,19,7,3428,36,11,778,4583

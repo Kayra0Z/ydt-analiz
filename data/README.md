@@ -1,0 +1,37 @@
+# Veri Dosyaları Sözlüğü (`data/`)
+
+Bu klasör, **İngilizce YDT Analizi (2018–2026)** çalışmasının 16 toplu sayısal tablosunu makinece okunabilir UTF-8 CSV biçiminde sunar. Aynı tabloların biçimlendirilmiş 10 sayfalık Excel sürümü üst klasördeki `ydt-analiz-2018-2026.xlsx` çalışma kitabındadır.
+
+> **Telif ve gizlilik notu:** Bu klasörde ÖSYM soru metni, okuma parçası alıntısı veya cevap anahtarı bulunmaz. Tüm dosyalar yalnızca toplu sayısal ölçümlerden ve bu çalışma için yazılmış özgün Türkçe konu başlıklarından oluşur.
+
+## Ortak sayım kuralları
+
+- **NFKC Unicode sayımı:** YDT kitapçık uzunlukları, bölüm metin anatomisi, Cloze uzunlukları ve 45 okuma parçası dizini `[^\W\d_]+(?:['’-][^\W\d_]+)*` düzenli ifadesiyle NFKC normalizasyonu sonrası sayılmıştır. Ortak parçalar bir kez, çevirilerin yalnız İngilizce tarafı (EN→TR kök, TR→EN seçenekler) alınmış; yönergeler ve Romen rakamları (I–V) çıkarılmıştır.
+- **Yapısal olarak bulunmayan bileşenler:** `bolum_metin_yapisi.csv` dosyasında yapısal olarak o bölümde yer almayan bileşenler (ör. EN→TR çeviride İngilizce seçenekler, TR→EN çeviride İngilizce kökler, anlam bozan cümlede Romen rakamlı seçenekler, Cloze testinde ayrı soru kökleri) `0` değil boş hücre (`""`) ile gösterilir.
+- **ASCII karşılaştırması:** YDT–YDS okuma karşılaştırması ve 1.300 kelimelik tarihsel simülasyon orijinal ASCII sayımını (`[A-Za-z]+(?:['’-][A-Za-z]+)*`) kullanır. Dokuz yıllık YDT toplamında Unicode–ASCII farkı `-31` kelimedir (`yillik_kelime_sayilari.csv` içinde her iki sütun birlikte verilir).
+- **Ortak anahtarlar ve ondalık ayracı:** Bölümler arası eşleştirme için `bolum_kodu` (18 alt bölüm) ve `grup_kodu` (11 geniş grup) kullanılır. CSV dosyalarında ondalık ayracı nokta (`.`) olarak yazılır; oranlar pay ve payda sütunlarıyla ayrı saklanır.
+
+## Dosya listesi (16 CSV) ve tablo kimlikleri (`T01`–`T11`)
+
+| Tablo | Dosya | Satır | İçerik ve temel sütunlar |
+| :---: | :--- | ---: | :--- |
+| T01 | `sinav_yapisi.csv` | 18 | 1–80 YDT bölüm sırası, soru sayısı (`ydt_soru`), pay (`ydt_pay_pct`) ve YDS karşılığı (`yds_soru`). 9 YDT ve 19 YDS kitapçığının tamamında sabit. |
+| T02 | `bolum_metin_yapisi.csv` | 11 | 11 geniş YDT bölümünün 9 yıllık ve soru başına İngilizce metin anatomisi (`soru_basi_ortak`, `soru_basi_kok`, `soru_basi_secenek`, `soru_basi_toplam`, `soru_basi_ortanca`, `secenek_yayilim_ortanca`, `yapi_notu`). |
+| T03 | `cloze_bosluk_turleri.csv` | 10 | 2018–2026 yıllık Cloze testi parça/seçenek kelime sayıları ve 5 boşluklu sabit yapı (`fiil_yapisi`, `edat`, `edat_obegi`, `baglac`, `kelime`, `phrasal_verb`) + toplam satırı. |
+| T04 | `celdirici_ozet_2024_2026.csv` | 8 | 2024–2026 YDT’lerinde model kodlamalı 8 bölümün önde gelen çeldirici etiketi, seçenek pay/paydası (`secenek_n`, `secenek_toplam`), etkilenen soru ve ikinci geçiş uyumu (`uyum_n`, `uyum_toplam`). |
+| T04 | `celdirici_dagilimi_2024_2026.csv` | 40 | 2024–2026 YDT’lerinde 8 bölümdeki 660 yanlış seçeneğin tüm birincil model etiketleri, yıllık dağılımları (`yil_2024`–`yil_2026`) ve uyum sayıları. |
+| T05 | `yillik_kelime_sayilari.csv` | 9 | 2018–2026 yıllık İngilizce kelime sayıları (`okuma_parcalari`, `okuma_secenekleri`, `tum_secenekler`, `soru_kokleri`, `cloze`, `toplam_unicode`, `toplam_ascii`, `fark_unicode_eksi_ascii`). |
+| T05 | `bolum_kelime_paylari.csv` | 18 | 18 sınav alt bölümünün 9 yıllık NFKC Unicode toplamı (`toplam_9y`), yıllık ortalaması (`yillik_ort`), kitapçık payı (`kitapcik_pay_pct`), dönem ortalamaları ve min–maks aralığı. |
+| T06 | `okuma_parcalari_45.csv` | 45 | 2018–2026 arasındaki 45 okuma parçası için özgün Türkçe konu başlığı, `parca_kelime`, `uc_kok_kelime`, `onbes_secenek_kelime`, `toplam_set_kelime` ve `secenek_parcadan_uzun` (0/1). |
+| T07 | `kelime_tekrarlari.csv` | 6 | 2022–2026 yılları ve toplam satırı için önceki YDT’lerde (2018–önceki yıl) Q1–4 birebir yazım tekrarları (`secenek_*`, `dogru_*`) ve 1.300 kelimelik otomatik tarihsel simülasyon (`sim1300_*`, ASCII). |
+| T08 | `dil_bilgisi_baglac.csv` | 7 | 9 YDT ve 19 YDS’deki doğrulanmış 150 bağlaç sorusunun doğru cevap anlam kategorileri (`ydt_cloze_disi`, `ydt_cloze`, `yds_cloze_disi`, `yds_cloze`, `toplam_150`). |
+| T08 | `dil_bilgisi_edat.csv` | 3 | 9 YDT (45 boşluk) ve 19 YDS’deki (114 boşluk) edat boşluk türleri ile 2022–2026 YDT’de önceki sınavlarla aynı kalıp tekrar sayıları (`ydt_2022_2026_bosluk`, `ydt_2022_2026_onceki_tekrar`). |
+| T09 | `ceviri_ve_kisayollar.csv` | 9 | 2018–2026 çeviri seçenek çiftleri ortalama Jaccard benzerliği (`en_tr_jaccard_pct`, `tr_en_jaccard_pct` ve tekrarlı biçimler) ile okuma sorularındaki yüzeysel tahmin kuralları (eşitlik paylaştırmalı puan, /15). |
+| T09 | `paragraf_tutarliligi.csv` | 8 | Anlam bütünlüğünü bozan cümle (Q76–80) sorularında kök ve birebir biçim tabanlı komşu örtüşmesi ölçütleri (`tekil_secim`, `tekil_isabet`, `paylastirmali_puan`, `konum_korumali_beklenti`). |
+| — | `okuma_celdirici_2024_2026.csv` | 6 | 2024–2026 YDT’lerindeki 45 okuma sorusu (180 yanlış seçenek) için model kodlamalı çeldirici alt tablosu (`celdirici_dagilimi_2024_2026.csv` okuma alt kümesiyle uyumlu). |
+| T10 | `ydt_yds_karsilastirma.csv` | 9 | 2018–2026 YDT ve YDS okuma metrikleri: parça uzunluğu, tam blok, soru başına blok (YDT 3, YDS 4 soru) ve NAWL 1.2 akademik kelime yüzdesi (oturum sonra yıl eşit ağırlıklı, ASCII). |
+| T11 | `ydt_yds_esit_butce.csv` | 5 | 2022–2026 Q1–4 100 seçeneği için yıl başına eşit kelime bütçesinde (hipergeometrik, yerine koymadan) önceki YDT ve YDS’den beklenen eşleşmeler. |
+
+## Kaynak ve lisans
+
+Kayra · [EnglishAFL](https://englishafl.site) · Veri ve tablolar **CC BY 4.0** ile paylaşılmıştır; kaynak gösterilerek ve değişiklik yapıldıysa belirtilerek kullanılabilir.

@@ -1,0 +1,9 @@
+soru_araligi,bolum_kodu,bolum_tr,donem,en_sik_etiket_kodu,en_sik_etiket_tr,secenek_n,secenek_toplam,en_az_bir_soru,soru_toplam,uyum_n,uyum_toplam
+21-28,sentence_completion,Cümle tamamlama,2024-2026,SC_OFF_TOPIC_NON_SEQUITUR,Konu veya anlam bağlantısının kopması,69,96,23,24,20,20
+29-43,reading_comprehension,Okuma parçaları,2024-2026,R_UNSTATED_OUTSIDE,Metin dışı / desteksiz ekleme,70,180,37,45,33,36
+44-48,dialogue_completion,Diyalog tamamlama,2024-2026,D_AFTER_ANCHOR_BREAK,Sonraki konuşma sırasıyla uyumsuzluk,31,60,15,15,10,12
+49-53,restatement,Anlamca en yakın cümle,2024-2026,RS_CONNECTOR_LOGIC,Bağlaç mantığının değişmesi,17,60,10,15,10,12
+54-58,situation,Duruma uygun düşen ifade,2024-2026,SIT_GOAL_UNDERMINED,İletişim amacının bozulması,23,60,9,15,13,16
+59-63,paragraph_completion,Paragraf tamamlama,2024-2026,PC_FORWARD_REF_BREAK,İleriye dönük bağlantının kopması,21,60,6,15,12,12
+64-69,translation_en_tr,İngilizceden Türkçeye çeviri,2024-2026,TR_SUBJECT_SWAP,Özne değişimi,20,72,12,18,13,16
+70-75,translation_tr_en,Türkçeden İngilizceye çeviri,2024-2026,TR_CONNECTOR_CLAUSE,Bağlaç veya yan cümle değişimi,30,72,16,18,14,16

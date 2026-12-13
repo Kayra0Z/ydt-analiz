@@ -1,0 +1,7 @@
+kategori_kodu,kategori_tr,yanlis_secenek_180,en_az_bir_soru_45,yil_2024,yil_2025,yil_2026
+R_UNSTATED_OUTSIDE,Metin dışı / desteksiz ekleme,70,37,26,21,23
+R_CONTRADICTION,Metinle doğrudan çelişki,53,25,13,20,20
+R_ENTITY_CAUSAL_SWAP,Özne / sebep-sonuç kayması,27,19,11,13,3
+R_SCOPE_NARROW_BROAD,Kapsam daraltma / genişletme,15,10,6,3,6
+R_EXTREME_DISTORTION,Aşırı abartı,9,6,3,2,4
+R_WRONG_ATTITUDE_PURPOSE,Yanlış tutum / amaç,6,4,1,1,4

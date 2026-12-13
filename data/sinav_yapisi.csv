@@ -1,0 +1,19 @@
+sira,soru_araligi,bolum_kodu,bolum_tr,ydt_soru,ydt_pay_pct,yds_soru
+1,1-4,vocabulary,"Kelime bilgisi (isim, sıfat, zarf, fiil)",4,5.0,5
+2,5,phrasal_verb,Phrasal verb,1,1.25,1
+3,6-8,grammar_verb,"Fiil yapıları (tense, modal, passive, participle, if)",3,3.75,3
+4,9-10,preposition,Preposition (çift boşluklu),2,2.5,2
+5,11-12,conjunction,Bağlaç (tek boşluklu),2,2.5,3
+6,13,quantifier_determiner,Quantifier / determiner / belgisiz zamir,1,1.25,0
+7,14,correlative_conjunction,İkili bağlaç (correlative conjunctions),1,1.25,1
+8,15,prepositional_phrase,Preposition kalıbı (prepositional phrases),1,1.25,1
+9,16-20,cloze_test,"Cloze test (1 metin, 5 soru)",5,6.25,10
+10,21-28,sentence_completion,Cümle tamamlama,8,10.0,10
+11,29-43,reading_comprehension,Okuma parçaları (5 metin × 3 soru),15,18.75,20
+12,44-48,dialogue_completion,Diyalog tamamlama,5,6.25,5
+13,49-53,restatement,Anlamca en yakın cümle,5,6.25,4
+14,54-58,situation,Duruma uygun düşen ifade,5,6.25,0
+15,59-63,paragraph_completion,Paragraf tamamlama,5,6.25,4
+16,64-69,translation_en_tr,İngilizceden Türkçeye çeviri (yalnız İngilizce kökler),6,7.5,3
+17,70-75,translation_tr_en,Türkçeden İngilizceye çeviri (yalnız İngilizce seçenekler),6,7.5,3
+18,76-80,irrelevant_sentence,Anlam bütünlüğünü bozan cümle,5,6.25,5
