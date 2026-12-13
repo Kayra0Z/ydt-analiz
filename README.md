@@ -1,527 +1,717 @@
-# İngilizce YDT Analizi (2018–2026)
+# İngilizce YDT Rehberi ve Soru Analizi (2018–2026)
 
-*Kayra · [EnglishAFL](https://englishafl.site) · 9 İngilizce YDT (720 soru) ve karşılaştırma için 19 YDS · [Excel çalışma kitabı](ydt-analiz-2018-2026.xlsx) · [CSV verileri (16 dosya)](data/README.md)*
+Yabancı Dil Testi (YDT), üniversite sınavının dil puanıyla tercih yapacak öğrencileri ilgilendiren üçüncü oturumu. İngilizce YDT'de 80 soruyu cevaplamak için 120 dakikanız var. Bu sürede beş okuma parçası okuyacak, iki dil arasında çeviri yapacak, yarım bırakılmış konuşmaları tamamlayacak ve epeyce birbirine benzeyen cümleler arasından seçim yapacaksınız.
 
-2018–2026 yılları arasında uygulanan dokuz İngilizce **Yabancı Dil Testi (YDT — YKS 3. oturumu)** kitapçığının (720 soru) ve karşılaştırma için 19 İngilizce **Yabancı Dil Bilgisi Seviye Tespit Sınavı (YDS)** kitapçığının (1.520 soru) sayısal incelemesidir. Sınav kurallarını, 1–80 arasındaki her soru türünün iç yapısını, kitapçık uzunluklarını, kelime tekrarlarını, dil bilgisi kalıplarını ve YDS karşılaştırmasını tek yerde toplar.
+Peki sınavın ne kadarı dil bilgisi, ne kadarı okuma? Son yıllarda sorular gerçekten uzadı mı? Çıkmış sorulardaki kelimeler tekrar geliyor mu? YDT'ye hazırlanırken YDS çözmeye değer mi?
 
-Buradaki sayımlar ağırlıklı olarak kitapçıklarda basılı İngilizce metinleri ve soru yapılarını ölçer (EN→TR çeviri seçenek benzerliği Türkçe seçenekler üzerinden hesaplanmıştır). Öğrenci cevap verisi bulunmadığı için sınav zorluğu, çözme süresi, tekrar okuma davranışı veya puan artışı hakkında çıkarım yapılmaz; tüm sayım kuralları ve sınırlılıklar [Veri, yöntem ve kaynaklar](#veri-yöntem-ve-kaynaklar) bölümünde ayrıntılandırılmıştır.
+Bu rehberde 2018'den 2026'ya kadar yapılan dokuz İngilizce YDT'nin tamamını inceleyerek bu sorulara cevap aradım. YDS ile karşılaştırma için de aynı dönemdeki 19 İngilizce YDS'yi kullandım.
 
----
+Sınava ilk kez girecekseniz baştan başlayabilirsiniz. Soru tiplerini zaten biliyorsanız doğrudan [dokuz yıllık incelemeye](#dokuz-yıllık-ydt-incelemesi) veya [çalışma önerilerine](#bu-verilerden-çalışırken-nasıl-yararlanabilirsiniz) geçebilirsiniz.
 
-## Temel bulgular
+## YDT nedir, kimler girebilir?
 
-| Başlık | Özet |
-| :--- | :--- |
-| [Sınav yapısı ve dağılım](#sınav-yapısı-ve-değerlendirme) | İngilizce YDT 80 soru (5 seçenek) ve 120 dakikadır; 2018–2026 arasındaki dokuz sınavın tamamında 1–80 bölüm sırası, soru sayıları, Q1–4 sözcük türü dizilimi (isim, sıfat, zarf, fiil) ve 5 boşluklu Cloze reçetesi birebir sabittir. |
-| [Soru türleri ve bölüm özellikleri](#soru-türleri-ve-bölüm-özellikleri) | Soru başına en yoğun İngilizce metin okuma parçalarında (131,7 kelime) değil, paragraf tamamlama (166,6), yakın anlam (150,1; %84,4’ü seçeneklerde), diyalog (146,1) ve durum (141,3) sorularındadır. Diyalogların 43/45’inde boşluktan sonra en az bir konuşma sırası gelir; paragraf tamamlamaların 44/45’inde boşluk ortadadır. |
-| [Kitapçık uzunluğu ve metin dağılımı](#kitapçık-uzunluğu-ve-metin-dağılımı) | Yıllık ortalama 7.830 kelimenin %56,2’si seçeneklerden oluşur; beş okuma parçası tek başına kitapçığın yalnızca **%11,7’sidir** (8.217/70.468), 15 soru kökü ve 75 seçenekle birlikte tüm okuma bölümü **%25,2’ye** (17.780/70.468) ulaşır. 2024–2026 dönemindeki +1.190 kelimelik artışın %66,1’i seçeneklerden gelir. |
-| [Kelime dağarcığı ve tekrar](#kelime-dağarcığı-ve-tekrar) | 2022–2026 Q1–4’teki 100 seçeneğin 46’sı (12/20 doğru cevap) önceki YDT’lerde birebir geçmiştir; 18 seçenek (4/20 cevap) yalnızca önceki sınavların yanlış seçeneklerinde yer almıştır. |
-| [YDT ve YDS karşılaştırması](#ydt-ve-yds-karşılaştırması) | YDS okuma parçaları 9/9 yılda daha uzundur (215,1 vs 182,8 kelime), ancak YDS parça başına 4, YDT ise 3 soru sorduğu için soru başına okuma hacmi YDT’de 7/9 yılda daha yüksektir (131,8 vs 126,2). |
+Yükseköğretim Kurumları Sınavı'nın (YKS) üç oturumu var.
 
----
+| Oturum | Sınav | DİL puanı için gerekli mi? |
+|---|---|---|
+| 1. oturum | Temel Yeterlilik Testi (TYT) | Evet |
+| 2. oturum | Alan Yeterlilik Testleri (AYT) | Hayır |
+| 3. oturum | Yabancı Dil Testi (YDT) | Evet |
 
-## Sınav yapısı ve değerlendirme
+Lisede dil sınıfında olmanız gerekmiyor. Sayısal, eşit ağırlık veya sözel öğrencisiyseniz de YKS'ye başvururken YDT'yi seçebilirsiniz. Hem kendi alanınızdan hem de DİL puanıyla tercih yapmak istiyorsanız üç oturuma da girebilirsiniz.
 
-Aşağıdaki özet, son yıllardaki resmi [ÖSYM YKS kılavuzu](https://www.osym.gov.tr/TR,14902/yks-yuksekogretim-kurumlari-sinavi.html) ve [ÖSYM YDS kılavuzu](https://www.osym.gov.tr/TR,8832/yds-yabanci-dil-bilgisi-seviye-tespit-sinavi.html) kurallarına dayanır; başvuru ve puanlama ayrıntıları için sınava gireceğiniz yılın güncel kılavuzunu kontrol etmeniz gerekir.
+YDT beş dilde yapılıyor. Başvuruda İngilizce, Almanca, Arapça, Fransızca veya Rusçadan birini seçiyorsunuz. Buradaki soru dağılımı ve incelemeler İngilizce sınavına ait.
 
-| Konu | Resmi çerçeve |
-| :--- | :--- |
-| YKS içindeki yeri | YDT, Yükseköğretim Kurumları Sınavı’nın (YKS) 3. oturumudur. DİL puanının hesaplanabilmesi için 1. oturum olan Temel Yeterlilik Testi’ne (TYT) de katılmanız gerekir. |
-| Soru sayısı ve süre | 80 soru, her soru 5 seçenekli (A–E), sınav süresi 120 dakikadır. Aritmetik olarak soru başına ortalama 90 saniyeye karşılık gelir (önerilen çözüm temposu değil, toplam sürenin soru sayısına bölümüdür). |
-| Sınav dilleri | İngilizce, Almanca, Arapça, Fransızca ve Rusça olmak üzere beş dilde uygulanır; adaylar başvuruda seçtikleri tek dilden sınava girer. Bu analiz yalnızca İngilizce kitapçıkları kapsar. |
-| Ham puan (net) | Doğru cevap sayısından yanlış cevap sayısının dörtte biri çıkarılır; boş bırakılan sorular ham puanı etkilemez. |
-| DİL puanı | Ham puanlar adayların geneline göre standart puana dönüştürülür ve DİL puanı **%40 TYT + %60 YDT** ağırlığıyla hesaplanır. Bu nedenle tek bir netin sabit bir DİL puanı karşılığı yoktur. |
-| Yerleştirme puanı (Y-DİL) | DİL sınav puanına Ortaöğretim Başarı Puanı’nın (OBP) 0,12 katsayısı eklenir (`Y-DİL = DİL + 0,12 × OBP`; belirli alan/ek puan koşulları kılavuzda ayrıca belirtilir). |
-| YDS ile temel farklar | YDS de 80 sorudur ancak süresi 180 dakikadır (aritmetik 135 sn/soru), ağırlıklı olarak akademik ve kurumsal dil yeterliliği için uygulanır ve yanlış cevaplar doğru sayısını eksiltmez. |
+### DİL puanıyla hangi bölümler tercih edilebilir?
 
-> **Ham puan (net) örneği:** 60 doğru, 12 yanlış ve 8 boş cevap, `60 − 12/4 = 57 net` eder. Ham net, standartlaştırılmış DİL puanı ve OBP eklenmiş Y-DİL yerleştirme puanı birbirinden farklı aşamalardır.
+[YÖK Atlas](https://yokatlas.yok.gov.tr/) üzerinden inceleyebileceğiniz lisans programlarından bazıları şunlar.
 
----
+- İngilizce Öğretmenliği
+- İngiliz Dili ve Edebiyatı
+- Mütercim ve Tercümanlık
+- Amerikan Kültürü ve Edebiyatı
+- İngiliz Dilbilimi
+- Turizm Rehberliği
 
-## Soru dağılımı
+Aklınızda bir bölüm varsa üniversitelerin ders programlarına da bakmanızı öneririm. İngilizce Öğretmenliği, İngiliz Dilbilimi ve İngiliz Dili ve Edebiyatı için aynı sınava giriyorsunuz ama dört yıl boyunca okuyacağınız dersler birbirinden hayli farklı.
 
-2018–2026 arasındaki dokuz İngilizce YDT kitapçığının tamamında 1–80 arasındaki soru sırası ve soru sayıları birebir aynıdır. **Tablo T01**, kitapçıktaki 11 ana bölümü sınav sırasıyla listeler; her bölüm başlığı aşağıdaki ayrıntılı incelemeye bağlanır.
+### YDT kaç soru, kaç dakika?
 
-| Sorular | Bölüm | Adet | Yapı |
-| :--- | :--- | ---: | :--- |
-| 1–15 | [Kelime ve dil bilgisi](#kelime-ve-dil-bilgisi-115) | 15 | 8 alt tür *(Q1–4 sabit sözcük türü sırası)* |
-| 16–20 | [Cloze testi](#cloze-testi-1620) | 5 | 1 ortak metin, 5 sabit boşluk türü |
-| 21–28 | [Cümle tamamlama](#cümle-tamamlama-2128) | 8 | 8 bağımsız yarım cümle |
-| 29–43 | [Okuma parçaları](#okuma-parçaları-2943) | 15 | 5 metin × 3 soru *(75 seçenek)* |
-| 44–48 | [Diyalog tamamlama](#diyalog-tamamlama-4448) | 5 | 5 konuşma metni *(4–6 konuşma sırası)* |
-| 49–53 | [Anlamca en yakın cümle](#anlamca-en-yakın-cümle-4953) | 5 | 5 yeniden ifade *(restatement)* |
-| 54–58 | [Duruma uygun düşen ifade](#duruma-uygun-düşen-ifade-5458) | 5 | 5 kısa senaryo |
-| 59–63 | [Paragraf tamamlama](#paragraf-tamamlama-5963) | 5 | 5 tek boşluklu paragraf |
-| 64–69 | [İngilizceden Türkçeye çeviri](#çeviri-6475) | 6 | İngilizce kök, 5 Türkçe seçenek |
-| 70–75 | [Türkçeden İngilizceye çeviri](#çeviri-6475) | 6 | Türkçe kök, 5 İngilizce seçenek |
-| 76–80 | [Anlam bütünlüğünü bozan cümle](#anlam-bütünlüğünü-bozan-cümle-7680) | 5 | 5 numaralı cümle *(I–V)* |
-| **1–80** | **Toplam** | **80** | **120 dakika · 5 seçenek (A–E)** |
+**80 soru, 120 dakika.** Her soruda A'dan E'ye beş seçenek var. Dinleme, konuşma, yazılı anlatım veya açık uçlu soru yok. Çevirilerde de kendi cümlenizi yazmıyor, verilen beş çeviriden birini seçiyorsunuz.
 
-*Tablo T01 · Kaynak: 2018–2026 dokuz İngilizce YDT kitapçığı ([`data/sinav_yapisi.csv`](data/sinav_yapisi.csv)). Yüzde payları CSV ve Excel çalışma kitabında yer alır; ilk 20 sorudaki konu ayrıntıları [YDT Konuları ve Soru Dağılımı](https://englishafl.site/sayfalar/ydt-konulari-ve-soru-dagilimi/) sayfasında da özetlenmiştir.*
+120 dakikayı 80'e böldüğünüzde soru başına 90 saniye düşüyor. Bu, sınavın aritmetik ortalaması. İlk kelime sorusuyla üç sorunun bağlı olduğu bir okuma parçasına aynı süreyi ayırmanız gerekmiyor.
 
----
+### YDT neti ve DİL puanı nasıl hesaplanır?
 
-## Soru türleri ve bölüm özellikleri
+Dört yanlış bir doğruyu götürüyor. Boş bıraktığınız sorular netinizi etkilemiyor.
 
-Bu bölüm, kitapçıktaki 11 ana grubu 1’den 80’e kadar sırayla inceler. Her alt başlıkta önce sorunun sizden ne istediğini, ardından dokuz yıllık kitapçık ölçümlerini (ve varsa 2024–2026 model çeldirici kodlamalarını), gerektiğinde de ayrımı somutlaştırmak için bu çalışma için yazılmış kısa bir özgün örneği bulabilirsiniz.
+**Net = Doğru sayısı − Yanlış sayısı / 4**
 
-### Kelime ve dil bilgisi (1–15)
+Örneğin 60 doğru, 12 yanlış ve 8 boşunuz varsa 12 yanlışın karşılığı 3 doğru. Dolayısıyla 60 − 3 = **57 net** yapmış oluyorsunuz.
 
-İlk 15 soru, tek cümlelik (veya iki kısa cümlelik) bir kökte boş bırakılan yeri anlam ve dil bilgisi açısından doğru tamamlayan ifadeyi seçmenizi ister. Dokuz sınavda soru başına ortalama 36,6 İngilizce kelime düşer (25,2 kök + 11,5 seçenek). 1–15 arasındaki sekiz alt tür dokuz yılda yerini hiç değiştirmemiştir:
+DİL puanında sınavların ağırlıkları şöyle.
 
-| Sorular | Alt tür | Adet | 9 yıllık yapısal gözlem |
-| :--- | :--- | ---: | :--- |
-| 1–4 | Kelime bilgisi | 4 | 9/9 yılda sabit sözcük türü sırası: **1 isim, 2 sıfat, 3 zarf, 4 fiil** |
-| 5 | Phrasal verb | 1 | 9/9 yılda iki veya üç sözcüklü öbek fiil |
-| 6–8 | Fiil yapıları *(tense, modal, passive, participle, if)* | 3 | 26/27 soruda çift boşluklu *(yalnız 2019 Q8 tek boşluk)*; 26/26’da iki sütunda 5’er farklı seçenek |
-| 9–10 | Edat *(preposition)* | 2 | 18/18 soruda çift boşluklu; iki sütunda da 5’er farklı seçenek |
-| 11–12 | Tekli bağlaç *(conjunction)* | 2 | Tek boşluklu yan cümle veya geçiş bağlacı |
-| 13 | Quantifier / determiner / belgisiz zamir | 1 | 9/9 yılda miktar, belirteç veya zamir eşleşmesi *(YDS’de bulunmaz)* |
-| 14 | İkili bağlaç *(correlative conjunction)* | 1 | 6/9 YDT’de 2. sütunda yalnız 4 farklı ifade *(YDS’de 6/19)* |
-| 15 | Edat öbeği *(prepositional phrase)* | 1 | İsim öbeği alan çok sözcüklü bağlaç/edat kalıbı |
+| Sınav | Ağırlık |
+|---|---:|
+| TYT | %40 |
+| YDT | %60 |
 
-- **Bağlaç dağılımı (Tablo T08):** 2018–2026 arasındaki 9 YDT ve 19 YDS’de doğrulanan 150 bağlaç sorusunda doğru cevapların %42’si zıtlık grubundadır (63/150; YDT’de 17/36). Bu 150 sorunun seçenekleri ücretsiz [YDT ve YDS Bağlaçlar Listesi’nde (79 bağlaç)](https://englishafl.site/sayfalar/ydt-baglaclar-listesi/) ([PDF, 9 sayfa](https://englishafl.site/ydt-yds-baglaclar-listesi-englishafl.pdf) · [Anki](https://ankiweb.net/shared/info/1846581267)) toplanmıştır.
+Buradaki yüzdeler puan hesaplamasındaki ağırlıklar. TYT ve YDT netlerinizi doğrudan bu oranlarla çarparak sınav puanınızı bulamazsınız. ÖSYM hesaplamada standart puanları kullanıyor.
 
-| Doğru cevap kategorisi | YDT cloze dışı | YDT cloze | YDS cloze dışı | YDS cloze | Toplam |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| **Zıtlık** *(contrast)* | 10 | 7 | 30 | 16 | **63** |
-| **Sebep–sonuç** *(cause/result)* | 4 | 1 | 19 | 16 | **40** |
-| **İkili bağlaç** *(correlative)* | 9 | 0 | 19 | 0 | **28** |
-| Zaman *(time)* | 3 | 1 | 2 | 2 | 8 |
-| Koşul *(condition)* | 1 | 0 | 4 | 2 | 7 |
-| Karşılaştırma *(comparison)* | 0 | 0 | 2 | 0 | 2 |
-| Ekleme / açıklama | 0 | 0 | 0 | 2 | 2 |
-| **Toplam** | **27** | **9** | **76** | **38** | **150** |
+Yerleştirme puanınıza Ortaöğretim Başarı Puanı (OBP) da ekleniyor. Normal katsayıyla hesap şöyle.
 
-*Tablo T08 · Kaynak: 9 YDT ve 19 YDS kitapçığı ([`data/dil_bilgisi_baglac.csv`](data/dil_bilgisi_baglac.csv)).*
+`Y-DİL = DİL + 0,12 × OBP`
 
-- **Edatlar ve phrasal verb soruları:** 18 çift boşluklu ve 9 tek boşluklu YDT edat sorusundaki 45 boşlukta mevcut sınıflandırmaya göre 25 boşluk anlam temelli (*meaning-based*), 16 boşluk belirli bir kelimeye bağlı (*word-governed*) ve 4 boşluk sabit ifadedir; buna ek olarak 18 soru bütünleşik edat öbeği sunar. 2022–2026 YDT’lerindeki 25 edat boşluğunda önceki YDT veya YDS’lerde aynı kalıp etiketinin görülmesi anlam temelli grupta **12/14**, kelimeye bağlı grupta **1/10**, sabit ifadelerde **0/1**’dir (geniş anlam grupları dar sözcük eşleşmelerine göre doğası gereği daha sık tekrar eder; [`data/dil_bilgisi_edat.csv`](data/dil_bilgisi_edat.csv)). İlgili ücretsiz derlemeler: [Preposition Listesi (250 kalıp)](https://englishafl.site/sayfalar/ydt-preposition-listesi/) ([PDF, 16 sayfa](https://englishafl.site/ydt-yds-preposition-listesi-englishafl.pdf) · [Anki](https://ankiweb.net/shared/info/1734900916)) ve 36 sorunun seçeneklerinden 129, okuma parçalarından 31 fiil içeren [Phrasal Verb Listesi (160)](https://englishafl.site/sayfalar/ydt-phrasal-verb-listesi/) ([PDF, 15 sayfa](https://englishafl.site/ydt-yds-phrasal-verb-listesi-englishafl.pdf) · [Anki](https://ankiweb.net/shared/info/2081137670)).
+Örneğin diploma notunuz 80 ise OBP'niz 400, yerleştirme puanınıza katkısı 48 puan olur. Önceki yıl bir programa yerleşme gibi katsayıyı etkileyebilecek durumlar için başvurduğunuz yılın [ÖSYM YKS kılavuzuna](https://www.osym.gov.tr/TR,14902/yks-yuksekogretim-kurumlari-sinavi.html) bakın.
+
+## YDT konuları ve soru dağılımı
+
+İngilizce YDT'nin güzel taraflarından biri, kitapçığı açtığınızda hangi sorunun nerede karşınıza çıkacağını büyük ölçüde biliyor olmanız. 2018–2026 arasındaki dokuz sınavda da aşağıdaki sıra ve soru sayıları aynıydı.
+
+| Soru numarası | Soru tipi | Soru sayısı |
+|:---:|---|---:|
+| 1–15 | [Kelime ve dil bilgisi](#115-kelime-ve-dil-bilgisi) | 15 |
+| 16–20 | [Cloze testi](#1620-cloze-testi) | 5 |
+| 21–28 | [Cümle tamamlama](#2128-cümle-tamamlama) | 8 |
+| 29–43 | [Okuma parçaları](#2943-okuma-parçaları) | 15 |
+| 44–48 | [Diyalog tamamlama](#4448-diyalog-tamamlama) | 5 |
+| 49–53 | [Anlamca en yakın cümle](#4953-anlamca-en-yakın-cümle) | 5 |
+| 54–58 | [Duruma uygun ifade](#5458-duruma-uygun-ifade) | 5 |
+| 59–63 | [Paragraf tamamlama](#5963-paragraf-tamamlama) | 5 |
+| 64–69 | [İngilizceden Türkçeye çeviri](#6475-çeviri) | 6 |
+| 70–75 | [Türkçeden İngilizceye çeviri](#6475-çeviri) | 6 |
+| 76–80 | [Anlam bütünlüğünü bozan cümle](#7680-anlam-bütünlüğünü-bozan-cümle) | 5 |
+
+**YDT'de kaç paragraf sorusu var?** Okuma parçalarını kastediyorsanız 15 soru var. Beş ayrı metin okuyorsunuz ve her metin için üç soru cevaplıyorsunuz. Paragraf tamamlama ve anlam bütünlüğünü bozan cümle sorularını da sayarsanız 25'e çıkıyor. Bir de beş boşluklu cloze metni var.
+
+Dil bilgisi tarafında zamanlar, kipler, edilgen yapılar, koşul cümleleri, fiilimsiler, edatlar, bağlaçlar, miktar ifadeleri ve zamirlerle karşılaşıyorsunuz. Bunların bir kısmı doğrudan boşluk doldurma sorusu olarak çıkıyor. Bir kısmını da örneğin bir çeviride eylemi kimin yaptığını anlamak için kullanıyorsunuz.
+
+Kelime bilgisinin sınavdaki payını ise ilk dört soruyu sayarak bulmak pek mümkün değil. Birazdan bunun nedenini özellikle çeviri ve anlamca en yakın cümle sorularında göreceksiniz.
+
+## 1'den 80'e İngilizce YDT
+
+### 1–15 Kelime ve dil bilgisi
+
+İlk dört soruda hangi tür kelimeyi aradığınızı daha cümleyi okumadan biliyorsunuz. Dokuz sınavın dokuzunda da ilk soru isim, ikinci soru sıfat, üçüncü soru zarf, dördüncü soru fiildi.
+
+İlk 15 sorunun ayrıntılı dağılımı da şöyle.
+
+| Soru | Konu |
+|:---:|---|
+| 1 | İsim (*noun*) |
+| 2 | Sıfat (*adjective*) |
+| 3 | Zarf (*adverb*) |
+| 4 | Fiil (*verb*) |
+| 5 | Öbek fiil (*phrasal verb*) |
+| 6–8 | Zamanlar, kipler ve diğer fiil yapıları |
+| 9–10 | Edatlar (*prepositions*) |
+| 11–12 | Bağlaçlar |
+| 13 | Miktar ifadeleri, belirleyiciler ve belgisiz zamirler |
+| 14 | İkili bağlaçlar |
+| 15 | Edat öbekleri |
+
+Kelime sorularında beş seçeneğin de Türkçe karşılığını biliyor olabilirsiniz. Yine de hangisinin cümleye uyduğunu bulmak için kelimelerin birlikte nasıl kullanıldığını bilmeniz gerekebilir.
+
+> *The new railway could significantly reduce travel time.*
+>
+> *(bu çalışma için yazıldı)*
+
+Burada *reduce* için “azaltmak” karşılığını öğrenirken *reduce travel time* ifadesini de beraberinde alabilirsiniz. Sonra başka bir metinde *reduce costs*, *reduce the risk* veya *reduce emissions* karşınıza çıkar. Bir süre sonra fiilin hangi isimlerle kullanıldığı da tanıdık gelmeye başlar.
+
+Beşinci soruda bu iş biraz daha belirgin. *Put*, *off* ve *put off* için ayrı ayrı sözlüğe bakmanız gerekebilir. Çıkmış sınavlarda karşılaşılan örnekleri bir arada görmek isterseniz EnglishAFL'deki [160 phrasal verb listesine](https://englishafl.site/sayfalar/ydt-phrasal-verb-listesi/) bakabilirsiniz.
+
+#### Çift boşluklu sorularda bir ayrıntı
+
+6–8 arasındaki 27 fiil sorusunun 26'sında iki boşluk vardı. Tek istisna 2019'un 8. sorusu. 9–10 arasındaki 18 edat sorusunun ise tamamı çift boşlukluydu.
+
+Bu 44 çift boşluklu sorunun her birinde ilk boşluk için beş farklı, ikinci boşluk için de beş farklı ifade verilmiş.
+
+Bunun pratik bir karşılığı var. İkinci boşlukta çok iyi bildiğiniz bir kalıp gördüyseniz ilk boşlukla dakikalarca uğraşmadan önce o kalıba uyan seçeneğe bakabilirsiniz. Ardından cümlenin tamamını okuyup ilk boşluğu da kontrol edersiniz.
+
+14. sorudaki ikili bağlaçlarda aynı varsayımla hareket etmek güvenli değil. Dokuz YDT'nin altısında ikinci sütunda beş seçenek arasında yalnızca dört farklı ifade vardı. YDS'de bu durum 19 sınavın altısında görüldü.
+
+#### Hangi bağlaçlara çalışmalı?
+
+Dokuz YDT ve 19 YDS'deki 150 bağlaç sorusunu anlam ilişkilerine göre ayırdığımızda en sık karşılaşılan iki ilişki zıtlık (63) ve sebep–sonuç (40).
+
+Özellikle *although*, *despite*, *however* gibi Türkçeye benzer şekilde çevrilebilen ifadeleri çalışırken arkalarından ne geldiğine bakın. Birinin ardından tam bir cümle, diğerinin ardından bir isim öbeği gelebiliyor.
+
+EnglishAFL'de [79 bağlaç anlamlarına göre](https://englishafl.site/sayfalar/ydt-baglaclar-listesi/), [250 edat kalıbı da kullanım türlerine göre](https://englishafl.site/sayfalar/ydt-preposition-listesi/) gruplandırılmış durumda.
+
+[Ayrıntılı soru dağılımı](data/sinav_yapisi.csv) · [Bağlaçların anlam dağılımı](data/dil_bilgisi_baglac.csv) · [Edat soruları](data/dil_bilgisi_edat.csv)
+
+### 16–20 Cloze testi
+
+Bir metin okuyorsunuz. Metnin beş yerinde boşluk var ve her boşluk için ayrı bir soru cevaplıyorsunuz.
+
+Dokuz yılın cloze metinlerini yan yana koyunca metinlerin uzunluğu epey değişiyor. 2021'de 105 kelime olan metin, 2025'te 217 kelimeye çıkmış. 2026'da ise 121 kelime.
+
+Boşlukların içeriği şaşırtıcı derecede düzenli.
+
+| Boşluk türü | 9 sınavdaki toplam |
+|---|---:|
+| Fiil yapısı | 9 |
+| Edat | 9 |
+| Edat öbeği | 9 |
+| Bağlaç | 9 |
+| Kelime | 7 |
+| Phrasal verb | 2 |
+
+Her sınavda birer fiil yapısı, edat, edat öbeği ve bağlaç sorusu var. Kalan soru yedi sınavda kelime, ikisinde phrasal verb olmuş. Bunların metin içindeki sırası değişebiliyor.
+
+Cloze çözerken bir bağlacın iki tarafını da görmek için bazen önceki cümleye dönmeniz gerekiyor. Boşluğun hemen sağındaki üç dört kelime, metnin oraya kadar ne anlattığı hakkında pek bir şey söylemeyebilir.
+
+[Yıllara göre cloze metinleri ve boşluk türleri](data/cloze_bosluk_turleri.csv)
+
+### 21–28 Cümle tamamlama
+
+Bir cümlenin yarısı verilmiş, diğer yarısını siz seçiyorsunuz. Dokuz yıldaki 72 sorunun 58'inde cümlenin sonu, 14'ünde başı eksik bırakılmış.
+
+Burada seçeneklere geçmeden önce cümlenin nereye gittiğini kabaca tahmin etmek işe yarayabilir.
+
+> *Although the library had extended its opening hours, ...*
+>
+> *(bu çalışma için yazıldı)*
+
+Kütüphane daha uzun süre açık kalmaya başlamış. *Although* gördüğünüz için şimdi bununla bir ölçüde ters düşen bir şey bekliyorsunuz. Örneğin öğrenci sayısının hâlâ artmamış olması.
+
+Kütüphanenin yeni çalışma saatlerini duyurması da gayet makul bir olay. Ama ilk yarıdaki *although* ile ne yapacağız?
+
+Bu sorularda iki yarının ayrı ayrı mantıklı gelmesiyle birlikte anlamlı bir cümle oluşturmaları arasında küçük ama önemli bir fark var.
+
+### 29–43 Okuma parçaları
+
+Beş metin, her metne bağlı üç soru. Bir soruda yazarın asıl anlatmak istediğini, diğerinde küçük bir ayrıntıyı, bir başkasında da metinden hangi sonucun çıkarılabileceğini bulmanız gerekebilir.
+
+2018–2026 arasında okuma parçalarının en kısası 152, en uzunu 230 kelimeydi. Ortalama bir parça yaklaşık 183 kelime.
+
+Peki bir parçayı bitirdiğinizde o üç soruluk bölümün ne kadarını okumuş oluyorsunuz?
+
+Dokuz yıldaki 45 parçanın toplamı 8.217 kelime. Bu parçalara bağlı soruların seçenekleri toplam **8.177 kelime**. Aralarında yalnızca 40 kelime var. Üstelik henüz soru köklerini saymadık.
+
+![45 okuma parçasının uzunluğu ile her parçaya bağlı üç soru ve 15 seçeneğin uzunlukları](charts/03-okuma-setleri.png)
+
+2025'te beş parçanın beşinde de seçeneklerin toplamı parçanın kendisinden uzundu. 2021'de ise beşinin de kısaydı.
+
+Bu yüzden bir denemede okuma bölümüne ne kadar zaman ayırdığınızı incelerken metni bitirdiğiniz anla üçüncü soruyu işaretlediğiniz anı ayrı ayrı kaydetmeyi deneyebilirsiniz. Metni rahat okuyup seçenekler arasında uzun süre gidip geliyorsanız neyi çalışacağınız da biraz değişiyor.
+
+#### Parçada geçen kelimeleri taşıyan seçenek
+
+Bir seçeneğin bütün kelimelerini metinde bulabilirsiniz. Yine de cümlenin söylediği şey metinde geçmeyebilir.
+
+> *Some birds return to the same nesting site each spring.*
+>
+> *All birds return to the same nesting site each spring.*
+>
+> *(bu çalışma için yazıldı)*
+
+İki cümle arasındaki fark tek kelime. İlkinden ikincisine geçerken bir grup kuş hakkında söylenen şeyi bütün kuşlara yaydık.
+
+Deneme sonrasında yanlış işaretlediğiniz bir seçeneğe döndüğünüzde “Bu metinde nerede geçiyordu?” sorusunun yanına bir de “Metin bunu kimler için, hangi koşulda söylüyordu?” sorusunu ekleyebilirsiniz.
 
 <details>
-<summary>İkili bağlaçlarda ikinci sütun yapısına özgün örnek (bu çalışma için yazıldı)</summary>
+<summary>2018–2026 arasındaki 45 okuma parçasının konu ve uzunluk dizini</summary>
 
-```text
-A) neither ... nor     B) not only ... but also     C) as ... as
-D) so ... that         E) such ... that    ← ikinci sütunda "that" iki kez geçer
-```
+Konu başlıkları bu inceleme için Türkçe olarak yazıldı. Son sütun parçayı, üç soru kökünü ve 15 seçeneği birlikte gösteriyor. Parça bir kez sayılıyor.
 
-Çift boşluklu edat (18/18) ve çift boşluklu fiil (26/26) sorularında her iki sütunda da 5 farklı ifade bulunurken, Q14 ikili bağlaç sorularının 6/9’unda ikinci sütun 4 farklı ifadeye iner.
+| Yıl | Sorular | Konu | Parça | Seçenekler | Toplam |
+|---|:---:|---|---:|---:|---:|
+| 2018 | 29–31 | Satın alma ve duygular | 175 | 148 | 355 |
+| 2018 | 32–34 | Motosiklet kaskında ekran | 178 | 149 | 357 |
+| 2018 | 35–37 | Orkestranın gelişimi | 179 | 177 | 384 |
+| 2018 | 38–40 | Dondurularak saklama | 152 | 186 | 367 |
+| 2018 | 41–43 | Amazon’da ormansızlaşma | 182 | 288 | 504 |
+| 2019 | 29–31 | Jesse Jackson ve sivil haklar | 177 | 142 | 348 |
+| 2019 | 32–34 | Laboratuvarda beyin modeli | 192 | 190 | 414 |
+| 2019 | 35–37 | Zapotek uygarlığı | 162 | 184 | 370 |
+| 2019 | 38–40 | Freud ve rüyalar | 182 | 164 | 375 |
+| 2019 | 41–43 | Ergoterapi | 170 | 163 | 362 |
+| 2020 | 29–31 | Halüsinasyonlar | 183 | 162 | 365 |
+| 2020 | 32–34 | İsveç coğrafyası | 181 | 160 | 377 |
+| 2020 | 35–37 | Britanya’da ada kültürü | 220 | 128 | 386 |
+| 2020 | 38–40 | Dinozor tüyleri | 181 | 181 | 395 |
+| 2020 | 41–43 | Amerika’nın yerli halkları | 193 | 157 | 391 |
+| 2021 | 29–31 | Louvre’da tablo hırsızlığı | 186 | 83 | 306 |
+| 2021 | 32–34 | Sosyal medya ve yalnızlık | 199 | 156 | 380 |
+| 2021 | 35–37 | Hititler | 185 | 136 | 345 |
+| 2021 | 38–40 | Roma’da yapı teknikleri | 204 | 116 | 355 |
+| 2021 | 41–43 | Sığırların davranışları | 161 | 127 | 318 |
+| 2022 | 29–31 | Rosetta Taşı | 154 | 244 | 417 |
+| 2022 | 32–34 | Memelilerde vücut ısısı | 164 | 165 | 358 |
+| 2022 | 35–37 | İki dillilik ve beyin | 178 | 197 | 398 |
+| 2022 | 38–40 | Biyolojik çeşitlilik | 154 | 202 | 381 |
+| 2022 | 41–43 | Diyabet ve prediyabet | 168 | 127 | 325 |
+| 2023 | 29–31 | İnsansı robotlar | 190 | 153 | 386 |
+| 2023 | 32–34 | Hayvan takip teknolojileri | 184 | 178 | 393 |
+| 2023 | 35–37 | Amerika’da ilk yerleşimler | 169 | 185 | 375 |
+| 2023 | 38–40 | Şikâyet etmenin psikolojisi | 172 | 132 | 328 |
+| 2023 | 41–43 | Sosyolojinin doğuşu | 165 | 116 | 311 |
+| 2024 | 29–31 | Yaratıcılığın türleri | 227 | 220 | 478 |
+| 2024 | 32–34 | Kral Arthur ve Camelot | 207 | 174 | 412 |
+| 2024 | 35–37 | Antik patojenlerin DNA’sı | 173 | 212 | 418 |
+| 2024 | 38–40 | Tarih öncesinde kadın avcılar | 203 | 307 | 539 |
+| 2024 | 41–43 | Çocuk hekimliğinin tarihi | 195 | 242 | 486 |
+| 2025 | 29–31 | Veba ve genetik miras | 230 | 255 | 516 |
+| 2025 | 32–34 | Egan’ın öğrenme modeli | 206 | 270 | 514 |
+| 2025 | 35–37 | İrade ve iç konuşma | 160 | 186 | 377 |
+| 2025 | 38–40 | Doğal gıdalar ve sağlık | 174 | 190 | 394 |
+| 2025 | 41–43 | Karate ustası Yamaguchi | 206 | 215 | 455 |
+| 2026 | 29–31 | Dijital çağın riskleri | 179 | 153 | 373 |
+| 2026 | 32–34 | Olimpiyatların ekonomisi | 175 | 240 | 442 |
+| 2026 | 35–37 | Çocuk edebiyatının gelişimi | 173 | 216 | 419 |
+| 2026 | 38–40 | Eğitimde üretken yapay zekâ | 154 | 205 | 394 |
+| 2026 | 41–43 | Kara kutunun icadı | 215 | 196 | 437 |
+
+[Soru köklerinin uzunluklarını da içeren CSV dosyası](data/okuma_parcalari_45.csv)
 
 </details>
 
-### Cloze testi (16–20)
+### 44–48 Diyalog tamamlama
 
-Tek bir kısa metin içine yerleştirilmiş beş numaralı boşluk ayrı ayrı sorulur; ayrı soru kökü yoktur, ortak metin ve her boşluğa ait 5 seçenek birlikte değerlendirilir.
+Bir konuşmada taraflardan birinin söylediği söz çıkarılmış. Yerine ne gelebileceğini buluyorsunuz.
 
-Dokuz sınavda Cloze parça uzunluğu **105 ile 217 kelime** arasında değişmiştir (ortanca **140**, ortalama **143,0**; 25 seçenek eklendiğinde bölüm toplamı ortalama **185,2** kelime, soru başına **37,0** kelimedir). Dokuz yılın **9/9’unda** beş boşluk aynı reçeteyi izlemiştir: **1 fiil yapısı**, **1 edat**, **1 edat öbeği**, **1 bağlaç** (7/9’unda doğru cevap zıtlık kategorisindedir; küçük örneklem nedeniyle genel tahmin yapılmaz) ve **1 kelime veya phrasal verb** (7 yılda tekil kelime, 2021 ve 2023’te phrasal verb).
+Bu bölümde en çok işinize yarayabilecek cümle bazen boşluktan sonra geliyor. İncelenen 45 diyaloğun 43'ünde boşluktan sonra en az bir konuşma sırası daha vardı.
+
+> **Ece:** Have you decided how to get to the concert?  
+> **Deniz:** ______  
+> **Ece:** Good idea. Parking near the stadium is a nightmare.
+>
+> *(bu çalışma için yazıldı)*
+
+Deniz'in konsere nasıl gideceğini söylemesi gerekiyor. Son cümleyi okuyunca Ece'nin neden bu fikri beğendiği de ortaya çıkıyor. Örneğin metroya binmekten söz etmiş olabilir.
+
+Yalnızca ilk soruya cevap verebilecek bir sürü cümle yazabilirsiniz. Sonraki konuşmanın da doğal bir karşılık olduğu cümlelerin sayısı çok daha az.
+
+### 49–53 Anlamca en yakın cümle
+
+İngilizce bir cümle veriliyor. Aynı düşünceyi başka kelimelerle en iyi ifade eden seçeneği buluyorsunuz. Bu soru tipine kaynaklarda *restatement* veya *paraphrase* adıyla da rastlayabilirsiniz.
+
+> *The museum was able to reopen only after the repairs were completed.*
+>
+> *The museum could not reopen until the repairs were finished.*
+>
+> *(bu çalışma için yazıldı)*
+
+İkinci cümlede olumsuzluk var, ilkinde yok. Yine de iki cümle aynı zaman ilişkisini anlatıyor.
+
+Bir de *The museum reopened as soon as the repairs were finished* cümlesini düşünün. Burada müzenin tamirat biter bitmez açıldığını söylemiş olduk. İlk cümleden bunu biliyor muyuz?
+
+Bu bölümün zorlayıcı taraflarından biri, beş seçeneğin de başlı başına uzun birer cümle olması. Dokuz yıllık ortalamada verilen cümle yaklaşık 23 kelime, onu karşılaştırdığınız beş seçenek ise toplam 127 kelime.
+
+### 54–58 Duruma uygun ifade
+
+Size bir durum anlatılıyor ve o durumda ne söyleyeceğiniz soruluyor. Birinden ricada bulunmanız, özür dilemeniz, bir öneriyi nazikçe reddetmeniz veya bir arkadaşınızı teselli etmeniz gerekebilir.
+
+Önce durumun sizden beklediği işi Türkçede birkaç kelimeyle ifade etmeyi deneyin.
+
+Diyelim ki bir arkadaşınızın hafta sonu davetini reddedeceksiniz ama onunla başka bir gün buluşmak istiyorsunuz.
+
+> *I can't make it on Saturday. How about Sunday afternoon?*
+>
+> *(bu çalışma için yazıldı)*
+
+Yalnızca cumartesi günü gelemeyeceğinizi söyleyen bir seçenek durumun ilk yarısını karşılar. Diğer gün buluşma isteğiniz hâlâ ortada.
+
+Bazen seçeneklerin hepsi kibar, hepsi dil bilgisi açısından düzgün ve hepsi aynı konuyla ilgili. Aralarındaki farkı, konuşmanın sonunda neyi başarmış olduğunuz belirliyor.
+
+### 59–63 Paragraf tamamlama
+
+Paragraftan bir cümle çıkarılmış. Verilen seçeneklerden hangisi bu boşluğu doldurur?
+
+Dokuz yıldaki 45 sorunun **44'ünde boşluk paragrafın ortasındaydı**. Birinde baştaydı. En sonda boşluk bırakılan soru yoktu.
+
+Bu dağılım, paragrafın iki tarafını birlikte okuma alışkanlığını özellikle değerli kılıyor.
+
+> *The town had only one public library. ______ These two new branches now serve more than 3,000 readers a month.*
+>
+> *(bu çalışma için yazıldı)*
+
+İlk cümleden sonra kasaba hakkında pek çok şey anlatabilirsiniz. Fakat sonraki cümledeki *these two new branches* ifadesinin gönderme yapabileceği iki yeni şubeye ihtiyacınız var.
+
+Bir seçeneği boşluğa yerleştirdikten sonra okumayı orada bırakmayın. Devamındaki *this*, *they*, *such*, *another* gibi kelimelerin neye döndüğünü kontrol edin. Bazen ilk bakışta gayet iyi duran bir cümleyi elemek için tek bir zamir yetiyor.
+
+### 64–75 Çeviri
+
+64–69 arasında İngilizce bir cümlenin Türkçe karşılığını, 70–75 arasında Türkçe bir cümlenin İngilizce karşılığını seçiyorsunuz.
+
+Çeviri çözerken beş seçeneği okuduktan sonra hepsinin birbirine benzemeye başlamasının ölçülebilir bir tarafı var.
+
+Aynı sorudaki seçenekleri ikişer ikişer karşılaştırdım. İki seçenekte ortak olan farklı kelimelerin sayısını, ikisinde kullanılan bütün farklı kelimelerin sayısına böldüm. Buna Jaccard benzerliği deniyor.
+
+Dokuz yılın ortalamasında İngilizceden Türkçeye çeviri sorularındaki Türkçe seçeneklerin benzerliği %51,4. Türkçeden İngilizceye çeviri sorularındaki İngilizce seçeneklerde ise %62,1.
+
+![2018–2026 arasında iki çeviri yönünde seçeneklerin ortalama kelime benzerliği](charts/04-ceviri-benzerligi.png)
+
+İngilizce seçenekler dokuz yılın her birinde bu ölçüye göre daha fazla ortak kelime taşıyor. Türkçe ve İngilizcenin ek ve çekim özellikleri farklı olduğundan iki oranı doğrudan zorluk ölçüsü olarak kullanamayız.
+
+Çeviride küçük bir değişikliğin ne kadar önemli olabileceğine bakalım.
+
+> *The researchers found that the treatment could reduce pain.*
+>
+> Araştırmacılar tedavinin ağrıyı azaltabileceğini buldu.
+>
+> Araştırmacılar tedavinin ağrıyı azalttığını buldu.
+>
+> *(bu çalışma için yazıldı)*
+
+İkinci çeviride İngilizcedeki olasılığı kaybettik. Cümlenin geri kalanı yerli yerinde.
+
+Uzun bir çeviri sorusunda beş seçeneği de baştan sona tekrar tekrar okumak yerine önce özneyi ve ana fiili bulabilirsiniz. Sonra seçeneklerin ayrıldığı yere dönüp zaman, olasılık, neden, koşul ve olumsuzluk gibi anlamları karşılaştırabilirsiniz.
+
+[Çeviri benzerliğinin yıllık değerleri](data/ceviri_ve_kisayollar.csv)
+
+### 76–80 Anlam bütünlüğünü bozan cümle
+
+Son beş soruda beşer cümlelik birer paragraf var. Her paragrafta düşüncenin akışını bozan cümleyi buluyorsunuz.
+
+İncelenen paragraflar 71 ile 138 kelime arasında. Ortanca uzunluk tam 100 kelime.
+
+Burada konu dışına çıkmakla düşüncenin akışını bozmak arasındaki ayrım önemli. Bir paragraf baştan sona trenlerden bahsedebilir. İlk iki cümle trenlerin şehirler arasındaki yolculuk süresini nasıl kısalttığını anlatırken üçüncü cümle lokomotiflerin boya maliyetine geçebilir. Son iki cümle yeniden yolculuk süresine dönüyorsa aradaki cümle de trenlerle ilgili olduğu hâlde akış bozulmuş olur.
+
+Şüphelendiğiniz cümleyi çıkarıp öncesiyle sonrasını arka arkaya okuyun. Özellikle sonraki cümlenin cevap verdiği soruyu düşünün. Bir önceki fikirden doğal olarak oraya gelebiliyor musunuz?
+
+[Komşu cümlelerdeki kelime ortaklığı incelemesi](data/paragraf_tutarliligi.csv)
+
+## Dokuz yıllık YDT incelemesi
+
+Sınavın soru dağılımı dokuz yıldır aynı. Bu, 2018'deki 80 soruyla 2026'daki 80 sorunun önünüze aynı miktarda İngilizce koyduğu anlamına gelmiyor.
+
+### YDT kitapçıkları ne kadar uzadı?
+
+Aşağıdaki sayılarda ortak okuma parçaları bir kez, çevirilerin yalnızca İngilizce tarafı sayıldı. Soru yönergeleri çıkarıldı. Aynı kelime kitapçıkta on kez geçiyorsa on kelime olarak sayılıyor.
+
+| Yıl | İngilizce kelime sayısı | Bunun ne kadarı seçeneklerde? |
+|---|---:|---:|
+| 2018 | 7.292 | 4.175 |
+| 2019 | 7.467 | 4.167 |
+| 2020 | 7.357 | 4.011 |
+| 2021 | 7.239 | 3.940 |
+| 2022 | 7.585 | 4.369 |
+| 2023 | 7.658 | 4.164 |
+| 2024 | 8.573 | 4.916 |
+| 2025 | 8.758 | 5.022 |
+| 2026 | 8.539 | 4.835 |
+
+![YDT kitapçıklarındaki İngilizce kelime sayısının 2018–2026 arasındaki değişimi](charts/01-kitapcik-uzunlugu.png)
+
+İlk altı sınavın ortalaması 7.433 kelime. Son üç sınavın ortalaması 8.623 kelime. Aradaki fark kitapçık başına **1.190 kelime**.
+
+Peki bu fazladan 1.190 kelime nereden geliyor?
+
+Yaklaşık 787'si seçeneklerden. Yani iki dönem arasındaki artışın %66,1'i seçeneklerde gerçekleşmiş.
+
+2018–2023 ile 2024–2026'yı karşılaştırmak elbette olası tercihlerden biri. Sınavları kronolojik sırada tutup her iki tarafta en az üç sınav kalacak şekilde başka yıllardan ayırdığınızda da seçeneklerin artıştaki payı %60,5 ile %66,5 arasında değişiyor.
+
+Bir de 2026'ya dikkat edin. 2025'ten 219 kelime daha kısa. Son üç sınavın üçü de önceki altı sınavdan uzun ama kitapçık her yıl biraz daha uzuyor diyemiyoruz.
+
+[Yıllık kelime sayıları](data/yillik_kelime_sayilari.csv) · [Bölümlerin toplam içindeki payları](data/bolum_kelime_paylari.csv)
+
+### Soru başına en çok nerede İngilizce okuyorsunuz?
+
+Tahmininiz okuma parçalarıysa ilk sırada başka bir bölüm var.
+
+| Soru tipi | Soru başına ortalama İngilizce kelime |
+|---|---:|
+| Paragraf tamamlama | 166,6 |
+| Anlamca en yakın cümle | 150,1 |
+| Diyalog tamamlama | 146,1 |
+| Duruma uygun ifade | 141,3 |
+| Okuma parçaları | 131,7 |
+| Türkçeden İngilizceye çeviri | 130,8 |
+| Anlam bütünlüğünü bozan cümle | 102,9 |
+| Cümle tamamlama | 80,0 |
+| Cloze testi | 37,0 |
+| Kelime ve dil bilgisi | 36,6 |
+| İngilizceden Türkçeye çeviri | 26,6 |
+
+![11 soru tipinde ortak metin, soru kökü ve seçeneklerin soru başına düşen İngilizce kelime sayısı](charts/02-bolum-metin-yapisi.png)
+
+Bir okuma parçasını üç soru paylaşıyor. Paragraf tamamlamada ise her yeni soruyla birlikte yeni bir paragraf ve beş yeni cümle geliyor.
+
+Anlamca en yakın cümlede yalnızca seçenekler soru başına ortalama 126,7 kelime tutuyor. Bu, okuma bölümünde bir soruya düşen metin, soru kökü ve seçeneklerin toplamına oldukça yakın.
+
+Çevirideki büyük farkın nedeni de sayımın yalnızca İngilizceyi kapsaması. İngilizceden Türkçeye çeviride okuduğunuz beş Türkçe seçenek bu tabloda görünmüyor.
+
+Kitapçığın tamamına dönersek beş okuma parçasının tek başına payı **%11,7**. O parçaların soruları ve seçenekleri de eklenince okuma bölümünün payı **%25,2** oluyor.
+
+Dolayısıyla okuma hızınız üzerinde çalışırken yalnızca 29–43 arasındaki sorulara odaklanırsanız sınavın geri kalanında okuduğunuz İngilizcenin büyük kısmını gözden kaçırmış olursunuz.
+
+[Bölümlere göre metin, soru kökü ve seçenek uzunlukları](data/bolum_metin_yapisi.csv)
+
+### Çıkmış YDT kelimeleri tekrar geliyor mu?
+
+2022'den 2026'ya kadar her sınavın ilk dört kelime sorusunu alıp o yıldan önce yapılmış İngilizce YDT'lerde aradım.
+
+Örneğin 2022'deki kelimeler için yalnızca 2018–2021 arasına, 2026'dakiler için 2018–2025 arasına bakıldı. Kelimenin önceki sınavda hangi bölümde geçtiği de kaydedildi.
+
+Beş sınavda toplam 20 kelime sorusu ve 100 seçenek var.
+
+| Önceki YDT'lerde birebir aynı yazımla geçenler | Tüm seçenekler | Doğru cevaplar |
+|---|---:|---:|
+| Kitapçığın herhangi bir yerinde | 46/100 | 12/20 |
+| Yalnızca yanlış seçeneklerde | 18/100 | 4/20 |
+
+İkinci satır ilk satırın içinde. Daha önceki YDT'lerde görülen 46 seçeneğin 18'ine yalnızca yanlış seçeneklerde rastlanmış.
+
+Bence deneme incelemesi açısından en kullanışlı bulgulardan biri bu. Bir kelime sorusunu doğru yaptınız diyelim. Geri kalan dört seçeneğin ikisini hiç bilmiyorsunuz. O sorudan hâlâ öğrenebileceğiniz iki kelime var.
+
+Yanlış seçenekleri çalışırken kelimenin gerçekten ne anlama geldiğini kontrol etmek de önemli. Butler ve Roediger'ın [2008 tarihli çoktan seçmeli test çalışması](https://pubmed.ncbi.nlm.nih.gov/18491500/), yanlış seçeneklerle karşılaşmanın öğrenme üzerindeki olumsuz etkilerinin geri bildirimle azaltılabildiğini gösteriyor. Bu, YDT kelimeleri üzerine yapılmış bir deney değil. Buradan çıkarabileceğimiz daha sınırlı öneri, yanlış seçeneği gördüğümüz hâliyle aklımızda bırakmadan doğru kullanımıyla birlikte incelemek.
+
+Çıkmış sınavlardaki kelimeleri tek tek ayıklamak istemiyorsanız EnglishAFL'nin [YDT Kelime Listesi (1300 kelime)](https://englishafl.site/sayfalar/ydt-kelime-listesi/) 2018–2026 arasındaki 9 YDT ve 19 YDS'den hazırlandı. Her kelimenin Türkçe anlamları, örnek cümleleri ve sınavlarda kaç kez geçtiği var. [Ücretsiz PDF'yi](https://englishafl.site/ydt-yds-kelime-listesi-englishafl.pdf) indirebilir veya [Anki destesini](https://ankiweb.net/shared/info/495098837) kullanabilirsiniz.
 
 <details>
-<summary>Tablo T03 — 2018–2026 Cloze testi yıllık uzunluk ve boşluk türleri (9 sınav)</summary>
+<summary>1.300 kelimelik bir liste geçmiş yıllarda ne kadarını yakalardı? Tarihsel simülasyon ve spaCy kontrolü</summary>
 
-| Yıl | Parça | 25 Seçenek | Bölüm toplamı | Fiil yapısı | Edat | Edat öbeği | Bağlaç | Kelime | Phrasal verb |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2018 | 116 | 41 | 157 | 1 | 1 | 1 | 1 | 1 | 0 |
-| 2019 | 118 | 50 | 168 | 1 | 1 | 1 | 1 | 1 | 0 |
-| 2020 | 157 | 35 | 192 | 1 | 1 | 1 | 1 | 1 | 0 |
-| 2021 | 105 | 47 | 152 | 1 | 1 | 1 | 1 | 0 | 1 |
-| 2022 | 140 | 40 | 180 | 1 | 1 | 1 | 1 | 1 | 0 |
-| 2023 | 142 | 43 | 185 | 1 | 1 | 1 | 1 | 0 | 1 |
-| 2024 | 171 | 41 | 212 | 1 | 1 | 1 | 1 | 1 | 0 |
-| 2025 | 217 | 42 | 259 | 1 | 1 | 1 | 1 | 1 | 0 |
-| 2026 | 121 | 41 | 162 | 1 | 1 | 1 | 1 | 1 | 0 |
-| **Toplam** | **1.287** | **380** | **1.667** | **9** | **9** | **9** | **9** | **7** | **2** |
+Bugün hazırlanmış bir kelime listesini 2022 sınavında deneyip kaç kelimeyi bildiğini saymak yanıltıcı olur. Çünkü 2022 sınavının kendisi de bugünkü listenin kaynakları arasında.
 
-*Kaynak: [`data/cloze_bosluk_turleri.csv`](data/cloze_bosluk_turleri.csv) (NFKC Unicode).*
+Bunun yerine her hedef yıl için yalnızca o tarihten önceki sınavlardan otomatik olarak 1.300 kelime seçildi. İki farklı seçim biçimi karşılaştırıldı.
+
+| 2022–2026 toplamı | Filtresiz liste | Filtreli liste |
+|---|---:|---:|
+| İlk dört sorudaki seçenekler | 19/100 | 36/100 |
+| İlk dört sorudaki doğru cevaplar | 7/20 | 11/20 |
+| Okuma parçalarında karşılanan kelime kullanımları | 3.428/4.583 | 778/4.583 |
+
+İki sütun arasındaki fark, kelime listesi hazırlarken neyi amaçladığınızın sonucu ne kadar değiştirdiğini gösteriyor. Çok sık kullanılan kelimeleri listeye aldığınızda okuma parçalarının büyük bir bölümünü karşılayabilirsiniz. Zaten bildiğiniz yüzlerce kelime de o 1.300 kişilik kontenjana girmiş olur.
+
+Okuma satırında aynı kelimenin her kullanımı ayrı sayılıyor. Bir metindeki kelimelerin belli bir yüzdesini karşılamak, o metnin aynı yüzdesini anlayacağınız anlamına gelmiyor.
+
+Bu otomatik listeler, bugün yayımlanan ve anlamlarıyla örnekleri ayrıca düzenlenen EnglishAFL listesinin geçmiş sürümleri değil. Sonuçlar da listeyi çalışan öğrencilerin sınav performansı olarak yorumlanamaz.
+
+**Kelimenin farklı çekimleri ne olacak?** Ana tekrar hesabı birebir yazıma dayanıyor. Örneğin *develop*, *developed* ve *developing* ayrı biçimler. spaCy ile yapılabilecek lemma kontrolünde bu biçimler bağlama göre aynı sözlük maddesi altında toplanabiliyor. Böyle bir kontrol, yazım tekrarının kaçırdığı çekimleri incelemeye yarar. *Development* gibi türemiş kelimeleri ise kendiliğinden aynı sözcük ailesine katmaz.
+
+Paylaşılan tekrar tablosunda ayrı bir spaCy lemma sonuç serisi bulunmadığından yukarıdaki oranlar birebir yazım ve otomatik liste sonuçlarıyla sınırlı.
+
+[Yıl yıl kelime tekrarları ve 1.300 kelimelik simülasyon](data/kelime_tekrarlari.csv)
 
 </details>
 
-### Cümle tamamlama (21–28)
+### YDT ve YDS arasındaki farklar
 
-Sekiz bağımsız sorunun her birinde yarım bırakılmış bir İngilizce cümleyi dil bilgisi, gönderim ve mantık ilişkisi bakımından doğru tamamlayan yan cümleyi veya ana cümleyi seçmeniz istenir.
+YDT'ye hazırlanırken çıkmış YDS'leri çözmek sık öneriliyor. İki sınavın kitapçıklarını yan yana koyunca bu önerinin hangi bölümlerde daha anlamlı olduğu biraz netleşiyor.
 
-Dokuz sınavdaki 72 sorunun **58’inde (%80,6)** boşluk cümlenin sonunda, **14’ünde (%19,4)** başındadır. Soru başına ortalama **80,0 kelimenin %83,9’u seçeneklerdedir** (12,9 kelime kök, 67,2 kelime seçenek). 2024–2026 dönemindeki 24 sorunun (96 yanlış seçenek) model sınıflandırmasında en büyük grup konu veya anlam bağlantısının kopmasıdır (**69/96**, 23/24 soruda), bunu bağlaç veya anlam yönü çelişkisi (**23/96**, 15/24 soruda) ve gönderim/zaman uyumsuzluğu (**4/96**) izler.
+İncelenen İngilizce YDT ve YDS'lerin ikisinde de 80 soru var. Fakat o 80 sorunun dağılımı farklı.
 
-> **Örnek** *(bu çalışma için yazıldı)*  
-> *Although the coastal rail line reduced travel times between the two towns, ----.*  
-> *Although* zıtlık kurduğu için ikinci yarıda bir sınırlılık veya beklenmedik sonuç gerekir (ör. *maintenance costs remained higher than projected*); nedeni yineleyen veya ilgisiz bir devam bu ilişkiyi bozar.
-
-### Okuma parçaları (29–43)
-
-Beş bağımsız İngilizce okuma parçasının her birine bağlı üçer soru (toplam 15 soru, 75 seçenek) yer alır. Sorular metinde açıkça verilen bilgiyi, çıkarımı, ana fikri, gönderimi veya yazarın tutumunu yoklar.
-
-- **Parça ve tam set hacmi:** Dokuz yıldaki 45 parçanın uzunluğu **152–230 kelime** (ortanca **179**), üç soru kökü ve 15 seçenek eklendiğinde tam set **306–539 kelime** (ortalama **395,1**; soru başına **131,7**) aralığındadır. 45 parçanın **19’unda** 15 seçenek tek başına parçadan uzun, **1’inde** eşittir (2025’te 5/5, 2021’de 0/5). Aynı sınav içi farklı uzunluktaki parça çiftlerinin **30/87’sinde (%34,5)** kök ve seçenekler eklendiğinde uzunluk sıralaması tersine döner; dokuz sınavın **7’sinde** en kısa parça en kısa tam set değildir. Örneğin 2018 (41–43) ve 2019 (38–40) parçalarının ikisi de 182 kelimedir, ancak tam setleri 504’e karşı 375 kelimedir (129 kelime fark); 2022’de 154 kelimelik iki en kısa parçadan biri (*Rosetta Taşı*) 417 kelimeyle yılın en uzun seti olmuştur.
-- **Soru kökü ifadeleri (gözlemlenebilir işaretler):** 135 soru kökünde en sık geçen kalıp ifadeler (birbirini dışlamayan sayımlar): açıkça belirtilen/anlaşılan bilgi (`stated / understood / clear`: **63**), ana fikir/başlık/amaç (**22**), çıkarım (`infer / conclude`: **11**), altı çizili sözcük veya gönderim (**5**), tutum/ton (**1**) ve olumsuzlama/istisna (**1**).
-- **2024–2026 model çeldiricileri:** 45 okuma sorusundaki 180 yanlış seçeneğin **70’i** (37/45 soruda) metinde desteklenmeyen ekleme, **53’ü** (25/45 soruda) metinle doğrudan çelişki, **27’si** özne/sebep-sonuç kayması, **15’i** kapsam daraltma/genişletme, **9’u** aşırı abartı ve **6’sı** yanlış tutum/amaç olarak sınıflandırılmıştır (model yargısıdır, öğrenci hata oranı değildir).
-
-![45 YDT okuma parçasının parça uzunluğu (152–230 kelime) ile toplam okuma seti uzunluğu (306–539 kelime) arasındaki dağılım grafiği: her ikisi de 182 kelime olan 2018 (41–43) ve 2019 (38–40) parçaları sırasıyla 504 ve 375 kelimeyle 129 kelime ayrışıyor; 2022 Rosetta Taşı 154’ten 417’ye çıkarken 2021 (29–31) 306 ile en kısa, 2024 (38–40) 539 ile en uzun set oluyor.](charts/03-okuma-setleri.png)
-
-> **Örnek** *(bu çalışma için yazıldı)*  
-> *Metin cümlesi:* “Bazı kıyı kasabaları, yaz aylarındaki su kesintilerini azaltmak için yağmur suyu depoları kurdu.”  
-> - *Metin dışı ekleme:* “Kasabalar bu depoların maliyetini turizm vergisinden karşıladı.”  
-> - *Doğrudan çelişki:* “Söz konusu kıyı kasabalarının hiçbiri yağmur suyu deposu kurmadı.”  
-> - *Kapsam kayması:* “Ülkedeki tüm kasabalar yaz boyunca su sorununu tamamen çözdü.”
-
-<details>
-<summary>Tablo T06 — 2018–2026 YDT okuma parçaları dizini (45 parça)</summary>
-
-Konu başlıkları bu dizin için yazıldı; ÖSYM metni içermez. 2018–2023 konu kodlamaları öznel olduğu için konu sıralaması verilmez ([`data/okuma_parcalari_45.csv`](data/okuma_parcalari_45.csv)).
-
-| Yıl | Sorular | Konu | Parça | 3 kök | 15 seçenek | Toplam |
-| :--- | :--- | :--- | ---: | ---: | ---: | ---: |
-| 2018 | 29–31 | Satın alma ve duygular | 175 | 32 | 148 | 355 |
-| 2018 | 32–34 | Motosiklet kaskında ekran | 178 | 30 | 149 | 357 |
-| 2018 | 35–37 | Orkestranın gelişimi | 179 | 28 | 177 | 384 |
-| 2018 | 38–40 | Dondurularak saklama | 152 | 29 | 186 | 367 |
-| 2018 | 41–43 | Amazon’da ormansızlaşma | 182 | 34 | 288 | 504 |
-| 2019 | 29–31 | Jesse Jackson ve sivil haklar | 177 | 29 | 142 | 348 |
-| 2019 | 32–34 | Laboratuvarda beyin modeli | 192 | 32 | 190 | 414 |
-| 2019 | 35–37 | Zapotek uygarlığı | 162 | 24 | 184 | 370 |
-| 2019 | 38–40 | Freud ve rüyalar | 182 | 29 | 164 | 375 |
-| 2019 | 41–43 | Ergoterapi | 170 | 29 | 163 | 362 |
-| 2020 | 29–31 | Halüsinasyonlar | 183 | 20 | 162 | 365 |
-| 2020 | 32–34 | İsveç coğrafyası | 181 | 36 | 160 | 377 |
-| 2020 | 35–37 | Britanya’da ada kültürü | 220 | 38 | 128 | 386 |
-| 2020 | 38–40 | Dinozor tüyleri | 181 | 33 | 181 | 395 |
-| 2020 | 41–43 | Amerika’nın yerli halkları | 193 | 41 | 157 | 391 |
-| 2021 | 29–31 | Louvre’da tablo hırsızlığı | 186 | 37 | 83 | 306 |
-| 2021 | 32–34 | Sosyal medya ve yalnızlık | 199 | 25 | 156 | 380 |
-| 2021 | 35–37 | Hititler | 185 | 24 | 136 | 345 |
-| 2021 | 38–40 | Roma’da yapı teknikleri | 204 | 35 | 116 | 355 |
-| 2021 | 41–43 | Sığırların davranışları | 161 | 30 | 127 | 318 |
-| 2022 | 29–31 | Rosetta Taşı | 154 | 19 | 244 | 417 |
-| 2022 | 32–34 | Memelilerde vücut ısısı | 164 | 29 | 165 | 358 |
-| 2022 | 35–37 | İki dillilik ve beyin | 178 | 23 | 197 | 398 |
-| 2022 | 38–40 | Biyolojik çeşitlilik | 154 | 25 | 202 | 381 |
-| 2022 | 41–43 | Diyabet ve prediyabet | 168 | 30 | 127 | 325 |
-| 2023 | 29–31 | İnsansı robotlar | 190 | 43 | 153 | 386 |
-| 2023 | 32–34 | Hayvan takip teknolojileri | 184 | 31 | 178 | 393 |
-| 2023 | 35–37 | Amerika’da ilk yerleşimler | 169 | 21 | 185 | 375 |
-| 2023 | 38–40 | Şikâyet etmenin psikolojisi | 172 | 24 | 132 | 328 |
-| 2023 | 41–43 | Sosyolojinin doğuşu | 165 | 30 | 116 | 311 |
-| 2024 | 29–31 | Yaratıcılığın türleri | 227 | 31 | 220 | 478 |
-| 2024 | 32–34 | Kral Arthur ve Camelot | 207 | 31 | 174 | 412 |
-| 2024 | 35–37 | Antik patojenlerin DNA’sı | 173 | 33 | 212 | 418 |
-| 2024 | 38–40 | Tarih öncesinde kadın avcılar | 203 | 29 | 307 | 539 |
-| 2024 | 41–43 | Çocuk hekimliğinin tarihi | 195 | 49 | 242 | 486 |
-| 2025 | 29–31 | Veba ve genetik miras | 230 | 31 | 255 | 516 |
-| 2025 | 32–34 | Egan’ın öğrenme modeli | 206 | 38 | 270 | 514 |
-| 2025 | 35–37 | İrade ve iç konuşma | 160 | 31 | 186 | 377 |
-| 2025 | 38–40 | Doğal gıdalar ve sağlık | 174 | 30 | 190 | 394 |
-| 2025 | 41–43 | Karate ustası Yamaguchi | 206 | 34 | 215 | 455 |
-| 2026 | 29–31 | Dijital çağın riskleri | 179 | 41 | 153 | 373 |
-| 2026 | 32–34 | Olimpiyatların ekonomisi | 175 | 27 | 240 | 442 |
-| 2026 | 35–37 | Çocuk edebiyatının gelişimi | 173 | 30 | 216 | 419 |
-| 2026 | 38–40 | Eğitimde üretken yapay zekâ | 154 | 35 | 205 | 394 |
-| 2026 | 41–43 | Kara kutunun icadı | 215 | 26 | 196 | 437 |
-
-</details>
-
-### Diyalog tamamlama (44–48)
-
-Beş sorunun her birinde iki kişi arasındaki konuşmanın boş bırakılan sırasını tamamlayan ifadeyi seçmeniz istenir; boşluktan önceki ve sonraki konuşma sıraları birlikte değerlendirilir.
-
-Dokuz sınavdaki 45 diyalogda soru başına ortalama **146,1 İngilizce kelime** yer alır (67,7 diyalog + 78,4 seçenek; sınav başına 730,6 kelime). Konuşma sırası sayısı 31 diyalogda 4, 12 diyalogda 5, 2 diyalogda 6’dır. **45 diyaloğun 43’ünde (%95,6)** boşluktan sonra en az bir konuşma sırası gelir (25’inde sondan bir önceki, 18’inde daha erken bir sırada; yalnız 2’sinde son sırada). Boşluktan önce ortanca **38**, boşluktan sonra ortanca **26 kelime** bulunur. 2024–2026 dönemindeki 15 soruda 60 yanlış seçeneğin **31’i** (15/15 soruda en az bir kez) model sınıflandırmasına göre boşluktan sonraki konuşma sırasıyla uyuşmaz; **18’i** alt konu kaymasıdır.
-
-> **Örnek** *(bu çalışma için yazıldı)*  
-> — Did you manage to book a room?  
-> — ----  
-> — Then we can stay with my aunt instead.  
-> Son cümledeki *instead*, boşluktaki konuşmacının oda ayırtamadığını bildiren bir yanıtla uyumludur.
-
-### Anlamca en yakın cümle (49–53)
-
-Beş sorunun her birinde verilen İngilizce cümleyi anlamı koruyarak farklı sözcük ve sözdizimiyle yeniden ifade eden seçeneği bulmanız beklenir.
-
-Soru başına ortalama **150,1 İngilizce kelimeyle** kitapçığın en yoğun ikinci bölümüdür ve bu metnin **%84,4’ü seçeneklerdedir** (23,4 kelime kök, 126,7 kelime seçenek; sınav başına 750,3 kelime). 2024–2026 dönemindeki 15 soruda (60 yanlış seçenek) model kodlaması beş ana kayma arasında dengeli dağılır: bağlaç mantığının değişmesi (**17/60**, 10/15 soruda), bilgi eksiltme veya ekleme (**12/60**), niceleyici veya derece kayması (**12/60**), kiplik veya niyet değişimi (**10/60**) ve özne/sebep-sonuç kayması (**9/60**).
-
-> **Örnek** *(bu çalışma için yazıldı)*  
-> *Kök:* “Few commuters expected the new ferry timetable to cut delays so quickly.”  
-> *Niceleyici kayması örneği:* “Most commuters expected the new ferry timetable to cut delays so quickly.” — Tek başına *few* yerine *most* kullanılması cümlenin kapsamını ve anlamını tersine çevirir.
-
-### Duruma uygun düşen ifade (54–58)
-
-Beş sorunun her birinde kısa bir günlük veya toplumsal durum anlatılır ve tanımlanan iletişim amacına, tona ve bağlama en uygun sözlü ifadeyi seçmeniz istenir. (Bu soru türü YDS’de bulunmaz.)
-
-Soru başına ortalama **141,3 İngilizce kelime** içerir (43,3 senaryo + 98,0 seçenek; sınav başına 706,4 kelime). 2024–2026 dönemindeki 15 sorunun (60 yanlış seçenek) model sınıflandırmasında **23/60** seçenek (9/15 soruda) senaryoda belirtilen iletişim amacını bozar, **20/60** seçenek (9/15 soruda) üslup veya ton uyumsuzluğu taşır, **12/60** verilen ön koşulla çelişir ve **5/60** aşırı/yetersiz tepki verir.
-
-> **Örnek** *(bu çalışma için yazıldı)*  
-> *Senaryo:* Bir arkadaşınız ödünç aldığı kitabı henüz geri getirmedi; kırıcı olmadan kitaba bu hafta ihtiyacınız olduğunu söylemek istiyorsunuz.  
-> *Amaç/ton ayrımı:* Dil bilgisi açısından kusursuz olan “You never return anything on time” cümlesi, senaryodaki *kırıcı olmama* koşulunu bozar.
-
-### Paragraf tamamlama (59–63)
-
-Beş sorunun her birinde bir cümlesi çıkarılmış kısa bir İngilizce paragrafın akışını önceki ve sonraki cümlelerle uyumlu biçimde tamamlayan seçeneği bulmanız istenir.
-
-Soru başına ortalama **166,6 İngilizce kelimeyle** (78,6 paragraf + 88,0 seçenek; sınav başına 833,1 kelime) YDT’de **soru başına en yüksek basılı metin hacmine** sahip bölümdür. Dokuz sınavdaki 45 sorunun **44’ünde (%97,8)** boşluk paragrafın ortasındadır (yalnız 1 soruda başta, 0 soruda sonda); boşluktan önce ortanca **40**, boşluktan sonra ortanca **36 kelime** yer alır. 2024–2026 dönemindeki 15 soruda (60 yanlış seçenek) model sınıflandırmasında en büyük grup ileriye dönük bağlantının kopması (**21/60**, 6/15 soruda), ardından konu sapması (**17/60**, 8/15 soruda), mantık yönü çelişkisi (**15/60**, 7/15 soruda) ve önceki cümleyle uyumsuzluktur (**7/60**).
-
-> **Örnek** *(bu çalışma için yazıldı)*  
-> *Önceki cümle:* “Early street lamps relied on whale oil.”  
-> *Boşluk:* ----  
-> *Sonraki cümle:* “This shift lowered operating costs across growing cities.”  
-> Sonraki cümledeki *This shift*, boşlukta başka bir yakıt veya aydınlatma yöntemine geçişten söz edilmesini gerektirir.
-
-### Çeviri (64–75)
-
-On iki sorunun altısı İngilizceden Türkçeye (64–69), altısı Türkçeden İngilizceye (70–75) çeviri ister. İngilizce metin sayımında iki yön yapısal olarak ters taraftadır: EN→TR sorularında yalnız İngilizce kökler (soru başına ortalama **26,6 kelime**), TR→EN sorularında ise yalnız beş İngilizce seçenek (soru başına ortalama **130,8 kelime**) sayılır.
-
-- **Seçenek benzerliği (2018–2026):** 108 çeviri sorusunda (1.080 seçenek çifti) seçenekler arasındaki ortalama kelime örtüşmesi (Jaccard benzerliği) her iki yönde de **2024’te zirve yaptı** (**%65,1** EN→TR, **%69,4** TR→EN); 2025 ve 2026 değerleri bu zirvenin altında kaldı. Tekrarlı kelimeleri sayan ölçütte de zirve 2024’tedir (%66,1 ve %67,9).
-- **2024–2026 model çeldiricileri:** Yön başına 18 soruda (72 yanlış seçenek) EN→TR’de özne değişimi **20/72**, bağlaç/yan cümle değişimi **19/72** (12/18 soruda) ve niteleyici bağlantı kayması **19/72** (12/18 soruda) öne çıkar. TR→EN’de ise bağlaç/yan cümle değişimi **30/72** ile açık ara öndedir (16/18 soruda en az bir kez); bunu özne değişimi (**12/72**) ve niteleyici kayması (**12/72**) izler.
-
-![2018–2026 YDT çeviri seçeneklerinde ortalama Jaccard kelime benzerliği: her iki yönde de zirve 2024’te (%69,4 TR→EN ve %65,1 EN→TR) oluştu; 2025 ve 2026 değerleri bu zirvenin altında kaldı.](charts/04-ceviri-benzerligi.png)
-
-<details>
-<summary>Tablo T09 — 2018–2026 çeviri seçenek benzerliği (Jaccard %, 108 soru)</summary>
-
-| Yıl | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | **2024** | 2025 | 2026 |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| EN → TR (%) | 50,7 | 38,6 | 47,5 | 49,3 | 51,5 | 50,7 | **65,1** | 57,0 | 52,2 |
-| TR → EN (%) | 60,1 | 63,7 | 63,8 | 62,4 | 53,6 | 59,9 | **69,4** | 62,8 | 63,2 |
-
-*(Haziran 2025’te [bir öğrencinin forum sorusu](https://www.reddit.com/r/liseliler/comments/1lhphl4) üzerine ölçüldü; tekil bir yıl gözlemi tüm yıllara genellenmez. Tekrarlı biçimler [`data/ceviri_ve_kisayollar.csv`](data/ceviri_ve_kisayollar.csv) dosyasındadır.)*
-
-</details>
-
-### Anlam bütünlüğünü bozan cümle (76–80)
-
-Beş sorunun her birinde Romen rakamlarıyla (I–V) numaralandırılmış beş cümleden oluşan bir paragrafta anlam bütünlüğünü bozan cümleyi bulmanız istenir. Seçenekler yalnızca Romen rakamlarından ibaret olduğu için bu bölümde yalnızca paragraf metni sayılır; doğru cevap konum dağılımları yayın kapsamı dışında bırakılmıştır.
-
-Dokuz sınavdaki 45 paragrafta (225 cümle) paragraf uzunluğu **71–138 kelime** (ortanca **100**, ortalama **102,9**), tekil cümle uzunluğu **9–45 kelime** (ortanca **20**, ortalama **20,6**) aralığındadır. Yüzeysel kelime örtüşmesine dayalı kurallar bu bölümde güvenilir değildir: komşu cümlelerle en az ortak kelimesi olan cümleyi seçen kural, tekil seçim yapılan sorularda kök (lemma) düzeyinde yalnız **3/27**, birebir biçimde **4/26** isabet verir; eşitlik paylaştırmalı puanlar (5,33 ve 6,67 / 45), konum-korumalı rastgele beklentinin (8,18 ve 7,75) altındadır (sekiz ölçütün tamamı [`data/paragraf_tutarliligi.csv`](data/paragraf_tutarliligi.csv) dosyasındadır). Bunun olası açıklamalarından biri, konuyu bozan bir cümlenin paragraftaki anahtar sözcükleri yineleyerek yalnızca bakış açısını veya zaman/konu eksenini değiştirebilmesidir.
-
-### Bölümler arası çeldirici özeti (2024–2026)
-
-**Tablo T04**, 2024–2026 YDT’lerindeki sekiz bölümde (165 soru, 660 yanlış seçenek) model sınıflandırmasına göre en sık görülen birincil çeldirici etiketlerini bir araya getirir. Bunlar seçenek yapısına ilişkin **model sınıflandırmalarıdır**, öğrenci hata oranları değildir (örneğin cümle tamamlamada 69/96, öğrencilerin %72’sinin bu hatayı yaptığı anlamına gelmez).
-
-| Bölüm | En sık birincil etiket | Yanlış seçenek |
-| :--- | :--- | ---: |
-| Cümle tamamlama *(21–28)* | Konu veya anlam bağlantısının kopması | 69 / 96 |
-| Okuma parçaları *(29–43)* | Metin dışı / desteksiz ekleme | 70 / 180 |
-| Diyalog tamamlama *(44–48)* | Sonraki konuşma sırasıyla uyumsuzluk | 31 / 60 |
-| Anlamca en yakın cümle *(49–53)* | Bağlaç mantığının değişmesi | 17 / 60 |
-| Duruma uygun düşen ifade *(54–58)* | İletişim amacının bozulması | 23 / 60 |
-| Paragraf tamamlama *(59–63)* | İleriye dönük bağlantının kopması | 21 / 60 |
-| EN → TR çeviri *(64–69)* | Özne değişimi | 20 / 72 |
-| TR → EN çeviri *(70–75)* | Bağlaç veya yan cümle değişimi | 30 / 72 |
-
-*Tablo T04 · Kaynak: 2024–2026 model sınıflandırması ([`data/celdirici_ozet_2024_2026.csv`](data/celdirici_ozet_2024_2026.csv)).*
-
-<details>
-<summary>İkinci geçiş uyum sayıları ve tüm 40 çeldirici etiketi bağlantısı</summary>
-
-| Bölüm | Etkilenen soru | İkinci geçiş uyumu *(birincil etiket, incelenen seçenek)* |
-| :--- | ---: | ---: |
-| Cümle tamamlama | 23 / 24 | 20 / 20 |
-| Okuma parçaları | 37 / 45 | 33 / 36 |
-| Diyalog tamamlama | 15 / 15 | 10 / 12 |
-| Anlamca en yakın cümle | 10 / 15 | 10 / 12 |
-| Duruma uygun düşen ifade | 9 / 15 | 13 / 16 |
-| Paragraf tamamlama | 6 / 15 | 12 / 12 |
-| EN → TR çeviri | 12 / 18 | 13 / 16 |
-| TR → EN çeviri | 16 / 18 | 14 / 16 |
-
-Sekiz bölümdeki tüm 40 birincil etiketin yıllık sayımları (2024, 2025, 2026) [`data/celdirici_dagilimi_2024_2026.csv`](data/celdirici_dagilimi_2024_2026.csv) dosyasında ve Excel çalışma kitabındaki `Çeldiriciler (2024–2026)` sayfasındadır.
-
-</details>
-
----
-
-## Kitapçık uzunluğu ve metin dağılımı
-
-Dokuz yıllık seride kitapçıktaki toplam İngilizce kelime sayısı 2018–2023 arasında **7.239–7.658** bandında seyrederken, 2024–2026 arasında **8.539–8.758** bandına yükseldi. 2026 toplamı 2025’in altında kaldığı için düzenli bir yıllık artış eğiliminden söz edilemez.
-
-### Yıllara göre kitapçık uzunluğu (2018–2026)
-
-![YDT kitapçığında 2018–2026 yıllık İngilizce kelime dağılımı: her yılda toplamın yarısından fazlası seçenek metinlerinden oluşuyor; 2024–2026 ortalaması (8.623) 2018–2023 ortalamasından (7.433) +1.190 kelime yüksek ve farkın %66,1’i seçeneklerden geliyor.](charts/01-kitapcik-uzunlugu.png)
-
-| Yıl | Seçenekler | Soru kökleri | Okuma + Cloze | Toplam |
-| :--- | ---: | ---: | ---: | ---: |
-| 2018 | 4.175 | 2.135 | 982 | 7.292 |
-| 2019 | 4.167 | 2.299 | 1.001 | 7.467 |
-| 2020 | 4.011 | 2.231 | 1.115 | 7.357 |
-| 2021 | 3.940 | 2.259 | 1.040 | 7.239 |
-| 2022 | 4.369 | 2.258 | 958 | 7.585 |
-| 2023 | 4.164 | 2.472 | 1.022 | 7.658 |
-| **2024** | **4.916** | **2.481** | **1.176** | **8.573** |
-| **2025** | **5.022** | **2.543** | **1.193** | **8.758** |
-| **2026** | **4.835** | **2.687** | **1.017** | **8.539** |
-
-*Tablo T05 · NFKC Unicode; üç sütun her yılda tam olarak toplamı verir ([`data/yillik_kelime_sayilari.csv`](data/yillik_kelime_sayilari.csv)).*
-
-2024’ten 2025’e geçerken beş okuma parçasının toplamı 29 kelime kısalırken (1.005 → 976), kitapçığın tamamı 185 kelime uzadı (8.573 → 8.758). Aşağıdaki betimsel dönem ayrımında (veriyi gördükten sonra seçilen 2018–2023 vs 2024–2026) artışın **%66,1’i seçeneklerden** gelir; her iki dönemin de en az üç sınav içerdiği karşılaştırmalarda, artışın %60,5–%66,5’i seçeneklerden gelir:
-
-| Bileşen | 2018–2023 ort. | 2024–2026 ort. | Fark *(artış payı)* |
-| :--- | ---: | ---: | ---: |
-| **Tüm İngilizce seçenekler** *(okuma seç.: +277,7)* | 4.137,7 | 4.924,3 | **+786,7 (%66,1)** |
-| Soru kökleri *(bağımsız metin ve diyaloglar)* | 2.275,7 | 2.570,3 | +294,7 (%24,8) |
-| Okuma parçaları *(5 ortak parça, bir kez)* | 890,0 | 959,0 | +69,0 (%5,8) |
-| Cloze parçası *(1 ortak parça, bir kez)* | 129,7 | 169,7 | +40,0 (%3,4) |
-| **Toplam İngilizce kelime** | **7.433,0** | **8.623,3** | **+1.190,3 (%100)** |
-
-*(Her satır ayrı yuvarlandığı için alt farklar 1.190,4, paylar %100,1 görünür; yuvarlamasız fark 1.190,33’tür.)*
-
-### Bölümlere göre metin yapısı ve kitapçık payı
-
-Beş okuma parçası tek başına toplam basılı İngilizcenin yalnızca **%11,7’sini** (8.217 / 70.468 kelime) oluşturur; 15 soru kökü ve 75 seçenek eklendiğinde tüm okuma bölümü **%25,2’ye** (17.780 / 70.468) çıkar. Buna karşılık 44–63 ve 76–80 arasındaki 25 soru (diyalog, yakın anlam, durum, paragraf tamamlama ve anlam bütünlüğünü bozan cümle) kitapçığın **%45,1’ini** kaplar. Soru başına bakıldığında ise metin yoğunluğu sıralaması değişir:
-
-![YDT’deki 11 bölümün soru başına ortalama İngilizce metin yapısı (ortak metin, soru kökü/bağlam ve seçenekler): iki taraflı İngilizce bölümlerde Paragraf tamamlama 166,6, Yakın anlam 150,1 (%84 şık), Diyalog 146,1, Durum 141,3 ve Okuma 131,7 kelime; Cümle tamamlama 80,0 (%84 şık), Cloze 37,0 ve İlk 15 soru 36,6 kelimedir. Tek taraflı bölümler altta ayrı gösterilir: TR→EN çeviri 130,8 (yalnız şıklar), Anlam bozan 102,9 (yalnız paragraf), EN→TR çeviri 26,6 (yalnız kök).](charts/02-bolum-metin-yapisi.png)
-
-| Sorular | Bölüm | Soru başı ort. | Seçenek / soru | Yıllık ort. | Kitapçık payı |
-| :--- | :--- | ---: | ---: | ---: | ---: |
-| 59–63 | Paragraf tamamlama *(5)* | **166,6** | 88,0 | 833,1 | %10,6 |
-| 49–53 | Anlamca en yakın cümle *(5)* | 150,1 | 126,7 | 750,3 | %9,6 |
-| 44–48 | Diyalog tamamlama *(5)* | 146,1 | 78,4 | 730,6 | %9,3 |
-| 54–58 | Duruma uygun düşen ifade *(5)* | 141,3 | 98,0 | 706,4 | %9,0 |
-| 29–43 | Okuma parçaları *(15)* | 131,7 | 60,6 | 1.975,6 | %25,2 |
-| 70–75 | TR → EN çeviri *(6, yalnız şıklar)* | 130,8 | 130,8 | 784,9 | %10,0 |
-| 76–80 | Anlam bozan cümle *(5, yalnız paragraf)* | 102,9 | — | 514,4 | %6,6 |
-| 21–28 | Cümle tamamlama *(8)* | 80,0 | 67,2 | 640,3 | %8,2 |
-| 16–20 | Cloze testi *(5)* | 37,0 | 8,4 | 185,2 | %2,4 |
-| 1–15 | Kelime ve dil bilgisi *(15)* | 36,6 | 11,5 | 549,6 | %7,0 |
-| 64–69 | EN → TR çeviri *(6, yalnız kök)* | 26,6 | — | 159,3 | %2,0 |
-| **1–80** | **Toplam (9 yıllık ortalama)** | **97,9** | **55,0** | **7.829,8** | **%100** |
-
-*Tablo T02 · Kaynak: [`data/bolum_metin_yapisi.csv`](data/bolum_metin_yapisi.csv) ve [`data/bolum_kelime_paylari.csv`](data/bolum_kelime_paylari.csv) (NFKC Unicode; `—` yapısal olarak İngilizce seçenek bulunmadığını gösterir).*
-
-<details>
-<summary>Okuma sorularında yüzeysel tahmin kuralları (2018–2026 · 135 soru)</summary>
-
-| Kural | Soru sayısı | Doğru *(eşitlik paylaştırmalı)* | Rastgele beklenti |
-| :--- | ---: | ---: | ---: |
-| En uzun seçenek *(2018–2026)* | 135 | 32,63 | 27,00 |
-| En uzun seçenek *(2024–2026)* | 45 | 9,00 | 9,00 |
-| En kısa seçenek *(2018–2026)* | 135 | 18,05 | 27,00 |
-| Parçayla en çok ortak anlamlı kelime *(2018–2026)* | 135 | 25,33 | 27,00 |
-
-En uzun seçenek kuralı yıllar arasında yüksek oynaklık gösterir (2019’da 7,0/15, 2025’te 1,5/15) ve 2024–2026 döneminde tam rastgele beklentiye (%20) eşittir ([`data/ceviri_ve_kisayollar.csv`](data/ceviri_ve_kisayollar.csv)).
-
-</details>
-
----
-
-## Kelime dağarcığı ve tekrar
-
-2022–2026 arasındaki her YDT’yi yalnızca kendisinden önceki takvim yıllarındaki YDT’lerle (2018’den itibaren) karşılaştırarak ilk dört kelime sorusundaki (Q1–4) 100 seçeneğin ve 20 doğru cevabın birebir yazım tekrarını ölçtük (**Tablo T07**):
-
-| Önceki YDT’lerdeki konumu (2018–önceki yıl) | Seçenek (/100) | Doğru cevap (/20) |
-| :--- | ---: | ---: |
-| Parça veya soru köklerinde geçti | 24 | 8 |
-| Yalnızca yanlış seçeneklerde geçti *(17 farklı kelime)* | 18 | 4 |
-| Diğer seçeneklerde geçti *(1 yalnız doğru, 3 karma)* | 4 | 0 |
-| **Toplam önceki YDT’de geçen** | **46** | **12** |
-| Önceki YDT’lerde geçmedi | 54 | 8 |
-
-*Tablo T07 · Kaynak: 2018–2026 YDT havuzu ([`data/kelime_tekrarlari.csv`](data/kelime_tekrarlari.csv); ASCII ve NFKC Unicode birebir aynıdır).*
-
-Önceki yıllarda yalnızca yanlış seçeneklerde görünen 18 seçeneğin (yıllara göre 2, 3, 3, 4, 6) 12’si kelime sorusu dışındaki bölümlerin (okuma 6, paragraf tamamlama 2, diyalog 2, cümle tamamlama 2, TR→EN çeviri 1, durum 1; çoklu geçiş nedeniyle 14 etiket) yanlış seçeneklerinden geldi. Dört doğru cevabın ikisi 2022’de, ikisi 2025’te çıktı; diğer üç yılda sıfır.
-
-Tekrar sayıları tek başına puan artışı kanıtlamaz; bununla birlikte [Butler & Roediger (2008)](https://pubmed.ncbi.nlm.nih.gov/18491500/) çoktan seçmeli test sonrası geri bildirimin sonraki çeldirici hatalarını azalttığını gösterir. Okuma ve deneme sırasında karşılaştığınız kelimeleri kaydetmek için [EnglishAFL Sözlük](https://sozluk.englishafl.site) kullanılabilir. Elle düzenlenen güncel derlemeler ise 28 sınavdan oluşturulan ücretsiz [YDT Kelime Listesi (1300 kelime)](https://englishafl.site/sayfalar/ydt-kelime-listesi/) ([PDF, 98 sayfa](https://englishafl.site/ydt-yds-kelime-listesi-englishafl.pdf) · [Anki](https://ankiweb.net/shared/info/495098837)) ve 3239 kelimelik [Extended sürümüdür](https://englishafl.site/ydt-yds-kelime-listesi-extended-englishafl.pdf) ([Anki](https://ankiweb.net/shared/info/2034804184) · [GitHub](https://github.com/Kayra0Z/ydt-kelime-listesi)); bu güncel listeler aşağıdaki otomatik tarihsel simülasyonla karıştırılmamalıdır.
-
-<details>
-<summary>1.300 kelimelik otomatik tarihsel simülasyon ve kök (lemma) kontrolü</summary>
-
-2022–2026 YDT’lerinin her biri için yalnızca önceki yılların YDT ve YDS kitapçıklarından (13–26 sınav) otomatik 1.300 kelimelik iki liste üretildiğinde (gözlemlenen çekimli biçimler dahil, ASCII):
-
-| Önceki sınavlardan otomatik seçilen 1.300 kelime | Okuma parçalarındaki geçişler | Kelime seçenekleri (/100) | Doğru cevaplar (/20) |
-| :--- | ---: | ---: | ---: |
-| Filtresiz sıklık sıralaması *(kitapçık sayısı)* | 3.428 / 4.583 | 19 | 7 |
-| Filtreli seçim *(keep + review)* | 778 / 4.583 | 36 | 11 |
-
-Filtresiz sıklık listesi yüksek frekanslı genel kelimeleri topladığı için okuma geçişlerinde yüksek örtüşme verir, kelime sorularında geride kalır; temel kelimeleri eleyen filtreli seçimde yön tersine döner. Ayrı bir `spaCy` kök (lemma) kontrolünde yalnız yanlış seçenek tekrarı **20/100** ve **6/20**’ye çıkar, ancak kök eşleştirmesi sözcük türü değişimlerini birleştirebildiği için ana tablo birebir yazımı kullanır.
-
-</details>
-
----
-
-## YDT ve YDS karşılaştırması
-
-YDS çözmenin YDT puanına doğrudan etkisini ölçen kontrollü bir çalışma literatür taramamızda (ERIC, PubMed ve DergiPark) bulunamadı; yapısal benzerlik bir etki büyüklüğü değildir. 18 alt tür 11 geniş soru ailesinde toplandığında her ailedeki asgari soru sayılarının toplamı **67/80**’dir (ortak bir aileye giren tüm YDT soruları sayılırsa **75/80**).
-
-### Yapısal karşılaştırma
-
-*(Soru sayıları 18 alt bölümle [`data/sinav_yapisi.csv`](data/sinav_yapisi.csv) dosyasında ve Tablo T01’de yer alır.)*
-
-| Özellik | YDT *(9/9 sınav)* | YDS *(19/19 sınav)* |
-| :--- | ---: | ---: |
-| Toplam soru ve süre | 80 soru · 120 dk | 80 soru · 180 dk |
-| Yanlış cevap kuralı | 4 yanlış 1 doğruyu götürür | Yanlışlar dikkate alınmaz |
-| İlk bölüm *(kelime + dil bilgisi)* | 15 | 16 |
-| Cloze testi *(YDT 1×5 · YDS 2×5)* | 5 | 10 |
+| Soru tipi | YDT | YDS |
+|---|---:|---:|
+| Kelime, phrasal verb ve dil bilgisi | 15 | 16 |
+| Cloze testi | 5 | 10 |
 | Cümle tamamlama | 8 | 10 |
-| Okuma parçaları *(YDT 5×3 · YDS 5×4)* | 15 | 20 |
+| Okuma parçaları | 15 | 20 |
 | Diyalog tamamlama | 5 | 5 |
 | Anlamca en yakın cümle | 5 | 4 |
-| Duruma uygun düşen ifade | 5 | 0 |
+| Duruma uygun ifade | 5 | 0 |
 | Paragraf tamamlama | 5 | 4 |
-| Çeviri *(YDT 6+6 · YDS 3+3)* | 12 | 6 |
+| İngilizceden Türkçeye çeviri | 6 | 3 |
+| Türkçeden İngilizceye çeviri | 6 | 3 |
 | Anlam bütünlüğünü bozan cümle | 5 | 5 |
+| **Toplam** | **80** | **80** |
 
-*İlk 15/16 farkı: YDS’de 5 kelime ve 3 tekli bağlaç vardır; YDT’deki 13. soru (quantifier/determiner) YDS’de bulunmaz.*
+YDS'de iki cloze metni var. Okuma parçalarının her birine dört soru bağlı. YDT'deki duruma uygun ifade bölümünün ise YDS'de karşılığı yok. Çeviri sorularının sayısı da YDT'dekinin yarısı.
 
-### Okuma parçaları (2018–2026 · Tablo T10)
+#### YDS paragrafları daha mı uzun?
 
-| Ölçüt *(ASCII, yıllık ort.)* | YDT *(45 parça)* | YDS *(95 parça / 87 blok)* | YDS yüksek yıl |
-| :--- | ---: | ---: | :---: |
-| Parça uzunluğu *(kelime)* | 182,8 | 215,1 | 9/9 |
-| Cümle sayısı | 8,60 | 10,02 | 8/9 |
-| Ortalama cümle uzunluğu *(kelime)* | 22,18 | 22,07 | 4/9 |
-| Tam blok *(parça + kök + şıklar)* | 395,4 | 504,7 | 9/9 |
-| **Soru başına blok** *(3 vs 4 soru)* | **131,8** | **126,2** | **2/9** |
-| NAWL 1.2 akademik kelime | %2,52 | %3,09 | 7/9 |
+Evet. İncelenen dokuz yılın her birinde YDS'nin ortalama okuma parçası YDT'ninkinden uzun.
 
-OCR işaretli 20 YDS parçası çıkarıldığında yapılan ek duyarlılık hesabında da yön değişmez (212,3 kelime ve soru başına 121,3; ana seri [`data/ydt_yds_karsilastirma.csv`](data/ydt_yds_karsilastirma.csv) dosyasındadır).
+| 2018–2026 ortalaması | YDT | YDS |
+|---|---:|---:|
+| Bir okuma parçası | 182,8 kelime | 215,1 kelime |
+| Parça, sorular ve seçeneklerin tamamı | 395,4 kelime | 504,7 kelime |
+| Parçaya bağlı soru sayısı | 3 | 4 |
+| Soru başına düşen toplam | 131,8 kelime | 126,2 kelime |
 
-![2018–2026 YDT ve YDS okuma karşılaştırması (ASCII sayımı): YDS parçaları 9/9 yılda daha uzun (215,1 vs 182,8 kelime), ancak parça başına 4 soru nedeniyle soru başına tam blok YDT’de 7/9 yılda daha yüksek (131,8 vs 126,2 kelime).](charts/05-ydt-yds-okuma.png)
+![YDT ve YDS'de yıllara göre ortalama okuma parçası uzunluğu ve soru başına düşen kelime sayısı](charts/05-ydt-yds-okuma.png)
 
-### Eşit kelime bütçesinde kelime örtüşmesi (Tablo T11)
+YDS'de ortalama 32 kelime daha uzun bir parça okuyorsunuz. Ama o parçayı dört soru için kullanıyorsunuz. Soruları ve seçenekleri ekleyip soru sayısına böldüğümüzde dokuz yıllık ortalamada YDT biraz öne geçiyor.
 
-2022–2026 YDT’lerindeki ilk dört kelime sorusunun 100 seçeneği için, önceki her takvim yılından birer kitapçık ve yıl başına eşit kelime sayısı yerine koymadan çekildiğinde oluşan kesin beklenen eşleşmeler (hipergeometrik olasılık):
+Bu karşılaştırmada iki sınav için aynı kelime sayım yöntemi kullanıldı. Önceki bölümde YDT için gördüğünüz 131,7 ile buradaki 131,8 arasındaki küçük fark bundan kaynaklanıyor.
 
-| Önceki havuz *(eşit bütçe)* | Yıl başına kelime | Önceki YDT’den beklenen (/100) | Önceki YDS’den beklenen (/100) |
-| :--- | ---: | ---: | ---: |
-| Tüm İngilizce metin | 7.103 | 44,90 | 54,50 |
-| Parçalar ve soru kökleri | 3.119 | 23,06 | 26,65 |
-| Tüm İngilizce seçenekler | 3.564 | 35,05 | 45,22 |
-| Okuma parçaları | 818–866 | 9,42 | 12,25 |
-| Yalnız kelime sorusu seçenekleri | 20 | 10,00 | 6,69 |
+#### YDS'de gördüğünüz kelimeler YDT'de karşınıza çıkıyor mu?
 
-*Tablo T11 · Satırlar ayrı örneklemlerdir ve toplanmaz; 2026 diliminde tüm-metin yönü tersine döner. Önceki yılların tüm YDT ve YDS kitapçıkları tam uzunluklarıyla birleştirildiğinde ham eşleşme 77/100 seçenek ve 18/20 doğru cevaptır ([`data/ydt_yds_esit_butce.csv`](data/ydt_yds_esit_butce.csv)).*
+2018–2026 arasında YDT'den çok daha fazla YDS kitapçığı var. Bütün eski YDS'leri bütün eski YDT'lerle karşılaştırırsak daha büyük bir arşive baştan avantaj vermiş oluruz.
 
----
+Bunu dengelemek için iki taraftan da yıl başına aynı sayıda kelime alınsaydı 2022–2026 YDT'lerinin ilk dört sorusundaki 100 seçenekten kaçına daha önce rastlamayı beklerdik diye baktım.
 
-## Veri, yöntem ve kaynaklar
+| Önceki sınavlarda bakılan yer | YDT'den beklenen eşleşme | YDS'den beklenen eşleşme |
+|---|---:|---:|
+| İngilizce metnin tamamı | 44,9 | 54,5 |
+| Parçalar ve soru kökleri | 23,1 | 26,7 |
+| Bütün İngilizce seçenekler | 35,1 | 45,2 |
+| Yalnızca okuma parçaları | 9,4 | 12,3 |
+| Yalnızca kelime sorularının seçenekleri | 10,0 | 6,7 |
 
-### Üç bilgi katmanı
+Bunlar eşit büyüklükte örneklerden beklenen eşleşme sayıları olduğu için ondalıklı. Satırlar farklı karşılaştırmalar, birbirine eklenmiyor.
 
-Bu belgede yer alan bulgular üç farklı kanıt düzeyinden gelir ve ilgili tablolarda ayrı belirtilir:
+YDS'nin kitapçık geneline yayılan kelime dağarcığında YDT için malzeme var. Fakat yalnızca kelime sorularının seçeneklerine baktığımızda bu kez önceki YDT'ler önde.
 
-- **ÖSYM kuralları:** Sınav süresi, soru sayısı, yanlış-doğru kuralı ve DİL/Y-DİL puanlama ilkeleri resmi ÖSYM YKS/YDS kılavuzlarına dayanır.
-- **Kitapçık ölçümleri:** 2018–2026 arasındaki 9 YDT (720 soru; tüm anahtarlar yerel PDF cevap anahtarlarıyla, 1–80 sıra ve parça bağlantıları yapısal kontrollerle doğrulandı) ve 19 YDS (1.520 soru; 87 tam okuma bloğu, 44 boş seçenek ve 20 OCR işaretli parça kayıtlı) kitapçığından üretilen yeniden üretilebilir sayımlardır.
-- **Model sınıflandırmaları:** 2024–2026 dönemindeki 8 bölümde yer alan 660 yanlış seçeneğin çeldirici etiketleri model yargılarıdır; alt örneklemlerde ikinci geçiş uyumu raporlanmıştır ancak bunlar öğrenci hata istatistiği değildir.
+YDS çözecekseniz ilk birkaç kelime sorusunu yapıp kitapçığı kapatmak yerine bir okuma parçasını veya cümle tamamlama bölümünü de baştan sona incelemek için iyi bir neden bu.
 
-### Sayım kuralları ve sınırlılıklar
+[Okuma karşılaştırmasının yıllık değerleri](data/ydt_yds_karsilastirma.csv) · [Eşit kelime sayısıyla yapılan karşılaştırma](data/ydt_yds_esit_butce.csv)
 
-- **Kelime sayımı:** YDT kitapçık uzunlukları, bölüm anatomisi, Cloze sayımları ve 45 parça dizini NFKC Unicode kuralıyla (`[^\W\d_]+(?:['’-][^\W\d_]+)*`) sayıldı; ortak parçalar bir kez, çevirilerin yalnız İngilizce tarafı alındı, yönergeler ve Romen rakamları (I–V) çıkarıldı. Orijinal ASCII sayımıyla dokuz yıllık fark `-31` kelimedir (okuma parçalarında 8 kelime; 2018–2023 vs 2024–2026 farkı ASCII’de +1.199,2, Unicode’da +1.190,3). YDT–YDS okuma karşılaştırması ve 1.300 kelimelik simülasyon ASCII kullanır.
-- **Bölüm içi kontroller:** Diyalog konuşmacı eşleştirmesinde Türkçe büyük harf (`ÇĞİÖŞÜ`) destekli düzenli ifade kullanıldı (45/45 diyalogda 4–6 konuşma sırası). Cloze boşluk sınıflandırmasında 45/45 boşluk sıfır sınıflandırılmamış öğeyle doğrulandı.
-- **Sınırlılıklar:** Öğrenci cevap verisi olmadığı için sınav zorluğu, çözme süresi, tekrar okuma miktarı veya puan artışı ölçülemez. Seçenek harfi (A–E) ve Q76–80 doğru cevap konum dağılımları, öznel konu sıralamaları ve sınav öncesi sürümü doğrulanmamış parça kaynağı atıfları kapsam dışındadır. Bu depoda ÖSYM soru metni, parça alıntısı veya cevap anahtarı bulunmaz; tüm metin örnekleri bu çalışma için yazılmıştır.
+#### Peki YDS daha mı zor?
+
+Bir kitapçıktaki kelimeleri sayabiliyoruz. Kaç tanesinin size yabancı geleceğini, hangi cümleyi ikinci kez okuyacağınızı veya iki seçenek arasında ne kadar kalacağınızı kitapçıktan öğrenemiyoruz.
+
+Zorluk karşılaştırması için benzer yeterlikteki adayların iki sınavdaki performansına, soruların doğru cevaplanma oranlarına ve sınav koşullarına da ihtiyaç var. İki farklı aday grubunun sınav ortalamalarını yan yana koymak bu sorunu tek başına çözmez.
+
+YDS çalışmanın YDT puanını ne kadar artırdığını doğrudan ölçen kontrollü bir çalışmaya da rastlamadım. [Pan ve Rickard'ın öğrenmenin aktarımı üzerine meta-analizi](https://pubmed.ncbi.nlm.nih.gov/29733621/), bir görevde yapılan alıştırmanın başka görevlere ne ölçüde taşınabildiğini daha genel düzeyde inceliyor. Buradan YDT için belirli bir net artışı çıkaramayız.
+
+YDS'yi ek okuma ve soru kaynağı olarak kullanırdım. Sınav provası yapacağım zaman ise soru sırası, çeviri sayısı ve süre dağılımı bakımından gireceğim sınava en yakın olan YDT'yi seçerdim.
+
+## Bu verilerden çalışırken nasıl yararlanabilirsiniz?
+
+### Okumayı sınav sorularıyla sınırlamayın
+
+Bir YDT kitapçığında sekiz binin üzerinde İngilizce kelimeyle karşılaşabiliyorsunuz. Bunun büyük kısmı da bir cümleyi okuyup hemen ardından ona çok benzeyen birkaç cümleyi daha okuyarak geçiyor.
+
+Bu kadar İngilizceyi rahat okuyabilmek için sınav döneminin dışında da okuyabileceğiniz bir şey bulmanızı öneririm. Roman olur, kısa hikâye olur, merak ettiğiniz bir konuyla ilgili yazılar olur. Bir kitabın her cümlesinde sözlük açmanız gerekiyorsa daha kolay bir kitap seçebilirsiniz.
+
+Çıkmış sınavlardaki konu çeşitliliği de buna izin veriyor. Bir yıl müze hırsızlığı, başka bir yıl hayvan davranışları, bir sonraki yıl robotlar hakkında okuyorsunuz. Her konuyu önceden öğrenmeye çalışmak yerine yabancı bir konuda yazılmış İngilizceyi takip edebilmeye alışmak daha makul.
+
+### Denemeden sonra doğru yaptığınız sorulara da dönün
+
+Bir soruyu neden yanlış yaptığınızı biliyorsanız bir sonraki çalışmanızı seçmek kolaylaşıyor. Doğru yaptığınız hâlde iki seçenek arasında kaldığınız sorular için de aynısı geçerli.
+
+Örneğin inceleme sırasında şöyle kısa notlar tutabilirsiniz.
+
+| Denemede ne oldu? | Sonrasında neye bakabilirsiniz? |
+|---|---|
+| Kelime sorusunu yaptım ama üç seçeneği bilmiyordum. | Bilmediğiniz kelimeleri örnek cümleleriyle inceleyin. |
+| Parçayı anladım, iki seçenek arasında kaldım. | İki seçeneğin ayrıldığı ifadeyi ve metindeki karşılığını bulun. |
+| Diyalogdaki ilk soruya uygun bir cevap seçtim. | Boşluktan sonraki kişinin neye cevap verdiğini kontrol edin. |
+| Çeviride bütün kelimeleri biliyordum. | Özne, olumsuzluk, zaman ve olasılık bildiren yapıları karşılaştırın. |
+| Son bölüme yeterli zaman kalmadı. | Bir sonraki denemede bölüm değiştirdiğiniz saatleri kaydedin. |
+
+“Paragraftan üç yanlışım var” bilgisiyle “Üçünde de seçenekteki genellemeyi fark etmedim” bilgisi sizi farklı çalışmalara götürüyor.
+
+### Kelimeleri tekrar karşılaşacağınız şekilde çalışın
+
+Bir listede yüzlerce kelimenin Türkçe karşılığını arka arkaya okumak kolay. Bir hafta sonra İngilizcesini gördüğünüzde anlamını hatırlamak daha güç.
+
+Okuma ve deneme sırasında karşılaştığınız kelimeleri [EnglishAFL Sözlük](https://sozluk.englishafl.site) üzerinde kaydedebilir veya Anki kullanıyorsanız kendi kartlarınıza ekleyebilirsiniz. Kartın bir yüzünde bütün paragrafın bulunmasına gerek yok. Kelimenin hangi anlamda kullanıldığını görebileceğiniz kısa bir cümle çoğu zaman yeterli.
+
+Bir kelimeyi farklı bir kitapta veya yazıda tekrar gördüğünüzde de o cümleye dikkat edin. İlk öğrendiğiniz Türkçe karşılık burada da uyuyor mu? Başka bir edatla mı kullanılmış? Bu kez isim hâli mi karşınıza çıkmış?
+
+### Son yıllara ait birkaç sınavı süreli çözmek için ayırın
+
+2018 ve 2019 sınavları soru tiplerini tanımak için hâlâ gayet kullanışlı. Ancak son üç kitapçığın ortalama 1.190 kelime daha uzun olduğunu da biliyoruz.
+
+Bu yüzden süre konusunda yalnızca eski sınavlardan aldığınız sonuca güvenmeyin. Daha yakın tarihli birkaç YDT'yi önceden sorularına bakmadan, 120 dakika içinde çözmek için ayırın.
+
+Öğretmenseniz aynı sınıfta iki farklı denemeden sonra öğrencilerin hangi bölümde ne kadar zaman geçirdiğini karşılaştırabilirsiniz. Özellikle 44–63 arasındaki 20 soruya bakmaya değer. Diyalog, anlamca en yakın cümle, duruma uygun ifade ve paragraf tamamlama bölümlerinin dördünde de soru başına düşen İngilizce miktarı okuma bölümünün üzerinde.
+
+## Veriler ve indirilebilir dosyalar
+
+Hesapları kendiniz incelemek, bir grafiği dersinizde kullanmak veya belirli bir soru tipine ait verileri ayırmak isterseniz dosyalar burada.
+
+- [YDT analizi 2018–2026, Excel çalışma kitabı](ydt-analiz-2018-2026.xlsx) — 10 çalışma sayfası.
+- [Veri sözlüğü ve 16 CSV dosyasının dizini](data/README.md) — sütun açıklamaları, sayım kuralları ve tablo kimlikleri.
+- [Grafikleri oluşturan Python kodu](charts/build_charts.py).
+
+### Ek incelemeler
 
 <details>
-<summary>Duyarlılık kontrolleri (dört sayım kuralı ve aynı yıl sızıntı testi)</summary>
+<summary>2024–2026 YDT'lerinde 660 yanlış seçenek hangi nedenlerle eleniyor?</summary>
 
-- **Okuma seti sıra değişimi:** `unicode` 30/87 (%34,5), `ascii` 31/88 (%35,2), sayı/yılları dahil eden `alnum` 29/87 (%33,3) ve `whitespace` 30/88 (%34,1; 1 tam set eşitliği). Dokuz sınavın 7’sindeki en kısa parça uyumsuzluğu dört kuralda da korunur.
-- **Kelime tekrarı doğrulaması:** Her hedef YDT (2022–2026) için havuz bir önceki takvim yılının sonunda donduruldu. ASCII ve NFKC Unicode her yılda ve her eşleşen seçenekte birebir aynı sonucu verdi; yerel incelemede 22 seçenek-özel eşleşmede çıkarma hatası bulunmadı. Aynı kitapçığın kelime dışı bölümleri eklendiğinde birebir biçimde yeni eşleşme eklenmez (1 çeldirici karma seçenek grubuna kayar).
-- **YDT–YDS eşit ağırlık:** Okuma karşılaştırması önce oturum, sonra yıl ortalaması alarak dokuz yılı eşit ağırlıkla karşılaştırır.
+Çoktan seçmeli bir soruda doğru cevap dışındaki seçeneklere çeldirici deniyor. Bu incelemede son üç YDT'nin sekiz bölümündeki 165 sorunun 660 yanlış seçeneği bir dil modeliyle sınıflandırıldı.
+
+Her yanlış seçeneğe, neden elenebileceğini açıklayan bir ana etiket verildi. Aşağıda her bölümde en sık kullanılan etiket yer alıyor.
+
+**Bunlar modelin metin hakkındaki değerlendirmeleri.** Öğrencilerin hangi seçeneği işaretlediğini veya neden yanlış yaptığını gösteren veriler değil.
+
+| Bölüm | En sık verilen açıklama | Yanlış seçenek | En az bir örnek bulunan soru |
+|---|---|---:|---:|
+| Cümle tamamlama | Konu veya anlam bağlantısının kopması | 69/96 | 23/24 |
+| Okuma parçaları | Metnin desteklemediği bir bilginin eklenmesi | 70/180 | 37/45 |
+| Diyalog tamamlama | Sonraki konuşma sırasıyla uyumsuzluk | 31/60 | 15/15 |
+| Anlamca en yakın cümle | Bağlacın kurduğu ilişkinin değişmesi | 17/60 | 10/15 |
+| Duruma uygun ifade | İletişim amacının bozulması | 23/60 | 9/15 |
+| Paragraf tamamlama | Sonraki cümleyle bağlantının kopması | 21/60 | 6/15 |
+| İngilizceden Türkçeye çeviri | Öznenin değişmesi | 20/72 | 12/18 |
+| Türkçeden İngilizceye çeviri | Bağlacın veya yan cümlenin değişmesi | 30/72 | 16/18 |
+
+Örneğin okuma bölümündeki 70/180, modelin 180 yanlış seçeneğin 70'inde metnin desteklemediği bir ekleme gördüğü anlamına geliyor. Aynı soruda bu türden birden fazla seçenek bulunabildiği için soru ve seçenek sayıları farklı.
+
+Bir seçeneğin birden çok kusuru olabilir. Bunlardan hangisinin ana neden sayılacağı yoruma açık. İkinci bir sınıflandırma geçişinde aynı etiketin ne sıklıkla verildiğine ilişkin sayılar da dosyalarda mevcut. İki geçişin aynı sonuca varması, etiketin bağımsız bir uzman tarafından doğrulandığı anlamına gelmiyor.
+
+[Özet tablo](data/celdirici_ozet_2024_2026.csv) · [Tüm etiketler ve yıllık dağılımları](data/celdirici_dagilimi_2024_2026.csv) · [Okuma sorularının ayrıntıları](data/okuma_celdirici_2024_2026.csv)
 
 </details>
 
-### İndirilebilir dosyalar, lisans ve atıf
+<details>
+<summary>En uzun seçeneği işaretlemek veya ortak kelimeleri saymak işe yarıyor mu?</summary>
 
-Başlıca toplu tablolar 10 sayfalık Excel çalışma kitabında ([`ydt-analiz-2018-2026.xlsx`](ydt-analiz-2018-2026.xlsx)) ve 16 UTF-8 CSV dosyasında ([`data/README.md`](data/README.md)) sunulur. Beş grafik doğrudan `data/` klasöründen [`charts/build_charts.py`](charts/build_charts.py) ile yeniden üretilebilir.
+Dokuz YDT'deki 135 okuma sorusunda, cümlenin anlamına bakmadan uygulanabilecek üç basit kural denendi. Birden fazla seçenek eşit durumdaysa puan aralarında paylaştırıldı. Örneğin en uzun iki seçenekten biri doğruysa o soruya 0,5 puan verildi.
 
-Bu analiz Kayra tarafından [EnglishAFL](https://englishafl.site) için hazırlanmıştır. EnglishAFL, ÖSYM’den bağımsız, ücretsiz ve reklamsız bir eğitim projesidir ([YDT’ye Nasıl Çalışılır?](https://englishafl.site/sayfalar/ydt-nasil-calisilir/) · [Telegram](https://t.me/s/englishafl)).
+| Seçim kuralı | Sınav başına ortalama isabet, 15 soru üzerinden |
+|---|---:|
+| En uzun seçeneği seçmek | 3,63 |
+| En kısa seçeneği seçmek | 2,01 |
+| Parçayla en fazla ortak kelime taşıyan seçeneği seçmek | 2,81 |
+| Beş seçenek arasında rastgele seçimin beklenen değeri | 3,00 |
 
-**Önerilen atıf:** Kayra (2026). *İngilizce YDT Analizi (2018–2026)*, Tablo T06, “45 YDT okuma parçası ve toplam soru setleri”. EnglishAFL (`CITATION.cff`). Depodaki tüm metin, veri, grafik ve grafik üretim kodu tek lisans altında **CC BY 4.0** ile paylaşılmıştır (`LICENSE`).
+Bunlar net hesabı yapılmadan önceki isabet puanları.
 
-- [ÖSYM YKS kılavuz ve duyuru sayfası](https://www.osym.gov.tr/TR,14902/yks-yuksekogretim-kurumlari-sinavi.html) ve [ÖSYM YDS sayfası](https://www.osym.gov.tr/TR,8832/yds-yabanci-dil-bilgisi-seviye-tespit-sinavi.html) — resmi sınav kuralları ve puanlama çerçevesi.
-- [Butler & Roediger (2008)](https://pubmed.ncbi.nlm.nih.gov/18491500/) — çoktan seçmeli test sonrası geri bildirimin sonraki çeldirici hatalarına etkisi (dolaylı kanıt).
-- [Pan & Rickard (2018)](https://pubmed.ncbi.nlm.nih.gov/29733621/) — geri çağırma transferinin koşulları (dolaylı kanıt).
-- [Freedle & Kostin](https://eric.ed.gov/?id=ED385581) ve [Rupp vd.](https://eric.ed.gov/?id=EJ656670) — okuma ve dinleme soru özellikleri bağlamı (YDS→YDT etkisini ölçmez).
-- [Gelen & Çakır, PDF s. 14](https://dergipark.org.tr/tr/download/article-file/5114393#page=14) — 2020–2023 YDT ve ders kitabı kelime karşılaştırması.
+En uzun seçeneği seçme kuralı dokuz yılın ortalamasında rastgele seçimin biraz üzerinde. Fakat 2019'da 7 puan getirirken 2025'te 1,5 puanda kalmış. Bu örneklemden gelecek sınavda kullanılabilecek güvenilir bir tahmin kuralı çıkaramıyoruz.
+
+Anlam bütünlüğünü bozan cümlelerde de komşu cümlelerin ne kadar ortak kelime taşıdığına bakıldı. Örneğin sözcüklerin sözlük biçimleriyle en zayıf komşuluk ilişkisini arayan yöntem, 45 sorunun 27'sinde tek bir cümle seçebildi. Bu 27 seçimin üçü isabetliydi.
+
+Bazı ölçülerde ilk ve son cümleler, yalnızca bir komşuları olduğu için diğerlerinden farklı davranıyor. Bu nedenle iç konumlarla sınırlı hesaplar ve cümle konumlarını dikkate alan karşılaştırmalar da ayrıca verildi.
+
+[Okuma sorularında yıllık sonuçlar](data/ceviri_ve_kisayollar.csv) · [Paragraf tutarlılığı için denenen sekiz ölçüt](data/paragraf_tutarliligi.csv)
+
+</details>
+
+## Yöntem ve sınırlılıklar
+
+Bu rehberde üç farklı türde bilgi var. Bir bulguyu kullanırken hangisine baktığınızı bilmeniz önemli.
+
+| Bilginin dayanağı | Örnek | Nasıl yorumlanmalı? |
+|---|---|---|
+| ÖSYM ve YÖK'ün resmî bilgileri | Sınav süresi, puan ağırlıkları, programların puan türleri | Başvuru ve tercih için ilgili yılın resmî kılavuzu esas alınmalı. |
+| Kitapçıklardan yapılan ölçümler | Soru sırası, metin uzunluğu, kelime tekrarı, seçenek benzerliği | İncelenen sınavlarda gözlenen ve belirtilen sayım yöntemine bağlı sonuçlar. |
+| Model sınıflandırmaları | Bir çeldiricinin özneyi değiştirmesi veya metin dışı bilgi eklemesi | Yoruma açık metin değerlendirmeleri. Aday davranışı hakkında doğrudan bilgi vermiyor. |
+
+Ana inceleme 2018–2026 arasındaki dokuz İngilizce YDT'yi, karşılaştırmalı inceleme aynı dönemdeki 19 İngilizce YDS'yi kapsıyor. YDT–YDS okuma karşılaştırmasında bir yılda birden fazla YDS yapıldığında önce o yılın oturumlarının ortalaması alındı. Ardından yıllara eşit ağırlık verildi.
+
+Kitapçık uzunluğu, İngilizce kelime kullanımlarının toplamı. Bir öğrencinin gerçekten kaç kelime okuduğunu, kaç kez geriye döndüğünü veya bir soruyu kaç saniyede çözdüğünü ölçmüyor. Kelimelerin uzunluğu, cümlelerin yapısı, konunun tanıdıklığı ve seçenekler arasındaki anlam farkları da okuma süresini etkileyebilir.
+
+Kelime tekrarlarında aynı yazıma sahip bir kelime farklı anlamlarda kullanılmış olabilir. Tersine, aynı kelimenin farklı çekimleri birebir eşleşmede gözden kaçabilir. Bir kelimenin geçmişte sık görülmesi de gelecek sınavda çıkacağının garantisi değil.
+
+Dokuz yıllık soru düzeni yeni sınavlar için yararlı bir başlangıç noktası. ÖSYM'nin bundan sonraki sınavlarda aynı düzeni koruma zorunluluğu yok.
+
+Unicode ve ASCII sayımlarının ayrıntıları, kullanılan düzenli ifadeler, ortak metinlerin nasıl paylaştırıldığı, karşılaştırmaların pay ve paydaları ile T01–T11 tablo kimlikleri [veri sözlüğünde](data/README.md) yer alıyor.
+
+Bu depoda ÖSYM'ye ait soru metinleri, okuma parçaları veya cevap anahtarları paylaşılmıyor. İngilizce örnekler ve okuma parçalarının Türkçe konu başlıkları bu çalışma için yazıldı.
+
+## Kaynaklar
+
+### Resmî kaynaklar
+
+- [ÖSYM — Yükseköğretim Kurumları Sınavı (YKS)](https://www.osym.gov.tr/TR,14902/yks-yuksekogretim-kurumlari-sinavi.html) — başvuru kılavuzları, sınav kuralları, puan hesaplama ve geçmiş sınav duyuruları.
+- [ÖSYM — Yabancı Dil Bilgisi Seviye Tespit Sınavı (YDS)](https://www.osym.gov.tr/TR,8832/yds-yabanci-dil-bilgisi-seviye-tespit-sinavi.html) — YDS kılavuzları ve geçmiş sınav duyuruları.
+- [YÖK Lisans Atlası](https://yokatlas.yok.gov.tr/) — lisans programları, puan türleri ve yerleştirme bilgileri.
+
+### Akademik kaynaklar
+
+Aşağıdaki çalışmalar çoktan seçmeli sorular, okuduğunu anlama, geri bildirim ve öğrenilenlerin başka görevlere aktarılması konularında ek okuma için kullanılabilir. Rehberdeki YDT kitapçıklarına ait sayısal sonuçlar bu deponun kendi ölçümlerinden geliyor.
+
+- [Butler ve Roediger (2008) — Feedback enhances the positive effects and reduces the negative effects of multiple-choice testing](https://pubmed.ncbi.nlm.nih.gov/18491500/).
+- [Pan ve Rickard (2018) — Transfer of test-enhanced learning: Meta-analytic review and synthesis](https://pubmed.ncbi.nlm.nih.gov/29733621/).
+- [Freedle ve Kostin — Okuduğunu anlama sorularının güçlüğü üzerine çalışma, ERIC ED385581](https://eric.ed.gov/?id=ED385581).
+- [Rupp ve arkadaşları — Çoktan seçmeli okuma soruları üzerine çalışma, ERIC EJ656670](https://eric.ed.gov/?id=EJ656670).
+- [Gelen ve Çakır — DergiPark, makale PDF'si](https://dergipark.org.tr/tr/download/article-file/5114393#page=14).
+
+## Lisans ve atıf
+
+Bu rehber, özgün örnekler, veri tabloları, grafikler ve grafik üretim kodu [Creative Commons Atıf 4.0 Uluslararası (CC BY 4.0)](LICENSE) lisansıyla paylaşılıyor.
+
+Kaynak göstererek, lisansa bağlantı vererek ve yaptıysanız değişiklikleri belirterek bu çalışmayı paylaşabilir ve uyarlayabilirsiniz. Grafiklerden birini ders sunumunuzda veya tablolardan birini kendi incelemenizde kullanabilirsiniz.
+
+Önerilen atıf biçimi:
+
+> Kayra. *İngilizce YDT Rehberi ve Soru Analizi (2018–2026).* EnglishAFL. [github.com/Kayra0Z/ydt-analiz](https://github.com/Kayra0Z/ydt-analiz). CC BY 4.0.
+
+Kaynakça yazılımları ve GitHub'ın atıf özelliği için [CITATION.cff](CITATION.cff) dosyasını kullanabilirsiniz.
+
+[EnglishAFL](https://englishafl.site) · [YDT’ye Nasıl Çalışılır?](https://englishafl.site/sayfalar/ydt-nasil-calisilir/) · [Telegram](https://t.me/s/englishafl)
