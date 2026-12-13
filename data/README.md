@@ -1,6 +1,6 @@
 # Veri Dosyaları Sözlüğü (`data/`)
 
-Bu klasör, **İngilizce YDT Analizi (2018–2026)** çalışmasının 16 toplu sayısal tablosunu makinece okunabilir UTF-8 CSV biçiminde sunar. Aynı tabloların biçimlendirilmiş 10 sayfalık Excel sürümü üst klasördeki `ydt-analiz-2018-2026.xlsx` çalışma kitabındadır.
+Bu klasör, **İngilizce YDT Analizi (2018–2026)** çalışmasının 17 toplu sayısal tablosunu makinece okunabilir UTF-8 CSV biçiminde sunar. Aynı tabloların biçimlendirilmiş 10 sayfalık Excel sürümü üst klasördeki `ydt-analiz-2018-2026.xlsx` çalışma kitabındadır.
 
 > **Telif ve gizlilik notu:** Bu klasörde ÖSYM soru metni, okuma parçası alıntısı veya cevap anahtarı bulunmaz. Tüm dosyalar yalnızca toplu sayısal ölçümlerden ve bu çalışma için yazılmış özgün Türkçe konu başlıklarından oluşur.
 
@@ -11,7 +11,7 @@ Bu klasör, **İngilizce YDT Analizi (2018–2026)** çalışmasının 16 toplu 
 - **ASCII karşılaştırması:** YDT–YDS okuma karşılaştırması ve 1.300 kelimelik tarihsel simülasyon orijinal ASCII sayımını (`[A-Za-z]+(?:['’-][A-Za-z]+)*`) kullanır. Dokuz yıllık YDT toplamında Unicode–ASCII farkı `-31` kelimedir (`yillik_kelime_sayilari.csv` içinde her iki sütun birlikte verilir).
 - **Ortak anahtarlar ve ondalık ayracı:** Bölümler arası eşleştirme için `bolum_kodu` (18 alt bölüm) ve `grup_kodu` (11 geniş grup) kullanılır. CSV dosyalarında ondalık ayracı nokta (`.`) olarak yazılır; oranlar pay ve payda sütunlarıyla ayrı saklanır.
 
-## Dosya listesi (16 CSV) ve tablo kimlikleri (`T01`–`T11`)
+## Dosya listesi (17 CSV) ve tablo kimlikleri (`T01`–`T12`)
 
 | Tablo | Dosya | Satır | İçerik ve temel sütunlar |
 | :---: | :--- | ---: | :--- |
@@ -31,6 +31,15 @@ Bu klasör, **İngilizce YDT Analizi (2018–2026)** çalışmasının 16 toplu 
 | — | `okuma_celdirici_2024_2026.csv` | 6 | 2024–2026 YDT’lerindeki 45 okuma sorusu (180 yanlış seçenek) için model kodlamalı çeldirici alt tablosu (`celdirici_dagilimi_2024_2026.csv` okuma alt kümesiyle uyumlu). |
 | T10 | `ydt_yds_karsilastirma.csv` | 9 | 2018–2026 YDT ve YDS okuma metrikleri: parça uzunluğu, tam blok, soru başına blok (YDT 3, YDS 4 soru) ve NAWL 1.2 akademik kelime yüzdesi (oturum sonra yıl eşit ağırlıklı, ASCII). |
 | T11 | `ydt_yds_esit_butce.csv` | 5 | 2022–2026 Q1–4 100 seçeneği için yıl başına eşit kelime bütçesinde (hipergeometrik, yerine koymadan) önceki YDT ve YDS’den beklenen eşleşmeler. |
+| T12 | `bolum_ic_yapilari.csv` | 15 | Bölüm içi sabit yapılar ve çift sütun sayımları: Q1–4 sözcük türü sırası (9/9), çift boşluklu fiil/edat sütun benzersizliği, ikili bağlaç 2. sütun tekrarı, boşluk/replik konumları, okuma seti uzunluk kıyaslaması ve Q76–80 paragraf uç değerleri (`ydt_deger`, `ydt_payda`, `yds_deger`, `yds_payda`, `birim`). |
+
+## Ek yöntem ayrıntıları
+
+- **1.300 kelimelik tarihsel simülasyon (`kelime_tekrarlari.csv`):** Her hedef YDT (2022–2026) için yalnız önceki takvim yıllarına ait **YDT ve YDS** kitapçıkları (`13, 16, 19, 22, 26` sınav) kullanılır; hedef yılın hiçbir YDT veya YDS sınavı havuza girmez. İngilizce metinler `spaCy en_core_web_md` ile sözlük maddesine (lemma) indirgenir ve otomatik sınıflandırıcı (`sort.py`) ile CEFR-J 1.5, Octanove C1/C2, NAWL 1.2 ve genel İngilizce Zipf sıklığına göre `keep / review / drop` sepetlerine ayrılır. **Filtresiz** liste tüm sözcüklerden, **filtreli** liste `drop` sepeti (temel A1–A2, özel ad, tekil nadir jargon) çıkarıldıktan sonra kalan `keep + review` sepetinden önce göründüğü farklı sınav sayısı, ardından toplam geçiş sayısı ve alfabetik sıra ile ilk `1.300` sözlük maddesini seçer. Hedef YDT’de eşleşme, bu 1.300 maddenin geçmiş sınavlarda görülmüş çekimli biçimleri de dahil edilerek ASCII sayımla ölçülür (`4.583` okuma kelimesi; Unicode toplamı `4.575`, fark `8`). Ayrı `spaCy` sözlük maddesi (lemma) kontrolünde önceki YDT’lerde yalnız yanlış seçeneklerde görülenlerin tekrarı `20/100` seçenek ve `6/20` doğru cevaptır (yıllık `[3, 4, 4, 4, 5]` ve `[3, 1, 0, 2, 0]`).
+- **Çeviri benzerliği (`ceviri_ve_kisayollar.csv`):** Her çeviri sorusundaki 5 seçeneğin oluşturduğu `10` çift arasında küçük harfe çevrilmiş (Türkçe seçeneklerde Türkçe büyük/küçük harf kuralıyla) sözcük kümelerinin ortalama Jaccard benzerliği (`|A ∩ B| / |A ∪ B|`); noktalama hariç, işlev sözcükleri dahil, çekimli biçimler ayrı sayılır. Tekrarlı sütunlar çoklu küme (multiset) Jaccard’ı kullanır.
+- **Model kodlamalı çeldiriciler (`celdirici_ozet_2024_2026.csv`, `celdirici_dagilimi_2024_2026.csv`):** 2024–2026 YDT’lerinde 8 bölümdeki `165` sorunun `660` yanlış seçeneğine birincil model etiketi verilmiştir. İkinci geçiş uyumu, 8 bölümden seçilen `140` yanlış seçeneklik alt örneklemde birincil etiketin birebir aynı kalma oranıdır (`125/140 = %89,3`). Öğrenci hata dağılımı değildir.
+- **Eşit kelime bütçesi (`ydt_yds_esit_butce.csv`):** Her hedef yıl için önceki her takvim yılından birer YDT ve YDS seçilip iki serideki en kısa uygun örneklemle sınırlı aynı yıllık kelime bütçesi (`7.103`, `3.119`, `3.564`, `818–866`, `20`) yerine koymadan çekilir; beklenen eşleşme hipergeometrik olasılıkla hesaplanır, yıl içindeki YDS oturumları eşit ağırlıkla ortalanır.
+- **Paragraf tutarlılığı (`paragraf_tutarliligi.csv`):** Anlam bozan cümle (Q76–80) sorularında durak sözcükleri (stop words) dışındaki alfabetik kelimelerle komşu cümleler arası Jaccard örtüşmesi ölçülür. `45` soruluk ölçütler tüm konumları (I–V), `39` soruluk ölçütler yalnız cevap anahtarının iç konumlarda (II–IV) olduğu soruları kapsar; `bridge` (köprü) bir cümle çıkarıldığında öncesiyle sonrası arasındaki örtüşmeyi, `gain` bu köprü ile cümlenin kendi komşu ortalaması arasındaki farkı ölçer.
 
 ## Kaynak ve lisans
 

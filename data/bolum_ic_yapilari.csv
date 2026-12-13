@@ -1,0 +1,16 @@
+soru_araligi,bolum_kodu,olcut_kodu,olcut_tr,ydt_deger,ydt_payda,yds_deger,yds_payda,birim,not
+1-4,vocabulary,q1_pos_noun,1. soruda isim (noun) olma sıklığı,9,9,,,sinav,2018–2026 tüm sınavlarda 1. soru isim
+1-4,vocabulary,q2_pos_adj,2. soruda sıfat (adjective) olma sıklığı,9,9,,,sinav,2018–2026 tüm sınavlarda 2. soru sıfat
+1-4,vocabulary,q3_pos_adv,3. soruda zarf (adverb) olma sıklığı,9,9,,,sinav,2018–2026 tüm sınavlarda 3. soru zarf
+1-4,vocabulary,q4_pos_verb,4. soruda fiil (verb) olma sıklığı,9,9,,,sinav,2018–2026 tüm sınavlarda 4. soru fiil
+6-8,grammar_verb,q6_8_paired_blanks,Çift boşluklu fiil sorusu,26,27,,,soru,Tek istisna 2019 8. soru (tek boşluklu)
+6-8,grammar_verb,q6_8_both_cols_distinct,Çift boşluklu fiil sorularında her iki sütunda 5 farklı ifade,26,26,57,57,soru,YDT 26/26 ve YDS 57/57 çift boşluklu fiil sorusu
+9-10,preposition,q9_10_both_cols_distinct,Çift boşluklu edat sorularında her iki sütunda 5 farklı ifade,18,18,38,38,soru,YDT 18/18 ve YDS 38/38 çift boşluklu edat sorusu
+14,correlative_conjunction,q14_second_col_4_distinct,İkili bağlaçta 2. sütunda yalnız 4 farklı ifade,6,9,6,19,sinav,Kalan sınavlarda 2. sütunda 5 farklı ifade (YDT 3/9; YDS 13/19)
+21-28,sentence_completion,sc_blank_end,Boşluğun cümle sonunda olması,58,72,,,soru,Kalan 14 soruda boşluk cümle başında
+21-28,sentence_completion,sc_blank_start,Boşluğun cümle başında olması,14,72,,,soru,Toplam 72 cümle tamamlama sorusu
+29-43,reading_comprehension,rc_choices_longer_than_passage,15 seçeneğin parçadan uzun olduğu okuma setleri,19,45,,,parca,19 uzun; 1 eşit (2020 Q38–40); 25 kısa
+44-48,dialogue_completion,dlg_after_blank_turn,Boşluktan sonra en az bir konuşma sırası bulunması,43,45,,,soru,25 sondan bir önceki; 18 daha erken; 2 en sonda
+59-63,paragraph_completion,pc_blank_middle,Boşluğun paragraf ortasında olması,44,45,,,soru,1 soruda boşluk başta; 0 soruda sonda
+76-80,irrelevant_sentence,irr_paragraph_min,Anlam bozan cümlede en kısa paragraf,71,,,,kelime,"45 soru (225 cümle); ortanca 100, ortalama 102.9 kelime"
+76-80,irrelevant_sentence,irr_paragraph_max,Anlam bozan cümlede en uzun paragraf,138,,,,kelime,Cümle uzunluğu ortanca 20 (9–45 kelime)
