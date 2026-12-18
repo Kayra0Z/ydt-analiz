@@ -117,10 +117,10 @@ def chart_01_booklet_length(data_dir: Path, out_dir: Path):
     ch_share = 100.0 * (mean(choices[6:]) - mean(choices[:6])) / delta
 
     fig = make_canvas(
-        9.6, 5.1,
-        "YDT kitapçığının yarısından fazlası seçenek metinleri",
-        f"Yıllık İngilizce kelime sayısı · 2024–2026 artışı (+{fmt_tr(delta)}) büyük ölçüde seçeneklerden (%{fmt_tr(ch_share, 0)})",
-        "Kaynak: EnglishAFL · 9 İngilizce YDT (NFKC Unicode; ortak parçalar bir kez)",
+        9.6, 6.1,
+        "YDT’de İngilizce kelimelerin yarısından fazlası seçeneklerde",
+        f"2024–2026 ortalaması önceki altı yıldan {fmt_tr(delta)} kelime fazla. Seçeneklerin artıştaki payı %{fmt_tr(ch_share, 1)}.",
+        "Kaynak: EnglishAFL · 9 İngilizce YDT (ortak parçalar bir kez sayıldı)",
     )
 
     ax = fig.add_axes([0.075, 0.145, 0.720, 0.610])
@@ -134,9 +134,9 @@ def chart_01_booklet_length(data_dir: Path, out_dir: Path):
     ax.bar(xs, passages, bottom=bot_p, width=w, color=SAND, zorder=3)
 
     ax.set_xlim(-0.55, 8.55)
-    ax.set_ylim(0, 10450)
-    ax.set_yticks([0, 2500, 5000, 7500, 10000])
-    ax.set_yticklabels(["0", "2.500", "5.000", "7.500", "10.000"], fontsize=9.4)
+    ax.set_ylim(0, 11400)
+    ax.set_yticks([0, 2500, 5000, 7500])
+    ax.set_yticklabels(["0", "2.500", "5.000", "7.500"], fontsize=9.4)
     ax.set_xticks(xs)
     ax.set_xticklabels([str(y) for y in years], fontsize=10.2, color=INK)
     ax.axhline(0, color=AXIS, linewidth=1.0, zorder=4)
@@ -146,11 +146,11 @@ def chart_01_booklet_length(data_dir: Path, out_dir: Path):
                 fontweight="bold" if y >= 2024 else "normal",
                 color=INK if y >= 2024 else INK_MUTED)
 
-    ax.plot([5.65, 8.35], [9380, 9380], color=ACCENT, linewidth=1.2, zorder=4)
-    ax.text(7.0, 9500, f"2024–2026 ort. {fmt_tr(mean(totals[6:]))}", ha="center", va="bottom",
+    ax.plot([5.65, 8.35], [9780, 9780], color=ACCENT, linewidth=1.2, zorder=4)
+    ax.text(7.0, 9900, f"2024–2026 ort. {fmt_tr(mean(totals[6:]))}", ha="center", va="bottom",
             fontsize=9.4, fontweight="bold", color=ACCENT)
-    ax.plot([-0.35, 5.35], [8350, 8350], color=AXIS, linewidth=1.0, linestyle="--", zorder=4)
-    ax.text(2.5, 8500, f"2018–2023 ort. {fmt_tr(mean(totals[:6:]))}", ha="center", va="bottom",
+    ax.plot([-0.35, 5.35], [8650, 8650], color=AXIS, linewidth=1.0, linestyle="--", zorder=4)
+    ax.text(2.5, 8800, f"2018–2023 ort. {fmt_tr(mean(totals[:6:]))}", ha="center", va="bottom",
             fontsize=9.2, color=INK_MUTED)
 
     c26, s26, p26 = choices[-1], stems[-1], passages[-1]
@@ -192,9 +192,9 @@ def chart_02_section_anatomy(data_dir: Path, out_dir: Path):
 
     fig = make_canvas(
         9.8, 6.2,
-        "Soru başına en yoğun metin paragraf tamamlamada",
-        "Bölümlere göre ortalama basılı İngilizce kelime/soru · Ortak metin bağlı olduğu sorulara bölündü (2018–2026)",
-        "Kaynak: EnglishAFL · 9 İngilizce YDT (720 soru, NFKC Unicode; 5 okuma parçası toplam metnin %11,7’si)",
+        "Soru başına en çok kelime paragraf tamamlamada",
+        "Soru başına ortalama İngilizce kelime sayısı · Ortak parçalar sorulara eşit paylaştırıldı.",
+        "Kaynak: EnglishAFL · 2018–2026 İngilizce YDT · 720 soru",
     )
 
     y_key = 0.805
@@ -256,70 +256,37 @@ def chart_02_section_anatomy(data_dir: Path, out_dir: Path):
     save_fig(fig, out_dir, "02-bolum-metin-yapisi", "YDT bölümlerine göre soru başına İngilizce metin yapısı (2018-2026)")
 
 
-# ── 03. 45 reading passages scatterplot (passage vs full set length) ──────────
+# ── 03. Two equal-length passages and their questions ──────────
 def chart_03_reading_sets(data_dir: Path, out_dir: Path):
-    rows = load_csv(data_dir, "okuma_parcalari_45.csv")
-
-    fig = make_canvas(
-        9.6, 5.4,
-        "Kısa okuma parçası daha az metin demek değil",
-        "45 okuma seti (2018–2026) · Aynı uzunluktaki iki parça, kök ve şıklar eklendiğinde 129 kelime ayrışabiliyor",
-        "Kaynak: EnglishAFL · 45 YDT okuma parçası (NFKC Unicode; 30/87 aynı yıl içi çiftte sıralama değişir)",
-    )
-
-    ax = fig.add_axes([0.092, 0.165, 0.860, 0.605])
-    clean_axes(ax, "both")
-
-    focal_keys = {(2018, "41-43"), (2019, "38-40")}
-    other_x, other_y = [], []
-    by_key = {}
-    for r in rows:
-        k = (int(r["yil"]), r["sorular"])
-        px, py = int(r["parca_kelime"]), int(r["toplam_set_kelime"])
-        by_key[k] = (px, py)
-        if k not in focal_keys:
-            other_x.append(px)
-            other_y.append(py)
-
-    ax.scatter(other_x, other_y, s=56, color=SLATE, alpha=0.74, edgecolors=BG, linewidths=0.7, zorder=3)
-
-    # Focal equal-length pair: 2018 (41-43) and 2019 (38-40), both 182 words
-    p18 = by_key[(2018, "41-43")]
-    p19 = by_key[(2019, "38-40")]
-    ax.plot([p18[0], p19[0]], [p19[1], p18[1]], color=ACCENT, linestyle="--", linewidth=1.6, zorder=4)
-    ax.scatter([p18[0], p19[0]], [p18[1], p19[1]], s=84, color=ACCENT, edgecolors="#ffffff", linewidths=1.1, zorder=5)
-
-    ax.annotate("2018 (41–43)\n182 → 504 kelime", xy=p18, xytext=(175.5, 514),
-                ha="right", va="center", fontsize=9.1, fontweight="bold", color=ACCENT,
-                arrowprops=dict(arrowstyle="-", color=ACCENT, lw=0.95, shrinkA=2, shrinkB=5), zorder=6)
-    ax.annotate("2019 (38–40)\n182 → 375", xy=p19, xytext=(190.0, 340),
-                ha="left", va="center", fontsize=9.1, fontweight="bold", color=ACCENT,
-                arrowprops=dict(arrowstyle="-", color=ACCENT, lw=0.95, shrinkA=2, shrinkB=5), zorder=6)
-    ax.text(183.6, (p18[1] + p19[1]) / 2 + 4, "129 kelime\nfark", ha="left", va="center",
-            fontsize=9.1, fontweight="bold", color=ACCENT, zorder=6)
-
-    # Three additional clean context callouts (no clutter)
-    for key, (tx, ty), text, ha in (
-        ((2022, "29-31"), (157.5, 466), "2022 Rosetta Taşı\n154 → 417", "left"),
-        ((2021, "29-31"), (198.0, 306), "2021 (29–31)\nEn kısa set: 306", "left"),
-        ((2024, "38-40"), (210.5, 540), "2024 (38–40)\nEn uzun set: 539", "left"),
-    ):
-        pt = by_key[key]
-        ax.scatter([pt[0]], [pt[1]], s=66, color=INK, edgecolors="#ffffff", linewidths=0.9, zorder=5)
-        ax.annotate(text, xy=pt, xytext=(tx, ty), ha=ha, va="center", fontsize=8.9, color=INK,
-                    arrowprops=dict(arrowstyle="-", color=AXIS, lw=0.95, shrinkA=2, shrinkB=5), zorder=6)
-
-    ax.set_xlim(146, 236)
-    ax.set_ylim(285, 565)
-    ax.set_xticks([150, 170, 190, 210, 230])
-    ax.set_yticks([300, 350, 400, 450, 500, 550])
-    ax.set_xlabel("Okuma parçası uzunluğu (kelime)", fontsize=9.8, color=INK_MUTED, labelpad=8)
-    ax.set_ylabel("Toplam okuma seti (parça + 3 kök + 15 şık)", fontsize=9.8, color=INK_MUTED, labelpad=8)
-
-    save_fig(fig, out_dir, "03-okuma-setleri", "45 YDT okuma parçasında parça uzunluğu ve toplam set hacmi (2018-2026)")
+    rows = {(r["yil"], r["sorular"]): r for r in load_csv(data_dir, "okuma_parcalari_45.csv")}
+    pair = [rows["2019", "38-40"], rows["2018", "41-43"]]
+    fields = [("Okuma parçası", "parca_kelime"), ("3 soru kökü", "uc_kok_kelime"),
+              ("15 seçenek", "onbes_secenek_kelime"), ("Toplam", "toplam_set_kelime")]
+    first, second = (int(r["toplam_set_kelime"]) for r in pair)
+    words = int(pair[0]["parca_kelime"])
+    if words != int(pair[1]["parca_kelime"]):
+        raise ValueError("Selected passages must have equal word counts")
+    title = f"İki parça da {words} kelime"
+    fig = Figure(figsize=(5.2, 5.7), facecolor=BG)
+    fig.text(.06, .92, title, fontsize=19, family=SERIF, weight="bold", color=INK)
+    fig.text(.06, .86, f"Soruları ekleyince fark {second - first} kelimeye çıkıyor.", fontsize=13, color=INK)
+    for i, (label, field) in enumerate(fields):
+        y = .78 - .19 * i
+        fig.text(.06, y, label, fontsize=13, weight="bold", color=INK)
+        for k, (row, color) in enumerate(zip(pair, (SLATE, "#ad4736"))):
+            value = int(row[field])
+            width = .52 * value / max(first, second)
+            mid = y - .045 - k * .053
+            questions = row["sorular"].replace("-", "–")
+            fig.text(.06, mid, f'{row["yil"]} · {questions}', fontsize=11, va="center", color=color)
+            fig.add_artist(Rectangle((.31, mid - .016), width, .032, color=color, lw=0,
+                                     transform=fig.transFigure))
+            fig.text(.33 + width, mid, str(value), fontsize=12, va="center", weight="bold", color=INK)
+    fig.text(.06, .03, "İngilizce YDT · englishafl.site · CC BY 4.0", color=INK_MUTED, fontsize=10)
+    save_fig(fig, out_dir, "03-okuma-setleri", title)
 
 
-# ── 04. Translation similarity (2018-2026) ────────────────────────────────────
+# ── 04. Translation option similarity ─────────────────────────────────────────
 def chart_04_translation_similarity(data_dir: Path, out_dir: Path):
     rows = load_csv(data_dir, "ceviri_ve_kisayollar.csv")
     years = [int(r["yil"]) for r in rows]
@@ -330,7 +297,7 @@ def chart_04_translation_similarity(data_dir: Path, out_dir: Path):
     fig = make_canvas(
         9.4, 4.8,
         f"Çeviri seçenekleri birbirine en çok {peak_year}’te benzedi",
-        "Seçenek çiftlerinde ortalama kelime ortaklığı (Jaccard %) · 108 soru, 1.080 çift",
+        "İki seçenekte geçen farklı kelimelerin yüzde kaçı ortak? · 108 soru, 1.080 seçenek çifti",
         "Kaynak: EnglishAFL · 9 İngilizce YDT (yön başına yılda 6 soru)",
     )
 
@@ -379,8 +346,8 @@ def chart_05_ydt_vs_yds(data_dir: Path, out_dir: Path):
 
     fig = make_canvas(
         10.0, 4.9,
-        "YDS parçaları uzun, soru başına hacim YDT’de yüksek",
-        "Yıllık ortalamalar (ASCII) · YDS parça başına 4, YDT ise 3 soru içerir",
+        "YDS’de parçalar daha uzun, YDT’de soru başına daha çok kelime var",
+        "Yıllık ortalamalar (ASCII) · Her parçanın altında YDS’de dört, YDT’de üç soru var.",
         "Kaynak: EnglishAFL · 9 YDT (45 parça) ve 19 YDS (95 parça / 87 tam blok)",
     )
 
@@ -411,7 +378,7 @@ def chart_05_ydt_vs_yds(data_dir: Path, out_dir: Path):
     ax2.set_ylim(100, 170)
     ax2.set_yticks([100, 120, 140, 160])
     ax2.set_xticks([2018, 2020, 2022, 2024, 2026])
-    ax2.set_title("Soru başına tam blok (kelime)", loc="left", fontsize=11.0, fontweight="bold", color=INK, pad=10)
+    ax2.set_title("Soru başına kelime (parça ve seçenekler dahil)", loc="left", fontsize=11.0, fontweight="bold", color=INK, pad=10)
     ax2.text(2024.0, 162, f"YDT ort. {fmt_tr(mean(ydt_q), 1)}", ha="center", fontsize=9.8, fontweight="bold", color=ACCENT)
     ax2.text(2021.3, 104, f"YDS ort. {fmt_tr(mean(yds_q), 1)}", ha="center", fontsize=9.8, fontweight="bold", color=SLATE)
 

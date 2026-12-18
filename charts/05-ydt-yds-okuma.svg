@@ -1389,7 +1389,7 @@ z
     </g>
    </g>
    <g id="text_23">
-    <!-- Soru başına tam blok (kelime) -->
+    <!-- Soru başına kelime (parça ve seçenekler dahil) -->
     <g style="fill: #222222" transform="translate(397.44 111.716) scale(0.11 -0.11)">
      <defs>
       <path id="SegoeUI-Bold-62" d="M 1416 372 
@@ -1481,6 +1481,131 @@ L 1403 3200
 L 1403 0 
 z
 " transform="scale(0.015625)"/>
+      <path id="SegoeUI-Bold-70" d="M 1416 372 
+L 1403 372 
+L 1403 -1472 
+L 416 -1472 
+L 416 3200 
+L 1403 3200 
+L 1403 2719 
+L 1416 2719 
+Q 1781 3278 2444 3278 
+Q 3066 3278 3405 2851 
+Q 3744 2425 3744 1691 
+Q 3744 891 3348 406 
+Q 2953 -78 2297 -78 
+Q 1719 -78 1416 372 
+z
+M 1388 1684 
+L 1388 1428 
+Q 1388 1097 1563 887 
+Q 1738 678 2022 678 
+Q 2359 678 2545 939 
+Q 2731 1200 2731 1678 
+Q 2731 2522 2075 2522 
+Q 1772 2522 1580 2292 
+Q 1388 2063 1388 1684 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Bold-76" d="M 3463 3200 
+L 2272 0 
+L 1147 0 
+L 13 3200 
+L 1069 3200 
+L 1625 1228 
+Q 1719 894 1734 659 
+L 1747 659 
+Q 1769 881 1863 1209 
+L 2431 3200 
+L 3463 3200 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Bold-73" d="M 206 84 
+L 206 884 
+Q 450 738 692 666 
+Q 934 594 1150 594 
+Q 1413 594 1564 666 
+Q 1716 738 1716 884 
+Q 1716 978 1647 1040 
+Q 1578 1103 1470 1150 
+Q 1363 1197 1234 1234 
+Q 1106 1272 988 1319 
+Q 797 1391 651 1473 
+Q 506 1556 407 1665 
+Q 309 1775 257 1919 
+Q 206 2063 206 2259 
+Q 206 2528 323 2722 
+Q 441 2916 636 3039 
+Q 831 3163 1082 3220 
+Q 1334 3278 1606 3278 
+Q 1819 3278 2037 3245 
+Q 2256 3213 2469 3150 
+L 2469 2388 
+Q 2281 2497 2067 2551 
+Q 1853 2606 1647 2606 
+Q 1550 2606 1464 2589 
+Q 1378 2572 1312 2539 
+Q 1247 2506 1209 2454 
+Q 1172 2403 1172 2338 
+Q 1172 2250 1228 2187 
+Q 1284 2125 1375 2079 
+Q 1466 2034 1577 1998 
+Q 1688 1963 1797 1925 
+Q 1994 1856 2153 1775 
+Q 2313 1694 2427 1584 
+Q 2541 1475 2602 1328 
+Q 2663 1181 2663 978 
+Q 2663 694 2539 492 
+Q 2416 291 2211 164 
+Q 2006 38 1739 -20 
+Q 1472 -78 1184 -78 
+Q 656 -78 206 84 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Bold-64" d="M 3547 0 
+L 2559 0 
+L 2559 441 
+L 2547 441 
+Q 2209 -78 1556 -78 
+Q 956 -78 590 345 
+Q 225 769 225 1528 
+Q 225 2322 628 2800 
+Q 1031 3278 1684 3278 
+Q 2303 3278 2547 2834 
+L 2559 2834 
+L 2559 4738 
+L 3547 4738 
+L 3547 0 
+z
+M 2578 1556 
+L 2578 1797 
+Q 2578 2109 2397 2315 
+Q 2216 2522 1925 2522 
+Q 1597 2522 1412 2264 
+Q 1228 2006 1228 1556 
+Q 1228 1134 1406 906 
+Q 1584 678 1900 678 
+Q 2200 678 2389 918 
+Q 2578 1159 2578 1556 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Bold-68" d="M 3488 0 
+L 2503 0 
+L 2503 1819 
+Q 2503 2522 1991 2522 
+Q 1728 2522 1565 2325 
+Q 1403 2128 1403 1825 
+L 1403 0 
+L 416 0 
+L 416 4738 
+L 1403 4738 
+L 1403 2725 
+L 1416 2725 
+Q 1778 3278 2400 3278 
+Q 3488 3278 3488 1966 
+L 3488 0 
+z
+" transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#SegoeUI-Bold-53"/>
      <use xlink:href="#SegoeUI-Bold-6f" transform="translate(56.054688 0)"/>
@@ -1494,23 +1619,40 @@ z
      <use xlink:href="#SegoeUI-Bold-6e" transform="translate(432.550781 0)"/>
      <use xlink:href="#SegoeUI-Bold-61" transform="translate(493.048828 0)"/>
      <use xlink:href="#SegoeUI-Bold-20" transform="translate(546.857422 0)"/>
-     <use xlink:href="#SegoeUI-Bold-74" transform="translate(574.445312 0)"/>
-     <use xlink:href="#SegoeUI-Bold-61" transform="translate(613.361328 0)"/>
-     <use xlink:href="#SegoeUI-Bold-6d" transform="translate(667.169922 0)"/>
-     <use xlink:href="#SegoeUI-Bold-20" transform="translate(758.771484 0)"/>
-     <use xlink:href="#SegoeUI-Bold-62" transform="translate(786.359375 0)"/>
-     <use xlink:href="#SegoeUI-Bold-6c" transform="translate(848.371094 0)"/>
-     <use xlink:href="#SegoeUI-Bold-6f" transform="translate(876.789062 0)"/>
-     <use xlink:href="#SegoeUI-Bold-6b" transform="translate(937.921875 0)"/>
-     <use xlink:href="#SegoeUI-Bold-20" transform="translate(993.830078 0)"/>
-     <use xlink:href="#SegoeUI-Bold-28" transform="translate(1021.417969 0)"/>
-     <use xlink:href="#SegoeUI-Bold-6b" transform="translate(1058.332031 0)"/>
-     <use xlink:href="#SegoeUI-Bold-65" transform="translate(1112.865234 0)"/>
-     <use xlink:href="#SegoeUI-Bold-6c" transform="translate(1166.966797 0)"/>
-     <use xlink:href="#SegoeUI-Bold-69" transform="translate(1195.384766 0)"/>
-     <use xlink:href="#SegoeUI-Bold-6d" transform="translate(1223.802734 0)"/>
-     <use xlink:href="#SegoeUI-Bold-65" transform="translate(1315.404297 0)"/>
-     <use xlink:href="#SegoeUI-Bold-29" transform="translate(1369.505859 0)"/>
+     <use xlink:href="#SegoeUI-Bold-6b" transform="translate(574.445312 0)"/>
+     <use xlink:href="#SegoeUI-Bold-65" transform="translate(628.978516 0)"/>
+     <use xlink:href="#SegoeUI-Bold-6c" transform="translate(683.080078 0)"/>
+     <use xlink:href="#SegoeUI-Bold-69" transform="translate(711.498047 0)"/>
+     <use xlink:href="#SegoeUI-Bold-6d" transform="translate(739.916016 0)"/>
+     <use xlink:href="#SegoeUI-Bold-65" transform="translate(831.517578 0)"/>
+     <use xlink:href="#SegoeUI-Bold-20" transform="translate(885.619141 0)"/>
+     <use xlink:href="#SegoeUI-Bold-28" transform="translate(913.207031 0)"/>
+     <use xlink:href="#SegoeUI-Bold-70" transform="translate(950.121094 0)"/>
+     <use xlink:href="#SegoeUI-Bold-61" transform="translate(1011.132812 0)"/>
+     <use xlink:href="#SegoeUI-Bold-72" transform="translate(1064.941406 0)"/>
+     <use xlink:href="#SegoeUI-Bold-e7" transform="translate(1104.361328 0)"/>
+     <use xlink:href="#SegoeUI-Bold-61" transform="translate(1152.359375 0)"/>
+     <use xlink:href="#SegoeUI-Bold-20" transform="translate(1206.167969 0)"/>
+     <use xlink:href="#SegoeUI-Bold-76" transform="translate(1233.755859 0)"/>
+     <use xlink:href="#SegoeUI-Bold-65" transform="translate(1286.955078 0)"/>
+     <use xlink:href="#SegoeUI-Bold-20" transform="translate(1341.056641 0)"/>
+     <use xlink:href="#SegoeUI-Bold-73" transform="translate(1368.644531 0)"/>
+     <use xlink:href="#SegoeUI-Bold-65" transform="translate(1412.638672 0)"/>
+     <use xlink:href="#SegoeUI-Bold-e7" transform="translate(1466.740234 0)"/>
+     <use xlink:href="#SegoeUI-Bold-65" transform="translate(1514.738281 0)"/>
+     <use xlink:href="#SegoeUI-Bold-6e" transform="translate(1568.839844 0)"/>
+     <use xlink:href="#SegoeUI-Bold-65" transform="translate(1629.337891 0)"/>
+     <use xlink:href="#SegoeUI-Bold-6b" transform="translate(1683.439453 0)"/>
+     <use xlink:href="#SegoeUI-Bold-6c" transform="translate(1739.347656 0)"/>
+     <use xlink:href="#SegoeUI-Bold-65" transform="translate(1767.765625 0)"/>
+     <use xlink:href="#SegoeUI-Bold-72" transform="translate(1821.867188 0)"/>
+     <use xlink:href="#SegoeUI-Bold-20" transform="translate(1861.662109 0)"/>
+     <use xlink:href="#SegoeUI-Bold-64" transform="translate(1889.25 0)"/>
+     <use xlink:href="#SegoeUI-Bold-61" transform="translate(1951.164062 0)"/>
+     <use xlink:href="#SegoeUI-Bold-68" transform="translate(2004.972656 0)"/>
+     <use xlink:href="#SegoeUI-Bold-69" transform="translate(2065.177734 0)"/>
+     <use xlink:href="#SegoeUI-Bold-6c" transform="translate(2093.595703 0)"/>
+     <use xlink:href="#SegoeUI-Bold-29" transform="translate(2122.013672 0)"/>
     </g>
    </g>
    <g id="line2d_27">
@@ -1585,7 +1727,7 @@ z
 " style="fill: #48605e"/>
   </g>
   <g id="text_24">
-   <!-- YDS parçaları uzun, soru başına hacim YDT’de yüksek -->
+   <!-- YDS’de parçalar daha uzun, YDT’de soru başına daha çok kelime var -->
    <g style="fill: #222222" transform="translate(34.56 43.846875) scale(0.18 -0.18)">
     <defs>
      <path id="Georgia-Bold-59" d="M 4897 4191 
@@ -1724,6 +1866,102 @@ Q 3916 1006 3781 737
 Q 3647 469 3419 291 
 Q 3169 94 2841 -12 
 Q 2513 -119 2075 -119 
+z
+" transform="scale(0.015625)"/>
+     <path id="Georgia-Bold-2019" d="M 306 2809 
+Q 659 2981 859 3209 
+Q 1059 3438 1091 3763 
+L 916 3763 
+Q 722 3763 600 3806 
+Q 478 3850 403 3928 
+Q 331 4000 301 4092 
+Q 272 4184 272 4281 
+Q 272 4481 433 4631 
+Q 594 4781 813 4781 
+Q 1156 4781 1340 4553 
+Q 1525 4325 1525 3922 
+Q 1525 3547 1208 3165 
+Q 891 2784 444 2588 
+L 306 2809 
+z
+" transform="scale(0.015625)"/>
+     <path id="Georgia-Bold-64" d="M 4222 66 
+L 2681 -25 
+L 2634 19 
+L 2634 306 
+L 2613 313 
+Q 2459 147 2198 23 
+Q 1938 -100 1672 -100 
+Q 1041 -100 631 369 
+Q 222 838 222 1581 
+Q 222 2241 680 2712 
+Q 1138 3184 1788 3184 
+Q 2044 3184 2269 3126 
+Q 2494 3069 2628 2991 
+L 2628 4013 
+Q 2628 4128 2581 4229 
+Q 2534 4331 2456 4388 
+Q 2359 4456 2214 4486 
+Q 2069 4516 1922 4528 
+L 1922 4756 
+L 3609 4838 
+L 3656 4788 
+L 3656 691 
+Q 3656 572 3695 490 
+Q 3734 409 3822 363 
+Q 3888 328 4014 312 
+Q 4141 297 4222 294 
+L 4222 66 
+z
+M 2628 622 
+L 2628 2388 
+Q 2606 2459 2567 2546 
+Q 2528 2634 2459 2713 
+Q 2397 2778 2292 2828 
+Q 2188 2878 2056 2878 
+Q 1744 2878 1544 2525 
+Q 1344 2172 1344 1528 
+Q 1344 1275 1380 1073 
+Q 1416 872 1506 706 
+Q 1597 541 1739 447 
+Q 1881 353 2081 353 
+Q 2272 353 2397 426 
+Q 2522 500 2628 622 
+z
+" transform="scale(0.015625)"/>
+     <path id="Georgia-Bold-65" d="M 3541 747 
+Q 3431 569 3276 411 
+Q 3122 253 2925 141 
+Q 2716 22 2502 -39 
+Q 2288 -100 2009 -100 
+Q 1547 -100 1211 31 
+Q 875 163 656 384 
+Q 438 606 330 907 
+Q 222 1209 222 1563 
+Q 222 1881 339 2173 
+Q 456 2466 672 2694 
+Q 884 2916 1207 3053 
+Q 1531 3191 1931 3191 
+Q 2369 3191 2650 3084 
+Q 2931 2978 3116 2791 
+Q 3294 2613 3375 2370 
+Q 3456 2128 3456 1863 
+L 3456 1659 
+L 1344 1659 
+Q 1344 1019 1591 684 
+Q 1838 350 2375 350 
+Q 2669 350 2903 511 
+Q 3138 672 3303 919 
+L 3541 747 
+z
+M 2347 1934 
+Q 2347 2122 2328 2319 
+Q 2309 2516 2263 2641 
+Q 2209 2788 2117 2863 
+Q 2025 2938 1884 2938 
+Q 1644 2938 1500 2694 
+Q 1356 2450 1344 1922 
+L 2347 1934 
 z
 " transform="scale(0.015625)"/>
      <path id="Georgia-Bold-20" transform="scale(0.015625)"/>
@@ -1946,27 +2184,54 @@ Q 1991 238 2084 228
 L 2084 0 
 z
 " transform="scale(0.015625)"/>
-     <path id="Georgia-Bold-131" d="M 2156 0 
-L 181 0 
-L 181 228 
-Q 263 234 341 243 
-Q 419 253 475 275 
-Q 575 313 615 383 
-Q 656 453 656 569 
-L 656 2388 
-Q 656 2497 606 2580 
-Q 556 2663 481 2713 
-Q 425 2750 311 2784 
-Q 197 2819 103 2828 
-L 103 3056 
-L 1634 3138 
-L 1681 3091 
-L 1681 609 
-Q 1681 500 1728 423 
-Q 1775 347 1863 309 
-Q 1925 281 2000 259 
-Q 2075 238 2156 228 
-L 2156 0 
+     <path id="Georgia-Bold-68" d="M 4244 0 
+L 2363 0 
+L 2363 228 
+Q 2425 234 2509 243 
+Q 2594 253 2634 275 
+Q 2700 309 2726 375 
+Q 2753 441 2753 569 
+L 2753 2031 
+Q 2753 2353 2633 2512 
+Q 2513 2672 2291 2672 
+Q 2166 2672 2058 2634 
+Q 1950 2597 1847 2525 
+Q 1756 2463 1701 2397 
+Q 1647 2331 1609 2281 
+L 1609 603 
+Q 1609 488 1637 420 
+Q 1666 353 1744 309 
+Q 1791 281 1867 259 
+Q 1944 238 2016 228 
+L 2016 0 
+L 116 0 
+L 116 228 
+Q 197 234 273 243 
+Q 350 253 409 275 
+Q 509 313 545 383 
+Q 581 453 581 569 
+L 581 4053 
+Q 581 4153 534 4265 
+Q 488 4378 403 4434 
+Q 341 4475 222 4498 
+Q 103 4522 9 4528 
+L 9 4756 
+L 1563 4838 
+L 1609 4788 
+L 1609 2638 
+L 1622 2638 
+Q 1741 2744 1836 2830 
+Q 1931 2916 2069 3003 
+Q 2184 3078 2370 3131 
+Q 2556 3184 2772 3184 
+Q 3278 3184 3533 2893 
+Q 3788 2603 3788 2128 
+L 3788 597 
+Q 3788 481 3822 412 
+Q 3856 344 3950 303 
+Q 4006 278 4075 259 
+Q 4144 241 4244 228 
+L 4244 0 
 z
 " transform="scale(0.015625)"/>
      <path id="Georgia-Bold-75" d="M 4259 66 
@@ -2099,6 +2364,37 @@ Q 428 741 584 902
 Q 741 1063 969 1063 
 Q 1319 1063 1501 823 
 Q 1684 584 1684 166 
+z
+" transform="scale(0.015625)"/>
+     <path id="Georgia-Bold-54" d="M 4338 3166 
+L 4097 3166 
+Q 4000 3450 3786 3775 
+Q 3572 4100 3391 4125 
+Q 3291 4138 3144 4147 
+Q 2997 4156 2891 4156 
+L 2744 4156 
+L 2744 678 
+Q 2744 566 2784 480 
+Q 2825 394 2944 344 
+Q 3016 316 3167 286 
+Q 3319 256 3425 244 
+L 3425 0 
+L 953 0 
+L 953 244 
+Q 1044 253 1208 270 
+Q 1372 288 1431 313 
+Q 1553 363 1593 447 
+Q 1634 531 1634 647 
+L 1634 4156 
+L 1488 4156 
+Q 1381 4156 1234 4147 
+Q 1088 4138 988 4125 
+Q 806 4100 592 3775 
+Q 378 3450 281 3166 
+L 41 3166 
+L 41 4434 
+L 4338 4434 
+L 4338 3166 
 z
 " transform="scale(0.015625)"/>
      <path id="Georgia-Bold-73" d="M 1628 -106 
@@ -2277,88 +2573,73 @@ Q 1594 -694 1400 -694
 L 1400 -94 
 z
 " transform="scale(0.015625)"/>
-     <path id="Georgia-Bold-68" d="M 4244 0 
-L 2363 0 
-L 2363 228 
-Q 2425 234 2509 243 
-Q 2594 253 2634 275 
-Q 2700 309 2726 375 
-Q 2753 441 2753 569 
-L 2753 2031 
-Q 2753 2353 2633 2512 
-Q 2513 2672 2291 2672 
-Q 2166 2672 2058 2634 
-Q 1950 2597 1847 2525 
-Q 1756 2463 1701 2397 
-Q 1647 2331 1609 2281 
-L 1609 603 
-Q 1609 488 1637 420 
-Q 1666 353 1744 309 
-Q 1791 281 1867 259 
-Q 1944 238 2016 228 
-L 2016 0 
+     <path id="Georgia-Bold-131" d="M 2156 0 
+L 181 0 
+L 181 228 
+Q 263 234 341 243 
+Q 419 253 475 275 
+Q 575 313 615 383 
+Q 656 453 656 569 
+L 656 2388 
+Q 656 2497 606 2580 
+Q 556 2663 481 2713 
+Q 425 2750 311 2784 
+Q 197 2819 103 2828 
+L 103 3056 
+L 1634 3138 
+L 1681 3091 
+L 1681 609 
+Q 1681 500 1728 423 
+Q 1775 347 1863 309 
+Q 1925 281 2000 259 
+Q 2075 238 2156 228 
+L 2156 0 
+z
+" transform="scale(0.015625)"/>
+     <path id="Georgia-Bold-6b" d="M 4191 0 
+L 2719 0 
+Q 2447 478 2222 811 
+Q 1997 1144 1797 1428 
+L 1609 1269 
+L 1609 588 
+Q 1609 475 1642 403 
+Q 1675 331 1769 297 
+Q 1825 272 1900 253 
+Q 1975 234 2050 228 
+L 2050 0 
 L 116 0 
 L 116 228 
-Q 197 234 273 243 
-Q 350 253 409 275 
-Q 509 313 545 383 
+Q 194 234 272 245 
+Q 350 256 409 275 
+Q 509 309 545 381 
 Q 581 453 581 569 
 L 581 4053 
-Q 581 4153 534 4265 
-Q 488 4378 403 4434 
-Q 341 4475 222 4498 
-Q 103 4522 9 4528 
+Q 581 4156 536 4267 
+Q 491 4378 403 4434 
+Q 344 4472 225 4497 
+Q 106 4522 9 4528 
 L 9 4756 
 L 1563 4838 
 L 1609 4788 
-L 1609 2638 
-L 1622 2638 
-Q 1741 2744 1836 2830 
-Q 1931 2916 2069 3003 
-Q 2184 3078 2370 3131 
-Q 2556 3184 2772 3184 
-Q 3278 3184 3533 2893 
-Q 3788 2603 3788 2128 
-L 3788 597 
-Q 3788 481 3822 412 
-Q 3856 344 3950 303 
-Q 4006 278 4075 259 
-Q 4144 241 4244 228 
-L 4244 0 
-z
-" transform="scale(0.015625)"/>
-     <path id="Georgia-Bold-63" d="M 1966 -100 
-Q 1531 -100 1198 26 
-Q 866 153 650 372 
-Q 434 594 328 897 
-Q 222 1200 222 1556 
-Q 222 1881 351 2175 
-Q 481 2469 703 2691 
-Q 931 2919 1270 3055 
-Q 1609 3191 2019 3191 
-Q 2594 3191 2928 2973 
-Q 3263 2756 3263 2388 
-Q 3263 2163 3144 2025 
-Q 3025 1888 2734 1888 
-Q 2500 1888 2342 2000 
-Q 2184 2113 2184 2294 
-Q 2184 2447 2234 2597 
-Q 2284 2747 2294 2825 
-Q 2259 2881 2206 2911 
-Q 2153 2941 2041 2941 
-Q 1900 2941 1784 2875 
-Q 1669 2809 1569 2644 
-Q 1472 2488 1414 2225 
-Q 1356 1963 1356 1594 
-Q 1356 1038 1617 697 
-Q 1878 356 2241 356 
-Q 2588 356 2792 511 
-Q 2997 666 3156 950 
-L 3391 788 
-Q 3294 597 3159 439 
-Q 3025 281 2838 159 
-Q 2641 31 2437 -34 
-Q 2234 -100 1966 -100 
+L 1609 1563 
+Q 1841 1769 2130 2041 
+Q 2419 2313 2594 2491 
+Q 2697 2597 2708 2651 
+Q 2719 2706 2719 2719 
+Q 2719 2775 2620 2812 
+Q 2522 2850 2325 2878 
+L 2325 3100 
+L 3913 3100 
+L 3913 2884 
+Q 3600 2797 3436 2720 
+Q 3272 2644 3078 2516 
+Q 2950 2431 2829 2339 
+Q 2709 2247 2553 2109 
+Q 2859 1666 3118 1287 
+Q 3378 909 3663 488 
+Q 3759 341 3903 291 
+Q 4047 241 4191 228 
+L 4191 0 
 z
 " transform="scale(0.015625)"/>
      <path id="Georgia-Bold-69" d="M 2156 0 
@@ -2470,340 +2751,110 @@ Q 6294 238 6391 228
 L 6391 0 
 z
 " transform="scale(0.015625)"/>
-     <path id="Georgia-Bold-54" d="M 4338 3166 
-L 4097 3166 
-Q 4000 3450 3786 3775 
-Q 3572 4100 3391 4125 
-Q 3291 4138 3144 4147 
-Q 2997 4156 2891 4156 
-L 2744 4156 
-L 2744 678 
-Q 2744 566 2784 480 
-Q 2825 394 2944 344 
-Q 3016 316 3167 286 
-Q 3319 256 3425 244 
-L 3425 0 
-L 953 0 
-L 953 244 
-Q 1044 253 1208 270 
-Q 1372 288 1431 313 
-Q 1553 363 1593 447 
-Q 1634 531 1634 647 
-L 1634 4156 
-L 1488 4156 
-Q 1381 4156 1234 4147 
-Q 1088 4138 988 4125 
-Q 806 4100 592 3775 
-Q 378 3450 281 3166 
-L 41 3166 
-L 41 4434 
-L 4338 4434 
-L 4338 3166 
-z
-" transform="scale(0.015625)"/>
-     <path id="Georgia-Bold-2019" d="M 306 2809 
-Q 659 2981 859 3209 
-Q 1059 3438 1091 3763 
-L 916 3763 
-Q 722 3763 600 3806 
-Q 478 3850 403 3928 
-Q 331 4000 301 4092 
-Q 272 4184 272 4281 
-Q 272 4481 433 4631 
-Q 594 4781 813 4781 
-Q 1156 4781 1340 4553 
-Q 1525 4325 1525 3922 
-Q 1525 3547 1208 3165 
-Q 891 2784 444 2588 
-L 306 2809 
-z
-" transform="scale(0.015625)"/>
-     <path id="Georgia-Bold-64" d="M 4222 66 
-L 2681 -25 
-L 2634 19 
-L 2634 306 
-L 2613 313 
-Q 2459 147 2198 23 
-Q 1938 -100 1672 -100 
-Q 1041 -100 631 369 
-Q 222 838 222 1581 
-Q 222 2241 680 2712 
-Q 1138 3184 1788 3184 
-Q 2044 3184 2269 3126 
-Q 2494 3069 2628 2991 
-L 2628 4013 
-Q 2628 4128 2581 4229 
-Q 2534 4331 2456 4388 
-Q 2359 4456 2214 4486 
-Q 2069 4516 1922 4528 
-L 1922 4756 
-L 3609 4838 
-L 3656 4788 
-L 3656 691 
-Q 3656 572 3695 490 
-Q 3734 409 3822 363 
-Q 3888 328 4014 312 
-Q 4141 297 4222 294 
-L 4222 66 
-z
-M 2628 622 
-L 2628 2388 
-Q 2606 2459 2567 2546 
-Q 2528 2634 2459 2713 
-Q 2397 2778 2292 2828 
-Q 2188 2878 2056 2878 
-Q 1744 2878 1544 2525 
-Q 1344 2172 1344 1528 
-Q 1344 1275 1380 1073 
-Q 1416 872 1506 706 
-Q 1597 541 1739 447 
-Q 1881 353 2081 353 
-Q 2272 353 2397 426 
-Q 2522 500 2628 622 
-z
-" transform="scale(0.015625)"/>
-     <path id="Georgia-Bold-65" d="M 3541 747 
-Q 3431 569 3276 411 
-Q 3122 253 2925 141 
-Q 2716 22 2502 -39 
-Q 2288 -100 2009 -100 
-Q 1547 -100 1211 31 
-Q 875 163 656 384 
-Q 438 606 330 907 
-Q 222 1209 222 1563 
-Q 222 1881 339 2173 
-Q 456 2466 672 2694 
-Q 884 2916 1207 3053 
-Q 1531 3191 1931 3191 
-Q 2369 3191 2650 3084 
-Q 2931 2978 3116 2791 
-Q 3294 2613 3375 2370 
-Q 3456 2128 3456 1863 
-L 3456 1659 
-L 1344 1659 
-Q 1344 1019 1591 684 
-Q 1838 350 2375 350 
-Q 2669 350 2903 511 
-Q 3138 672 3303 919 
-L 3541 747 
-z
-M 2347 1934 
-Q 2347 2122 2328 2319 
-Q 2309 2516 2263 2641 
-Q 2209 2788 2117 2863 
-Q 2025 2938 1884 2938 
-Q 1644 2938 1500 2694 
-Q 1356 2450 1344 1922 
-L 2347 1934 
-z
-" transform="scale(0.015625)"/>
-     <path id="Georgia-Bold-79" d="M 3713 2872 
-Q 3572 2850 3439 2765 
-Q 3306 2681 3219 2503 
-Q 2950 1934 2665 1292 
-Q 2381 650 2034 -97 
-Q 1841 -516 1659 -766 
-Q 1478 -1016 1319 -1150 
-Q 1169 -1275 1022 -1331 
-Q 875 -1388 725 -1388 
-Q 428 -1388 245 -1222 
-Q 63 -1056 63 -850 
-Q 63 -763 83 -688 
-Q 103 -613 169 -531 
-Q 219 -463 323 -414 
-Q 428 -366 559 -366 
-Q 734 -366 893 -487 
-Q 1053 -609 1225 -825 
-Q 1328 -722 1479 -517 
-Q 1631 -313 1703 -97 
-Q 1331 684 1043 1257 
-Q 756 1831 400 2538 
-Q 322 2688 190 2770 
-Q 59 2853 -88 2872 
-L -88 3100 
-L 1825 3100 
-L 1825 2872 
-Q 1719 2869 1580 2825 
-Q 1441 2781 1441 2713 
-Q 1441 2688 1450 2658 
-Q 1459 2628 1484 2572 
-Q 1591 2353 1786 1964 
-Q 1981 1575 2241 1053 
-Q 2434 1497 2570 1817 
-Q 2706 2138 2834 2447 
-Q 2866 2525 2870 2570 
-Q 2875 2616 2875 2631 
-Q 2875 2688 2820 2730 
-Q 2766 2772 2691 2803 
-Q 2613 2834 2541 2850 
-Q 2469 2866 2422 2872 
-L 2422 3100 
-L 3713 3100 
-L 3713 2872 
-z
-" transform="scale(0.015625)"/>
-     <path id="Georgia-Bold-fc" d="M 4259 66 
-L 2769 -25 
-L 2722 19 
-L 2722 428 
-L 2703 428 
-Q 2597 331 2495 239 
-Q 2394 147 2253 72 
-Q 2094 -13 1951 -53 
-Q 1809 -94 1538 -94 
-Q 1066 -94 814 190 
-Q 563 475 563 994 
-L 563 2400 
-Q 563 2522 516 2598 
-Q 469 2675 391 2734 
-Q 328 2781 228 2801 
-Q 128 2822 47 2828 
-L 47 3056 
-L 1563 3138 
-L 1597 3091 
-L 1597 1013 
-Q 1597 691 1720 537 
-Q 1844 384 2059 384 
-Q 2281 384 2457 500 
-Q 2634 616 2716 747 
-L 2716 2431 
-Q 2716 2538 2675 2622 
-Q 2634 2706 2556 2759 
-Q 2500 2797 2395 2809 
-Q 2291 2822 2181 2828 
-L 2181 3056 
-L 3697 3138 
-L 3744 3091 
-L 3744 678 
-Q 3744 569 3787 492 
-Q 3831 416 3916 363 
-Q 3975 325 4070 311 
-Q 4166 297 4259 294 
-L 4259 66 
-z
-M 3384 4216 
-Q 3384 4006 3235 3848 
-Q 3087 3691 2887 3691 
-Q 2684 3691 2535 3847 
-Q 2387 4003 2387 4216 
-Q 2387 4425 2534 4583 
-Q 2681 4741 2887 4741 
-Q 3087 4741 3235 4583 
-Q 3384 4425 3384 4216 
-z
-M 1837 4216 
-Q 1837 4006 1687 3848 
-Q 1537 3691 1337 3691 
-Q 1134 3691 987 3847 
-Q 840 4003 840 4216 
-Q 840 4425 985 4583 
-Q 1131 4741 1337 4741 
-Q 1537 4741 1687 4583 
-Q 1837 4425 1837 4216 
-z
-" transform="scale(0.015625)"/>
-     <path id="Georgia-Bold-6b" d="M 4191 0 
-L 2719 0 
-Q 2447 478 2222 811 
-Q 1997 1144 1797 1428 
-L 1609 1269 
-L 1609 588 
-Q 1609 475 1642 403 
-Q 1675 331 1769 297 
-Q 1825 272 1900 253 
-Q 1975 234 2050 228 
-L 2050 0 
-L 116 0 
-L 116 228 
-Q 194 234 272 245 
-Q 350 256 409 275 
-Q 509 309 545 381 
-Q 581 453 581 569 
-L 581 4053 
-Q 581 4156 536 4267 
-Q 491 4378 403 4434 
-Q 344 4472 225 4497 
-Q 106 4522 9 4528 
-L 9 4756 
-L 1563 4838 
-L 1609 4788 
-L 1609 1563 
-Q 1841 1769 2130 2041 
-Q 2419 2313 2594 2491 
-Q 2697 2597 2708 2651 
-Q 2719 2706 2719 2719 
-Q 2719 2775 2620 2812 
-Q 2522 2850 2325 2878 
-L 2325 3100 
-L 3913 3100 
-L 3913 2884 
-Q 3600 2797 3436 2720 
-Q 3272 2644 3078 2516 
-Q 2950 2431 2829 2339 
-Q 2709 2247 2553 2109 
-Q 2859 1666 3118 1287 
-Q 3378 909 3663 488 
-Q 3759 341 3903 291 
-Q 4047 241 4191 228 
-L 4191 0 
+     <path id="Georgia-Bold-76" d="M 3744 2872 
+Q 3603 2850 3470 2765 
+Q 3338 2681 3250 2503 
+Q 3031 2047 2820 1583 
+Q 2609 1119 2406 684 
+Q 2344 553 2264 347 
+Q 2184 141 2131 -28 
+L 1556 -28 
+Q 1197 806 942 1356 
+Q 688 1906 403 2538 
+Q 338 2684 198 2768 
+Q 59 2853 -84 2872 
+L -84 3100 
+L 1841 3100 
+L 1841 2872 
+Q 1734 2869 1590 2825 
+Q 1447 2781 1447 2713 
+Q 1447 2694 1459 2656 
+Q 1472 2619 1491 2572 
+Q 1591 2334 1792 1887 
+Q 1994 1441 2219 947 
+Q 2375 1288 2517 1614 
+Q 2659 1941 2869 2447 
+Q 2897 2522 2901 2569 
+Q 2906 2616 2906 2631 
+Q 2906 2688 2851 2730 
+Q 2797 2772 2722 2803 
+Q 2644 2834 2572 2850 
+Q 2500 2866 2453 2872 
+L 2453 3100 
+L 3744 3100 
+L 3744 2872 
 z
 " transform="scale(0.015625)"/>
     </defs>
     <use xlink:href="#Georgia-Bold-59"/>
     <use xlink:href="#Georgia-Bold-44" transform="translate(73.193359 0)"/>
     <use xlink:href="#Georgia-Bold-53" transform="translate(156.591797 0)"/>
-    <use xlink:href="#Georgia-Bold-20" transform="translate(221.484375 0)"/>
-    <use xlink:href="#Georgia-Bold-70" transform="translate(246.875 0)"/>
-    <use xlink:href="#Georgia-Bold-61" transform="translate(312.646484 0)"/>
-    <use xlink:href="#Georgia-Bold-72" transform="translate(372.216797 0)"/>
-    <use xlink:href="#Georgia-Bold-e7" transform="translate(424.21875 0)"/>
-    <use xlink:href="#Georgia-Bold-61" transform="translate(477.34375 0)"/>
-    <use xlink:href="#Georgia-Bold-6c" transform="translate(536.914062 0)"/>
-    <use xlink:href="#Georgia-Bold-61" transform="translate(571.337891 0)"/>
-    <use xlink:href="#Georgia-Bold-72" transform="translate(630.908203 0)"/>
-    <use xlink:href="#Georgia-Bold-131" transform="translate(682.910156 0)"/>
-    <use xlink:href="#Georgia-Bold-20" transform="translate(718.261719 0)"/>
-    <use xlink:href="#Georgia-Bold-75" transform="translate(743.652344 0)"/>
-    <use xlink:href="#Georgia-Bold-7a" transform="translate(811.328125 0)"/>
-    <use xlink:href="#Georgia-Bold-75" transform="translate(863.867188 0)"/>
-    <use xlink:href="#Georgia-Bold-6e" transform="translate(931.542969 0)"/>
-    <use xlink:href="#Georgia-Bold-2c" transform="translate(1000.537109 0)"/>
-    <use xlink:href="#Georgia-Bold-20" transform="translate(1033.349609 0)"/>
-    <use xlink:href="#Georgia-Bold-73" transform="translate(1058.740234 0)"/>
-    <use xlink:href="#Georgia-Bold-6f" transform="translate(1110.009766 0)"/>
-    <use xlink:href="#Georgia-Bold-72" transform="translate(1173.583984 0)"/>
-    <use xlink:href="#Georgia-Bold-75" transform="translate(1225.585938 0)"/>
-    <use xlink:href="#Georgia-Bold-20" transform="translate(1293.261719 0)"/>
-    <use xlink:href="#Georgia-Bold-62" transform="translate(1318.652344 0)"/>
-    <use xlink:href="#Georgia-Bold-61" transform="translate(1383.203125 0)"/>
-    <use xlink:href="#Georgia-Bold-15f" transform="translate(1442.773438 0)"/>
-    <use xlink:href="#Georgia-Bold-131" transform="translate(1494.042969 0)"/>
-    <use xlink:href="#Georgia-Bold-6e" transform="translate(1529.394531 0)"/>
-    <use xlink:href="#Georgia-Bold-61" transform="translate(1598.388672 0)"/>
-    <use xlink:href="#Georgia-Bold-20" transform="translate(1657.958984 0)"/>
-    <use xlink:href="#Georgia-Bold-68" transform="translate(1683.349609 0)"/>
-    <use xlink:href="#Georgia-Bold-61" transform="translate(1751.318359 0)"/>
-    <use xlink:href="#Georgia-Bold-63" transform="translate(1810.888672 0)"/>
-    <use xlink:href="#Georgia-Bold-69" transform="translate(1864.013672 0)"/>
-    <use xlink:href="#Georgia-Bold-6d" transform="translate(1899.365234 0)"/>
-    <use xlink:href="#Georgia-Bold-20" transform="translate(2000.927734 0)"/>
-    <use xlink:href="#Georgia-Bold-59" transform="translate(2026.318359 0)"/>
-    <use xlink:href="#Georgia-Bold-44" transform="translate(2099.511719 0)"/>
-    <use xlink:href="#Georgia-Bold-54" transform="translate(2182.910156 0)"/>
-    <use xlink:href="#Georgia-Bold-2019" transform="translate(2251.318359 0)"/>
-    <use xlink:href="#Georgia-Bold-64" transform="translate(2278.173828 0)"/>
-    <use xlink:href="#Georgia-Bold-65" transform="translate(2344.482422 0)"/>
-    <use xlink:href="#Georgia-Bold-20" transform="translate(2401.660156 0)"/>
-    <use xlink:href="#Georgia-Bold-79" transform="translate(2427.050781 0)"/>
-    <use xlink:href="#Georgia-Bold-fc" transform="translate(2483.251953 0)"/>
-    <use xlink:href="#Georgia-Bold-6b" transform="translate(2550.927734 0)"/>
-    <use xlink:href="#Georgia-Bold-73" transform="translate(2614.111328 0)"/>
-    <use xlink:href="#Georgia-Bold-65" transform="translate(2665.380859 0)"/>
-    <use xlink:href="#Georgia-Bold-6b" transform="translate(2722.558594 0)"/>
+    <use xlink:href="#Georgia-Bold-2019" transform="translate(221.484375 0)"/>
+    <use xlink:href="#Georgia-Bold-64" transform="translate(248.339844 0)"/>
+    <use xlink:href="#Georgia-Bold-65" transform="translate(314.648438 0)"/>
+    <use xlink:href="#Georgia-Bold-20" transform="translate(371.826172 0)"/>
+    <use xlink:href="#Georgia-Bold-70" transform="translate(397.216797 0)"/>
+    <use xlink:href="#Georgia-Bold-61" transform="translate(462.988281 0)"/>
+    <use xlink:href="#Georgia-Bold-72" transform="translate(522.558594 0)"/>
+    <use xlink:href="#Georgia-Bold-e7" transform="translate(574.560547 0)"/>
+    <use xlink:href="#Georgia-Bold-61" transform="translate(627.685547 0)"/>
+    <use xlink:href="#Georgia-Bold-6c" transform="translate(687.255859 0)"/>
+    <use xlink:href="#Georgia-Bold-61" transform="translate(721.679688 0)"/>
+    <use xlink:href="#Georgia-Bold-72" transform="translate(781.25 0)"/>
+    <use xlink:href="#Georgia-Bold-20" transform="translate(833.251953 0)"/>
+    <use xlink:href="#Georgia-Bold-64" transform="translate(858.642578 0)"/>
+    <use xlink:href="#Georgia-Bold-61" transform="translate(924.951172 0)"/>
+    <use xlink:href="#Georgia-Bold-68" transform="translate(984.521484 0)"/>
+    <use xlink:href="#Georgia-Bold-61" transform="translate(1052.490234 0)"/>
+    <use xlink:href="#Georgia-Bold-20" transform="translate(1112.060547 0)"/>
+    <use xlink:href="#Georgia-Bold-75" transform="translate(1137.451172 0)"/>
+    <use xlink:href="#Georgia-Bold-7a" transform="translate(1205.126953 0)"/>
+    <use xlink:href="#Georgia-Bold-75" transform="translate(1257.666016 0)"/>
+    <use xlink:href="#Georgia-Bold-6e" transform="translate(1325.341797 0)"/>
+    <use xlink:href="#Georgia-Bold-2c" transform="translate(1394.335938 0)"/>
+    <use xlink:href="#Georgia-Bold-20" transform="translate(1427.148438 0)"/>
+    <use xlink:href="#Georgia-Bold-59" transform="translate(1452.539062 0)"/>
+    <use xlink:href="#Georgia-Bold-44" transform="translate(1525.732422 0)"/>
+    <use xlink:href="#Georgia-Bold-54" transform="translate(1609.130859 0)"/>
+    <use xlink:href="#Georgia-Bold-2019" transform="translate(1677.539062 0)"/>
+    <use xlink:href="#Georgia-Bold-64" transform="translate(1704.394531 0)"/>
+    <use xlink:href="#Georgia-Bold-65" transform="translate(1770.703125 0)"/>
+    <use xlink:href="#Georgia-Bold-20" transform="translate(1827.880859 0)"/>
+    <use xlink:href="#Georgia-Bold-73" transform="translate(1853.271484 0)"/>
+    <use xlink:href="#Georgia-Bold-6f" transform="translate(1904.541016 0)"/>
+    <use xlink:href="#Georgia-Bold-72" transform="translate(1968.115234 0)"/>
+    <use xlink:href="#Georgia-Bold-75" transform="translate(2020.117188 0)"/>
+    <use xlink:href="#Georgia-Bold-20" transform="translate(2087.792969 0)"/>
+    <use xlink:href="#Georgia-Bold-62" transform="translate(2113.183594 0)"/>
+    <use xlink:href="#Georgia-Bold-61" transform="translate(2177.734375 0)"/>
+    <use xlink:href="#Georgia-Bold-15f" transform="translate(2237.304688 0)"/>
+    <use xlink:href="#Georgia-Bold-131" transform="translate(2288.574219 0)"/>
+    <use xlink:href="#Georgia-Bold-6e" transform="translate(2323.925781 0)"/>
+    <use xlink:href="#Georgia-Bold-61" transform="translate(2392.919922 0)"/>
+    <use xlink:href="#Georgia-Bold-20" transform="translate(2452.490234 0)"/>
+    <use xlink:href="#Georgia-Bold-64" transform="translate(2477.880859 0)"/>
+    <use xlink:href="#Georgia-Bold-61" transform="translate(2544.189453 0)"/>
+    <use xlink:href="#Georgia-Bold-68" transform="translate(2603.759766 0)"/>
+    <use xlink:href="#Georgia-Bold-61" transform="translate(2671.728516 0)"/>
+    <use xlink:href="#Georgia-Bold-20" transform="translate(2731.298828 0)"/>
+    <use xlink:href="#Georgia-Bold-e7" transform="translate(2756.689453 0)"/>
+    <use xlink:href="#Georgia-Bold-6f" transform="translate(2809.814453 0)"/>
+    <use xlink:href="#Georgia-Bold-6b" transform="translate(2873.388672 0)"/>
+    <use xlink:href="#Georgia-Bold-20" transform="translate(2936.572266 0)"/>
+    <use xlink:href="#Georgia-Bold-6b" transform="translate(2961.962891 0)"/>
+    <use xlink:href="#Georgia-Bold-65" transform="translate(3025.146484 0)"/>
+    <use xlink:href="#Georgia-Bold-6c" transform="translate(3082.324219 0)"/>
+    <use xlink:href="#Georgia-Bold-69" transform="translate(3116.748047 0)"/>
+    <use xlink:href="#Georgia-Bold-6d" transform="translate(3152.099609 0)"/>
+    <use xlink:href="#Georgia-Bold-65" transform="translate(3253.662109 0)"/>
+    <use xlink:href="#Georgia-Bold-20" transform="translate(3310.839844 0)"/>
+    <use xlink:href="#Georgia-Bold-76" transform="translate(3336.230469 0)"/>
+    <use xlink:href="#Georgia-Bold-61" transform="translate(3392.919922 0)"/>
+    <use xlink:href="#Georgia-Bold-72" transform="translate(3452.490234 0)"/>
    </g>
   </g>
   <g id="text_25">
-   <!-- Yıllık ortalamalar (ASCII) · YDS parça başına 4, YDT ise 3 soru içerir -->
+   <!-- Yıllık ortalamalar (ASCII) · Her parçanın altında YDS’de dört, YDT’de üç soru var. -->
    <g style="fill: #66605a" transform="translate(34.56 65.373281) scale(0.105 -0.105)">
     <defs>
      <path id="SegoeUI-59" d="M 3500 4481 
@@ -3080,21 +3131,42 @@ Q 1050 1800 947 1697
 Q 844 1594 697 1594 
 z
 " transform="scale(0.015625)"/>
-     <path id="SegoeUI-44" d="M 588 0 
-L 588 4481 
-L 1825 4481 
-Q 4194 4481 4194 2297 
-Q 4194 1259 3536 629 
-Q 2878 0 1775 0 
+     <path id="SegoeUI-48" d="M 3956 0 
+L 3431 0 
+L 3431 2044 
+L 1113 2044 
+L 1113 0 
 L 588 0 
+L 588 4481 
+L 1113 4481 
+L 1113 2516 
+L 3431 2516 
+L 3431 4481 
+L 3956 4481 
+L 3956 0 
 z
-M 1113 4006 
-L 1113 475 
-L 1781 475 
-Q 2663 475 3153 947 
-Q 3644 1419 3644 2284 
-Q 3644 4006 1813 4006 
-L 1113 4006 
+" transform="scale(0.015625)"/>
+     <path id="SegoeUI-65" d="M 3091 1472 
+L 831 1472 
+Q 844 938 1119 647 
+Q 1394 356 1875 356 
+Q 2416 356 2869 713 
+L 2869 231 
+Q 2447 -75 1753 -75 
+Q 1075 -75 687 361 
+Q 300 797 300 1588 
+Q 300 2334 723 2804 
+Q 1147 3275 1775 3275 
+Q 2403 3275 2747 2869 
+Q 3091 2463 3091 1741 
+L 3091 1472 
+z
+M 2566 1906 
+Q 2563 2350 2352 2597 
+Q 2141 2844 1766 2844 
+Q 1403 2844 1150 2584 
+Q 897 2325 838 1906 
+L 2566 1906 
 z
 " transform="scale(0.015625)"/>
      <path id="SegoeUI-70" d="M 1044 463 
@@ -3155,85 +3227,6 @@ Q 2108 -325 2269 -450
 Q 2430 -575 2430 -800 
 z
 " transform="scale(0.015625)"/>
-     <path id="SegoeUI-62" d="M 1044 463 
-L 1031 463 
-L 1031 0 
-L 519 0 
-L 519 4738 
-L 1031 4738 
-L 1031 2638 
-L 1044 2638 
-Q 1422 3275 2150 3275 
-Q 2766 3275 3114 2845 
-Q 3463 2416 3463 1694 
-Q 3463 891 3072 408 
-Q 2681 -75 2003 -75 
-Q 1369 -75 1044 463 
-z
-M 1031 1753 
-L 1031 1306 
-Q 1031 909 1289 632 
-Q 1547 356 1944 356 
-Q 2409 356 2673 712 
-Q 2938 1069 2938 1703 
-Q 2938 2238 2691 2541 
-Q 2444 2844 2022 2844 
-Q 1575 2844 1303 2533 
-Q 1031 2222 1031 1753 
-z
-" transform="scale(0.015625)"/>
-     <path id="SegoeUI-15f" d="M 325 116 
-L 325 666 
-Q 744 356 1247 356 
-Q 1922 356 1922 806 
-Q 1922 934 1864 1023 
-Q 1806 1113 1707 1181 
-Q 1609 1250 1476 1304 
-Q 1344 1359 1191 1419 
-Q 978 1503 817 1589 
-Q 656 1675 548 1783 
-Q 441 1891 386 2028 
-Q 331 2166 331 2350 
-Q 331 2575 434 2748 
-Q 538 2922 709 3039 
-Q 881 3156 1101 3215 
-Q 1322 3275 1556 3275 
-Q 1972 3275 2300 3131 
-L 2300 2613 
-Q 1947 2844 1488 2844 
-Q 1344 2844 1228 2811 
-Q 1113 2778 1030 2718 
-Q 947 2659 901 2576 
-Q 856 2494 856 2394 
-Q 856 2269 901 2184 
-Q 947 2100 1034 2034 
-Q 1122 1969 1247 1916 
-Q 1372 1863 1531 1800 
-Q 1744 1719 1912 1633 
-Q 2081 1547 2200 1439 
-Q 2319 1331 2383 1190 
-Q 2447 1050 2447 856 
-Q 2447 619 2342 444 
-Q 2238 269 2063 153 
-Q 1888 38 1659 -18 
-Q 1431 -75 1181 -75 
-Q 688 -75 325 116 
-z
-M 2030 -800 
-Q 2030 -1350 1171 -1350 
-Q 1052 -1350 967 -1344 
-L 967 -1063 
-Q 1102 -1081 1186 -1081 
-Q 1627 -1081 1627 -800 
-Q 1627 -556 1224 -556 
-Q 1192 -556 1096 -569 
-L 1096 0 
-L 1433 0 
-L 1433 -325 
-Q 1708 -325 1869 -450 
-Q 2030 -575 2030 -800 
-z
-" transform="scale(0.015625)"/>
      <path id="SegoeUI-6e" d="M 3175 0 
 L 2663 0 
 L 2663 1825 
@@ -3250,6 +3243,98 @@ Q 1406 3275 2094 3275
 Q 2619 3275 2897 2936 
 Q 3175 2597 3175 1956 
 L 3175 0 
+z
+" transform="scale(0.015625)"/>
+     <path id="SegoeUI-64" d="M 3250 0 
+L 2738 0 
+L 2738 544 
+L 2725 544 
+Q 2369 -75 1625 -75 
+Q 1022 -75 661 354 
+Q 300 784 300 1525 
+Q 300 2319 700 2797 
+Q 1100 3275 1766 3275 
+Q 2425 3275 2725 2756 
+L 2738 2756 
+L 2738 4738 
+L 3250 4738 
+L 3250 0 
+z
+M 2738 1447 
+L 2738 1919 
+Q 2738 2306 2481 2575 
+Q 2225 2844 1831 2844 
+Q 1363 2844 1094 2500 
+Q 825 2156 825 1550 
+Q 825 997 1083 676 
+Q 1341 356 1775 356 
+Q 2203 356 2470 665 
+Q 2738 975 2738 1447 
+z
+" transform="scale(0.015625)"/>
+     <path id="SegoeUI-44" d="M 588 0 
+L 588 4481 
+L 1825 4481 
+Q 4194 4481 4194 2297 
+Q 4194 1259 3536 629 
+Q 2878 0 1775 0 
+L 588 0 
+z
+M 1113 4006 
+L 1113 475 
+L 1781 475 
+Q 2663 475 3153 947 
+Q 3644 1419 3644 2284 
+Q 3644 4006 1813 4006 
+L 1113 4006 
+z
+" transform="scale(0.015625)"/>
+     <path id="SegoeUI-2019" d="M 1150 4556 
+L 713 3163 
+L 344 3163 
+L 691 4556 
+L 1150 4556 
+z
+" transform="scale(0.015625)"/>
+     <path id="SegoeUI-f6" d="M 1856 -75 
+Q 1147 -75 723 373 
+Q 300 822 300 1563 
+Q 300 2369 740 2822 
+Q 1181 3275 1931 3275 
+Q 2647 3275 3048 2834 
+Q 3450 2394 3450 1613 
+Q 3450 847 3017 386 
+Q 2584 -75 1856 -75 
+z
+M 1894 2844 
+Q 1400 2844 1112 2508 
+Q 825 2172 825 1581 
+Q 825 1013 1115 684 
+Q 1406 356 1894 356 
+Q 2391 356 2658 678 
+Q 2925 1000 2925 1594 
+Q 2925 2194 2658 2519 
+Q 2391 2844 1894 2844 
+z
+M 2474 3806 
+Q 2349 3806 2258 3893 
+Q 2168 3981 2168 4116 
+Q 2168 4247 2255 4334 
+Q 2343 4422 2468 4422 
+Q 2599 4422 2690 4333 
+Q 2781 4244 2781 4116 
+Q 2781 3988 2693 3897 
+Q 2606 3806 2474 3806 
+z
+M 1274 3806 
+Q 1143 3806 1051 3898 
+Q 959 3991 959 4116 
+Q 959 4247 1048 4334 
+Q 1137 4422 1265 4422 
+Q 1393 4422 1487 4333 
+Q 1581 4244 1581 4116 
+Q 1581 3988 1490 3897 
+Q 1399 3806 1274 3806 
 z
 " transform="scale(0.015625)"/>
      <path id="SegoeUI-2c" d="M 988 713 
@@ -3270,21 +3355,41 @@ L 3238 4481
 L 3238 4006 
 z
 " transform="scale(0.015625)"/>
-     <path id="SegoeUI-69" d="M 781 4013 
-Q 644 4013 547 4106 
-Q 450 4200 450 4344 
-Q 450 4488 547 4583 
-Q 644 4678 781 4678 
-Q 922 4678 1020 4583 
-Q 1119 4488 1119 4344 
-Q 1119 4206 1020 4109 
-Q 922 4013 781 4013 
+     <path id="SegoeUI-fc" d="M 3106 0 
+L 2594 0 
+L 2594 506 
+L 2581 506 
+Q 2263 -75 1594 -75 
+Q 450 -75 450 1288 
+L 450 3200 
+L 959 3200 
+L 959 1369 
+Q 959 356 1734 356 
+Q 2109 356 2351 632 
+Q 2594 909 2594 1356 
+L 2594 3200 
+L 3106 3200 
+L 3106 0 
 z
-M 1031 0 
-L 519 0 
-L 519 3200 
-L 1031 3200 
-L 1031 0 
+M 2410 3806 
+Q 2285 3806 2194 3893 
+Q 2104 3981 2104 4116 
+Q 2104 4247 2191 4334 
+Q 2279 4422 2404 4422 
+Q 2535 4422 2626 4333 
+Q 2717 4244 2717 4116 
+Q 2717 3988 2629 3897 
+Q 2542 3806 2410 3806 
+z
+M 1210 3806 
+Q 1079 3806 987 3898 
+Q 895 3991 895 4116 
+Q 895 4247 984 4334 
+Q 1073 4422 1201 4422 
+Q 1329 4422 1423 4333 
+Q 1517 4244 1517 4116 
+Q 1517 3988 1426 3897 
+Q 1335 3806 1210 3806 
 z
 " transform="scale(0.015625)"/>
      <path id="SegoeUI-73" d="M 325 116 
@@ -3325,62 +3430,6 @@ Q 1431 -75 1181 -75
 Q 688 -75 325 116 
 z
 " transform="scale(0.015625)"/>
-     <path id="SegoeUI-65" d="M 3091 1472 
-L 831 1472 
-Q 844 938 1119 647 
-Q 1394 356 1875 356 
-Q 2416 356 2869 713 
-L 2869 231 
-Q 2447 -75 1753 -75 
-Q 1075 -75 687 361 
-Q 300 797 300 1588 
-Q 300 2334 723 2804 
-Q 1147 3275 1775 3275 
-Q 2403 3275 2747 2869 
-Q 3091 2463 3091 1741 
-L 3091 1472 
-z
-M 2566 1906 
-Q 2563 2350 2352 2597 
-Q 2141 2844 1766 2844 
-Q 1403 2844 1150 2584 
-Q 897 2325 838 1906 
-L 2566 1906 
-z
-" transform="scale(0.015625)"/>
-     <path id="SegoeUI-33" d="M 2978 1269 
-Q 2978 966 2864 717 
-Q 2750 469 2542 292 
-Q 2334 116 2043 19 
-Q 1753 -78 1403 -78 
-Q 763 -78 384 166 
-L 384 716 
-Q 838 359 1422 359 
-Q 1656 359 1845 418 
-Q 2034 478 2170 590 
-Q 2306 703 2379 862 
-Q 2453 1022 2453 1222 
-Q 2453 2100 1203 2100 
-L 831 2100 
-L 831 2534 
-L 1184 2534 
-Q 2291 2534 2291 3359 
-Q 2291 4122 1447 4122 
-Q 972 4122 556 3803 
-L 556 4300 
-Q 984 4556 1575 4556 
-Q 1856 4556 2084 4478 
-Q 2313 4400 2475 4259 
-Q 2638 4119 2727 3922 
-Q 2816 3725 2816 3488 
-Q 2816 2603 1922 2350 
-L 1922 2338 
-Q 2150 2313 2344 2227 
-Q 2538 2141 2678 2003 
-Q 2819 1866 2898 1680 
-Q 2978 1494 2978 1269 
-z
-" transform="scale(0.015625)"/>
      <path id="SegoeUI-75" d="M 3106 0 
 L 2594 0 
 L 2594 506 
@@ -3396,6 +3445,30 @@ Q 2594 909 2594 1356
 L 2594 3200 
 L 3106 3200 
 L 3106 0 
+z
+" transform="scale(0.015625)"/>
+     <path id="SegoeUI-76" d="M 3034 3200 
+L 1759 0 
+L 1256 0 
+L 44 3200 
+L 606 3200 
+L 1419 875 
+Q 1509 619 1531 428 
+L 1544 428 
+Q 1575 669 1644 863 
+L 2494 3200 
+L 3034 3200 
+z
+" transform="scale(0.015625)"/>
+     <path id="SegoeUI-2e" d="M 697 -69 
+Q 553 -69 451 34 
+Q 350 138 350 281 
+Q 350 425 451 529 
+Q 553 634 697 634 
+Q 844 634 947 529 
+Q 1050 425 1050 281 
+Q 1050 138 947 34 
+Q 844 -69 697 -69 
 z
 " transform="scale(0.015625)"/>
     </defs>
@@ -3428,47 +3501,59 @@ z
     <use xlink:href="#SegoeUI-20" transform="translate(1052.728516 0)"/>
     <use xlink:href="#SegoeUI-b7" transform="translate(1080.121094 0)"/>
     <use xlink:href="#SegoeUI-20" transform="translate(1101.800781 0)"/>
-    <use xlink:href="#SegoeUI-59" transform="translate(1129.193359 0)"/>
-    <use xlink:href="#SegoeUI-44" transform="translate(1184.466797 0)"/>
-    <use xlink:href="#SegoeUI-53" transform="translate(1254.583984 0)"/>
-    <use xlink:href="#SegoeUI-20" transform="translate(1307.708984 0)"/>
-    <use xlink:href="#SegoeUI-70" transform="translate(1335.101562 0)"/>
-    <use xlink:href="#SegoeUI-61" transform="translate(1392.515625 0)"/>
-    <use xlink:href="#SegoeUI-72" transform="translate(1443.394531 0)"/>
-    <use xlink:href="#SegoeUI-e7" transform="translate(1476.785156 0)"/>
-    <use xlink:href="#SegoeUI-61" transform="translate(1522.976562 0)"/>
-    <use xlink:href="#SegoeUI-20" transform="translate(1573.855469 0)"/>
-    <use xlink:href="#SegoeUI-62" transform="translate(1601.248047 0)"/>
-    <use xlink:href="#SegoeUI-61" transform="translate(1658.662109 0)"/>
-    <use xlink:href="#SegoeUI-15f" transform="translate(1709.541016 0)"/>
-    <use xlink:href="#SegoeUI-131" transform="translate(1751.972656 0)"/>
-    <use xlink:href="#SegoeUI-6e" transform="translate(1776.191406 0)"/>
-    <use xlink:href="#SegoeUI-61" transform="translate(1832.783203 0)"/>
-    <use xlink:href="#SegoeUI-20" transform="translate(1883.662109 0)"/>
-    <use xlink:href="#SegoeUI-34" transform="translate(1911.054688 0)"/>
-    <use xlink:href="#SegoeUI-2c" transform="translate(1964.960938 0)"/>
-    <use xlink:href="#SegoeUI-20" transform="translate(1986.640625 0)"/>
-    <use xlink:href="#SegoeUI-59" transform="translate(2014.033203 0)"/>
-    <use xlink:href="#SegoeUI-44" transform="translate(2069.306641 0)"/>
-    <use xlink:href="#SegoeUI-54" transform="translate(2134.923828 0)"/>
-    <use xlink:href="#SegoeUI-20" transform="translate(2187.316406 0)"/>
-    <use xlink:href="#SegoeUI-69" transform="translate(2214.708984 0)"/>
-    <use xlink:href="#SegoeUI-73" transform="translate(2238.927734 0)"/>
-    <use xlink:href="#SegoeUI-65" transform="translate(2281.359375 0)"/>
-    <use xlink:href="#SegoeUI-20" transform="translate(2333.654297 0)"/>
-    <use xlink:href="#SegoeUI-33" transform="translate(2361.046875 0)"/>
-    <use xlink:href="#SegoeUI-20" transform="translate(2414.953125 0)"/>
-    <use xlink:href="#SegoeUI-73" transform="translate(2442.345703 0)"/>
-    <use xlink:href="#SegoeUI-6f" transform="translate(2484.777344 0)"/>
-    <use xlink:href="#SegoeUI-72" transform="translate(2543.371094 0)"/>
-    <use xlink:href="#SegoeUI-75" transform="translate(2578.136719 0)"/>
-    <use xlink:href="#SegoeUI-20" transform="translate(2634.728516 0)"/>
-    <use xlink:href="#SegoeUI-69" transform="translate(2662.121094 0)"/>
-    <use xlink:href="#SegoeUI-e7" transform="translate(2686.339844 0)"/>
-    <use xlink:href="#SegoeUI-65" transform="translate(2732.53125 0)"/>
-    <use xlink:href="#SegoeUI-72" transform="translate(2784.826172 0)"/>
-    <use xlink:href="#SegoeUI-69" transform="translate(2819.591797 0)"/>
-    <use xlink:href="#SegoeUI-72" transform="translate(2843.810547 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(1129.193359 0)"/>
+    <use xlink:href="#SegoeUI-65" transform="translate(1200.189453 0)"/>
+    <use xlink:href="#SegoeUI-72" transform="translate(1252.484375 0)"/>
+    <use xlink:href="#SegoeUI-20" transform="translate(1287.25 0)"/>
+    <use xlink:href="#SegoeUI-70" transform="translate(1314.642578 0)"/>
+    <use xlink:href="#SegoeUI-61" transform="translate(1372.056641 0)"/>
+    <use xlink:href="#SegoeUI-72" transform="translate(1422.935547 0)"/>
+    <use xlink:href="#SegoeUI-e7" transform="translate(1456.326172 0)"/>
+    <use xlink:href="#SegoeUI-61" transform="translate(1502.517578 0)"/>
+    <use xlink:href="#SegoeUI-6e" transform="translate(1553.396484 0)"/>
+    <use xlink:href="#SegoeUI-131" transform="translate(1609.988281 0)"/>
+    <use xlink:href="#SegoeUI-6e" transform="translate(1634.207031 0)"/>
+    <use xlink:href="#SegoeUI-20" transform="translate(1690.798828 0)"/>
+    <use xlink:href="#SegoeUI-61" transform="translate(1718.191406 0)"/>
+    <use xlink:href="#SegoeUI-6c" transform="translate(1769.070312 0)"/>
+    <use xlink:href="#SegoeUI-74" transform="translate(1793.289062 0)"/>
+    <use xlink:href="#SegoeUI-131" transform="translate(1827.175781 0)"/>
+    <use xlink:href="#SegoeUI-6e" transform="translate(1851.394531 0)"/>
+    <use xlink:href="#SegoeUI-64" transform="translate(1907.986328 0)"/>
+    <use xlink:href="#SegoeUI-61" transform="translate(1966.873047 0)"/>
+    <use xlink:href="#SegoeUI-20" transform="translate(2017.751953 0)"/>
+    <use xlink:href="#SegoeUI-59" transform="translate(2045.144531 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(2100.417969 0)"/>
+    <use xlink:href="#SegoeUI-53" transform="translate(2170.535156 0)"/>
+    <use xlink:href="#SegoeUI-2019" transform="translate(2223.660156 0)"/>
+    <use xlink:href="#SegoeUI-64" transform="translate(2238.810547 0)"/>
+    <use xlink:href="#SegoeUI-65" transform="translate(2297.697266 0)"/>
+    <use xlink:href="#SegoeUI-20" transform="translate(2349.992188 0)"/>
+    <use xlink:href="#SegoeUI-64" transform="translate(2377.384766 0)"/>
+    <use xlink:href="#SegoeUI-f6" transform="translate(2436.271484 0)"/>
+    <use xlink:href="#SegoeUI-72" transform="translate(2494.865234 0)"/>
+    <use xlink:href="#SegoeUI-74" transform="translate(2532.505859 0)"/>
+    <use xlink:href="#SegoeUI-2c" transform="translate(2566.392578 0)"/>
+    <use xlink:href="#SegoeUI-20" transform="translate(2588.072266 0)"/>
+    <use xlink:href="#SegoeUI-59" transform="translate(2615.464844 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(2670.738281 0)"/>
+    <use xlink:href="#SegoeUI-54" transform="translate(2736.355469 0)"/>
+    <use xlink:href="#SegoeUI-2019" transform="translate(2790.623047 0)"/>
+    <use xlink:href="#SegoeUI-64" transform="translate(2805.773438 0)"/>
+    <use xlink:href="#SegoeUI-65" transform="translate(2864.660156 0)"/>
+    <use xlink:href="#SegoeUI-20" transform="translate(2916.955078 0)"/>
+    <use xlink:href="#SegoeUI-fc" transform="translate(2944.347656 0)"/>
+    <use xlink:href="#SegoeUI-e7" transform="translate(3000.939453 0)"/>
+    <use xlink:href="#SegoeUI-20" transform="translate(3047.130859 0)"/>
+    <use xlink:href="#SegoeUI-73" transform="translate(3074.523438 0)"/>
+    <use xlink:href="#SegoeUI-6f" transform="translate(3116.955078 0)"/>
+    <use xlink:href="#SegoeUI-72" transform="translate(3175.548828 0)"/>
+    <use xlink:href="#SegoeUI-75" transform="translate(3210.314453 0)"/>
+    <use xlink:href="#SegoeUI-20" transform="translate(3266.90625 0)"/>
+    <use xlink:href="#SegoeUI-76" transform="translate(3294.298828 0)"/>
+    <use xlink:href="#SegoeUI-61" transform="translate(3340.449219 0)"/>
+    <use xlink:href="#SegoeUI-72" transform="translate(3391.328125 0)"/>
+    <use xlink:href="#SegoeUI-2e" transform="translate(3417.84375 0)"/>
    </g>
   </g>
   <g id="text_26">
@@ -3578,6 +3663,23 @@ Q 2197 356 2467 662
 Q 2738 969 2738 1447 
 z
 " transform="scale(0.015625)"/>
+     <path id="SegoeUI-69" d="M 781 4013 
+Q 644 4013 547 4106 
+Q 450 4200 450 4344 
+Q 450 4488 547 4583 
+Q 644 4678 781 4678 
+Q 922 4678 1020 4583 
+Q 1119 4488 1119 4344 
+Q 1119 4206 1020 4109 
+Q 922 4013 781 4013 
+z
+M 1031 0 
+L 519 0 
+L 519 3200 
+L 1031 3200 
+L 1031 0 
+z
+" transform="scale(0.015625)"/>
      <path id="SegoeUI-68" d="M 3175 0 
 L 2663 0 
 L 2663 1844 
@@ -3663,19 +3765,6 @@ Q 2450 2481 2517 2636
 Q 2584 2791 2584 2969 
 z
 " transform="scale(0.015625)"/>
-     <path id="SegoeUI-76" d="M 3034 3200 
-L 1759 0 
-L 1256 0 
-L 44 3200 
-L 606 3200 
-L 1419 875 
-Q 1509 619 1531 428 
-L 1544 428 
-Q 1575 669 1644 863 
-L 2494 3200 
-L 3034 3200 
-z
-" transform="scale(0.015625)"/>
      <path id="SegoeUI-2f" d="M 2541 4481 
 L 391 -744 
 L -88 -744 
@@ -3701,6 +3790,33 @@ L 306 4019
 L 306 4481 
 L 3156 4481 
 L 3156 4184 
+z
+" transform="scale(0.015625)"/>
+     <path id="SegoeUI-62" d="M 1044 463 
+L 1031 463 
+L 1031 0 
+L 519 0 
+L 519 4738 
+L 1031 4738 
+L 1031 2638 
+L 1044 2638 
+Q 1422 3275 2150 3275 
+Q 2766 3275 3114 2845 
+Q 3463 2416 3463 1694 
+Q 3463 891 3072 408 
+Q 2681 -75 2003 -75 
+Q 1369 -75 1044 463 
+z
+M 1031 1753 
+L 1031 1306 
+Q 1031 909 1289 632 
+Q 1547 356 1944 356 
+Q 2409 356 2673 712 
+Q 2938 1069 2938 1703 
+Q 2938 2238 2691 2541 
+Q 2444 2844 2022 2844 
+Q 1575 2844 1303 2533 
+Q 1031 2222 1031 1753 
 z
 " transform="scale(0.015625)"/>
     </defs>
@@ -3802,17 +3918,6 @@ Q 1963 4806 2100 4750
 L 2100 4288 
 z
 " transform="scale(0.015625)"/>
-     <path id="SegoeUI-2e" d="M 697 -69 
-Q 553 -69 451 34 
-Q 350 138 350 281 
-Q 350 425 451 529 
-Q 553 634 697 634 
-Q 844 634 947 529 
-Q 1050 425 1050 281 
-Q 1050 138 947 34 
-Q 844 -69 697 -69 
-z
-" transform="scale(0.015625)"/>
      <path id="SegoeUI-42" d="M 588 0 
 L 588 4481 
 L 1863 4481 
@@ -3878,79 +3983,11 @@ z
    <!-- YDT (3 soru/parça) -->
    <g style="fill: #c55a47" transform="translate(56.88 82.560616) scale(0.097 -0.097)">
     <defs>
-     <path id="SegoeUI-Bold-73" d="M 206 84 
-L 206 884 
-Q 450 738 692 666 
-Q 934 594 1150 594 
-Q 1413 594 1564 666 
-Q 1716 738 1716 884 
-Q 1716 978 1647 1040 
-Q 1578 1103 1470 1150 
-Q 1363 1197 1234 1234 
-Q 1106 1272 988 1319 
-Q 797 1391 651 1473 
-Q 506 1556 407 1665 
-Q 309 1775 257 1919 
-Q 206 2063 206 2259 
-Q 206 2528 323 2722 
-Q 441 2916 636 3039 
-Q 831 3163 1082 3220 
-Q 1334 3278 1606 3278 
-Q 1819 3278 2037 3245 
-Q 2256 3213 2469 3150 
-L 2469 2388 
-Q 2281 2497 2067 2551 
-Q 1853 2606 1647 2606 
-Q 1550 2606 1464 2589 
-Q 1378 2572 1312 2539 
-Q 1247 2506 1209 2454 
-Q 1172 2403 1172 2338 
-Q 1172 2250 1228 2187 
-Q 1284 2125 1375 2079 
-Q 1466 2034 1577 1998 
-Q 1688 1963 1797 1925 
-Q 1994 1856 2153 1775 
-Q 2313 1694 2427 1584 
-Q 2541 1475 2602 1328 
-Q 2663 1181 2663 978 
-Q 2663 694 2539 492 
-Q 2416 291 2211 164 
-Q 2006 38 1739 -20 
-Q 1472 -78 1184 -78 
-Q 656 -78 206 84 
-z
-" transform="scale(0.015625)"/>
      <path id="SegoeUI-Bold-2f" d="M 2913 4481 
 L 728 -744 
 L -153 -744 
 L 2022 4481 
 L 2913 4481 
-z
-" transform="scale(0.015625)"/>
-     <path id="SegoeUI-Bold-70" d="M 1416 372 
-L 1403 372 
-L 1403 -1472 
-L 416 -1472 
-L 416 3200 
-L 1403 3200 
-L 1403 2719 
-L 1416 2719 
-Q 1781 3278 2444 3278 
-Q 3066 3278 3405 2851 
-Q 3744 2425 3744 1691 
-Q 3744 891 3348 406 
-Q 2953 -78 2297 -78 
-Q 1719 -78 1416 372 
-z
-M 1388 1684 
-L 1388 1428 
-Q 1388 1097 1563 887 
-Q 1738 678 2022 678 
-Q 2359 678 2545 939 
-Q 2731 1200 2731 1678 
-Q 2731 2522 2075 2522 
-Q 1772 2522 1580 2292 
-Q 1388 2063 1388 1684 
 z
 " transform="scale(0.015625)"/>
     </defs>
