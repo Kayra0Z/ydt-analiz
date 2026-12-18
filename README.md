@@ -80,7 +80,9 @@ Maç üç örnekte de yağmura rağmen devam ediyor. Bir de yağmurdan nasıl s�
 
 *On Monday* derken *on* günü belirtiyor. *Depend on* derken edatı fiille birlikte öğreniyorsunuz. *Depend* karşılığında “bağlı olmak” diyebildiğiniz hâlde sorudaki boşluk hâlâ boş kalabilir.
 
-2022–2026 YDT’lerindeki 25 edat boşluğunu önceki sınavlarla karşılaştırdım. Anlam temelli 14 boşluğun **12’sinde** aynı kalıp daha önce geçmişti. Belirli bir kelimeye bağlı 10 boşlukta ise **bir kez** tekrara rastladım. Tek sabit ifadenin önceki sınavlarda karşılığı yoktu (**0/1**). Bir örnekten bu grubun ne sıklıkla tekrarlanacağını çıkaramayız.
+2022–2026 YDT’lerindeki 25 edat boşluğunun [13’ünde](data/dil_bilgisi_edat.csv) aynı kullanıma daha önce rastladım. Her yıl için yalnızca önceki takvim yıllarında yapılan İngilizce YDT ve YDS’lere baktım. Örneğin 2024 YDT’sini 2018–2023 sınavlarıyla karşılaştırdım.
+
+Anlam temelli 14 boşluğun **12’sinde** aynı kullanım tekrarlanmıştı. Edatın belirli bir kelimeye bağlı olduğu 10 boşlukta ise **tek eşleşme** çıktı. Burada neyi tekrar saydığımız önemli. Bir edatın gün belirtmesi gibi geniş bir kullanımın tekrarlanması, aynı fiille aynı edatın yeniden sorulmasından daha kolay.
 
 <details>
 <summary>9 YDT ve 19 YDS’de 150 bağlaç sorusu ve 159 edat boşluğu nasıl dağıldı?</summary>
@@ -100,9 +102,11 @@ Maç üç örnekte de yağmura rağmen devam ediyor. Bir de yağmurdan nasıl s�
 
 YDT ve YDS sütunlarında cloze dışındaki sorular var. [EnglishAFL Bağlaçlar Listesi’nde](https://englishafl.site/sayfalar/ydt-baglaclar-listesi/) bu soruların seçeneklerinde geçen 79 bağlacı örnekleriyle bir araya getirdim.
 
-[Edatlarda](data/dil_bilgisi_edat.csv) iki boşluklu bir soruyu iki kez saydım. Son sütunda yalnızca 2022–2026 YDT’lerindeki boşluklara baktım. Aynı anlam ilişkisini kuran veya aynı kelimeyle aynı görevde kullanılan edatları tekrar kabul ettim.
+YDT’de 9 ve 10. sorularda ikişer, cloze testinde bir [edat boşluğu](data/dil_bilgisi_edat.csv) var. Böylece sınav başına beş boşluk çıkıyor. YDS’de iki cloze testi olduğu için bu sayı altı. Seçeneklerde edat öbeğinin tamamının verildiği soruları (örneğin YDT’de 15. soru) bu hesaba katmadım.
 
-| Edatın kullanımı | YDT | YDS | Toplam boşluk | Önceki sınavlarda aynı kalıp |
+Son sütunda yalnızca 2022–2026 YDT’lerindeki 25 boşluk var. Bir kullanımı önceki yıllarda kaç kez görürsem göreyim, yeni sınavdaki her boşluk için en fazla bir eşleşme saydım.
+
+| Edatın kullanımı | YDT | YDS | Toplam boşluk | Önceki YDT veya YDS’de aynı kullanım |
 | --- | ---: | ---: | ---: | ---: |
 | Anlam temelli | 25 | 66 | 91 | 12/14 |
 | Kelimeye bağlı | 16 | 41 | 57 | 1/10 |
@@ -164,7 +168,7 @@ Farkın **124 kelimesi** seçeneklerden, kalan **5 kelimesi** soru köklerinden 
 
 **8.177 kelime.**
 
-Dokuz yılda aralarında yalnızca 40 kelime var. Okuma bölümünün %46,2’si parçalar, %46,0’ı seçenekler. Geri kalan %7,8’i de soru kökleri oluşturuyor (1.386 kelime).
+Dokuz yılda aralarında yalnızca 40 kelime var. Okuma bölümünün %46,2’si parçalar, %46,0’ı seçenekler. Geri kalan 1.386 kelime (%7,8) soru köklerinde geçiyor.
 
 [45 parçanın 19’unda](data/bolum_ic_yapilari.csv) 15 seçeneğin toplamı parçadan uzundu. Birinde tam eşitti (2020, 38–40). 2021’de beş parçanın beşinde de seçenekler daha kısaydı. 2025’te beşinde de daha uzun.
 
@@ -318,7 +322,7 @@ Boşluğa yalnızca kütüphanenin geçen yıl genişletildiğini yazarsanız, s
 
 İlk çeviride *could* kelimesini nerede görüyorsunuz? “Azalt**abil**eceğini” sözcüğünün içinde. İkinci çeviride tedavinin ne yapabileceğinden söz edilmiyor. Araştırmacılar bu kez tedavinin ağrıyı gerçekten azalttığını söylüyor.
 
-[Dokuz yılda](data/ceviri_ve_kisayollar.csv) seçenekler arasındaki ortalama kelime benzerliği İngilizceden Türkçeye çeviride **%51,4**, Türkçeden İngilizceye çeviride **%62,1** çıktı. Her yıl İngilizce seçenekler birbirine daha çok benziyordu. İki dilde kelimeler farklı biçimlerde çekimlendiği için bu oranlardan hangi yönde çevirinin daha zor olduğunu çıkaramayız.
+[Dokuz yılda](data/ceviri_ve_kisayollar.csv) seçenekler arasındaki ortalama kelime benzerliği İngilizceden Türkçeye çeviride **%51,4**, Türkçeden İngilizceye çeviride **%62,1** çıktı. Dokuz yılın her birinde İngilizce şıklar arasındaki benzerlik Türkçe şıklardakinden daha yüksekti. İki dilde kelimeler farklı biçimlerde çekimlendiği için bu oranlardan hangi yönde çevirinin daha zor olduğunu çıkaramayız.
 
 <img src="charts/04-ceviri-benzerligi.png" width="530" alt="Çeviride seçenekler en çok 2024’te birbirine benzedi. Ortalama benzerlik Türkçe seçeneklerde %65,1, İngilizce seçeneklerde %69,4 oldu.">
 
@@ -377,7 +381,7 @@ Peki okuma bölümünde ne değişti? [İlk altı sınavla son üç sınavın or
 <details>
 <summary>2021 ve 2025 kitapçıklarını çözdüyseniz fark neden daha belirgin?</summary>
 
-Dokuz sınav içinde okuma sorularının şıkları en kısa 2021’deydi. 2025 ise 2024’ün ardından ikinci sıradaydı. Bu iki kitapçıkta parçalar arasında yalnızca 41, seçenekler arasında 498 kelime fark var. İki tabloda da soru köklerini ayrı tuttum.
+Dokuz sınav içinde okuma sorularının şıkları en kısa 2021’deydi. En uzun şıklar 2024’te, ikinci en uzun şıklar 2025’teydi. Bu iki kitapçıkta parçalar arasında yalnızca 41, seçenekler arasında 498 kelime fark var. İki tabloda da soru köklerini ayrı tuttum.
 
 | Okuma bölümündeki kelime sayısı | 2021 | 2025 | Fark |
 | --- | ---: | ---: | ---: |
@@ -592,7 +596,9 @@ Parçanın altındaki soruları da sayınca iş değişiyor. **Dokuz yılın yed
 
 YDS’de aynı parçayı dört soru paylaşıyor, YDT’de üç. Parçayı, soru köklerini ve seçenekleri birer kez sayıp toplamı YDS’de dörde, YDT’de üçe bölüyorum.
 
-Parça uzunluğunu hesaplarken 45 YDT ve 95 YDS parçasının tamamını kullandım. Sekiz YDS parçasının sorularında veri eksikti. Bu yüzden soru başına düşen kelime sayısını 45 YDT ve 87 YDS parçası üzerinden hesapladım. YDT ortalamasının bu karşılaştırmada 131,8, bölüm tablosunda 131,7 çıkması [kelimeleri sayma yönteminden](#kelimeleri-nasıl-saydım) kaynaklanıyor.
+Parça uzunluğunu hesaplarken 45 YDT ve 95 YDS parçasının tamamını kullandım. Metinleri çıkarırken [sekiz YDS parçasına](data/okuma_oturumlari.csv) bağlı soruların bazı bölümleri eksik kaldı. Bu yüzden soru başına düşen kelime sayısını 45 YDT ve 87 YDS parçası üzerinden hesapladım. Eksik sorusu olan kitapçıkları bütünüyle çıkardığımda da [aynı yedi yılda YDT önde kaldı](data/README.md#okuma-ortalamalarını-nasıl-kontrol-edebilirsiniz).
+
+YDT ortalamasının bu karşılaştırmada 131,8, bölüm tablosunda 131,7 çıkması [kelimeleri sayma yönteminden](#kelimeleri-nasıl-saydım) kaynaklanıyor.
 
 <img src="charts/05-ydt-yds-okuma.png" width="530" alt="Dokuz yılın tamamında YDS’nin okuma parçaları daha uzun. Soru başına düşen İngilizce metin ise yedi yılda YDT’de daha fazla.">
 
@@ -717,7 +723,7 @@ DİL puanıyla öğrenci alan başlıca lisans programları şunlardır:
 
 Aralık 2026 itibarıyla 2018–2026 arasında yapılan **9 İngilizce YDT’yi (720 soru)** ve **19 İngilizce YDS’yi (1.520 soru)** inceledim. Her hesapta bu sınavların tamamı yok. Kelime tekrarları için 2022–2026 YDT’lerinin ilk dört sorusunu, çeldiriciler için 2024–2026 YDT’lerinin sekiz bölümünü aldım.
 
-[10 sekmeli Excel çalışma kitabı](ydt-analiz-2018-2026.xlsx), [veri sözlüğü](data/README.md) ve aşağıdaki 17 CSV dosyasının tamamı ücretsizdir. Grafik hazırlayacaksanız [hangi sütunların birlikte kullanılabileceğine](data/README.md#grafik-hazırlarken) bakın.
+[10 sekmeli Excel çalışma kitabı](ydt-analiz-2018-2026.xlsx), [veri sözlüğü](data/README.md) ve aşağıdaki 18 CSV dosyasının tamamı ücretsizdir. Grafik hazırlayacaksanız [hangi sütunların birlikte kullanılabileceğine](data/README.md#grafik-hazırlarken) bakın.
 
 | İncelemek istediğiniz konu | CSV dosyaları |
 | --- | --- |
@@ -727,7 +733,7 @@ Aralık 2026 itibarıyla 2018–2026 arasında yapılan **9 İngilizce YDT’yi 
 | Kelime ve dil bilgisi | [Kelime tekrarları ve simülasyon](data/kelime_tekrarlari.csv), [Cloze boşlukları](data/cloze_bosluk_turleri.csv), [Bağlaçlar](data/dil_bilgisi_baglac.csv), [Edatlar](data/dil_bilgisi_edat.csv) |
 | Yanlış seçenekler | [Sekiz bölümün özeti](data/celdirici_ozet_2024_2026.csv), [Etiketlerin yıllık dağılımı](data/celdirici_dagilimi_2024_2026.csv), [Okuma çeldiricileri](data/okuma_celdirici_2024_2026.csv) |
 | Kelime benzerliği ve tahmin kuralları | [Çeviri benzerliği ve okuma kestirmeleri](data/ceviri_ve_kisayollar.csv), [Paragraf tutarlılığı](data/paragraf_tutarliligi.csv) |
-| YDT ve YDS | [Okuma karşılaştırması](data/ydt_yds_karsilastirma.csv), [Eşit kelime bütçesi](data/ydt_yds_esit_butce.csv) |
+| YDT ve YDS | [Okuma karşılaştırması](data/ydt_yds_karsilastirma.csv), [kitapçık bazında hesap](data/README.md#okuma-ortalamalarını-nasıl-kontrol-edebilirsiniz), [Eşit kelime bütçesi](data/ydt_yds_esit_butce.csv) |
 
 ### Kelimeleri nasıl saydım?
 

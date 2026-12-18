@@ -2,7 +2,6 @@ cff-version: 1.2.0
 message: "Bu çalışmadaki verileri veya grafikleri kullanırken lütfen aşağıdaki biçimde atıf verin."
 type: dataset
 title: "İngilizce YDT Rehberi ve Soru Analizi (2018–2026)"
-version: "1.0.0"
 authors:
   - alias: "Kayra"
     affiliation: "EnglishAFL"
@@ -10,7 +9,6 @@ authors:
 repository-code: "https://github.com/Kayra0Z/ydt-analiz"
 url: "https://englishafl.site"
 license: CC-BY-4.0
-date-released: "2026-12-13"
 abstract: >-
   2018–2026 yılları arasındaki 9 İngilizce YDT (720 soru) ve karşılaştırma için
   19 İngilizce YDS kitapçığının soru dağılımı, metin uzunlukları, okuma parçaları,
