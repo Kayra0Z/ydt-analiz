@@ -44,9 +44,23 @@ Bu klasör, **İngilizce YDT Analizi (2018–2026)** çalışmasının 17 toplu 
 
 - **1.300 kelimelik tarihsel simülasyon (`kelime_tekrarlari.csv`):** Her hedef YDT (2022–2026) için yalnız önceki takvim yıllarına ait **YDT ve YDS** kitapçıkları (`13, 16, 19, 22, 26` sınav) kullanılır; hedef yılın hiçbir YDT veya YDS sınavı havuza girmez. İngilizce metinler `spaCy en_core_web_md` ile sözlük maddesine (lemma) indirgenir ve otomatik sınıflandırıcı (`sort.py`) ile CEFR-J 1.5, Octanove C1/C2, NAWL 1.2 ve genel İngilizce Zipf sıklığına göre `keep / review / drop` sepetlerine ayrılır. **Filtresiz** liste tüm sözcüklerden, **filtreli** liste `drop` sepeti (temel A1–A2, özel ad, tekil nadir jargon) çıkarıldıktan sonra kalan `keep + review` sepetinden önce göründüğü farklı sınav sayısı, ardından toplam geçiş sayısı ve alfabetik sıra ile ilk `1.300` sözlük maddesini seçer. Hedef YDT’de eşleşme, bu 1.300 maddenin geçmiş sınavlarda görülmüş çekimli biçimleri de dahil edilerek ASCII sayımla ölçülür (`4.583` okuma kelimesi; Unicode toplamı `4.575`, fark `8`). Ayrı `spaCy` sözlük maddesi (lemma) kontrolünde önceki YDT’lerde yalnız yanlış seçeneklerde görülenlerin tekrarı `20/100` seçenek ve `6/20` doğru cevaptır (yıllık `[3, 4, 4, 4, 5]` ve `[3, 1, 0, 2, 0]`).
 - **Çeviri benzerliği (`ceviri_ve_kisayollar.csv`):** Her çeviri sorusundaki 5 seçeneğin oluşturduğu `10` çift arasında küçük harfe çevrilmiş (Türkçe seçeneklerde Türkçe büyük/küçük harf kuralıyla) sözcük kümelerinin ortalama Jaccard benzerliği (`|A ∩ B| / |A ∪ B|`); noktalama hariç, işlev sözcükleri dahil, çekimli biçimler ayrı sayılır. Tekrarlı sütunlar çoklu küme (multiset) Jaccard’ı kullanır.
-- **Model kodlamalı çeldiriciler (`celdirici_ozet_2024_2026.csv`, `celdirici_dagilimi_2024_2026.csv`):** 2024–2026 YDT’lerinde 8 bölümdeki `165` sorunun `660` yanlış seçeneğine birincil model etiketi verilmiştir. İkinci geçiş uyumu, 8 bölümden seçilen `140` yanlış seçeneklik alt örneklemde birincil etiketin birebir aynı kalma oranıdır (`125/140 = %89,3`). Öğrenci hata dağılımı değildir.
+- **Model kodlamalı çeldiriciler (`celdirici_ozet_2024_2026.csv`, `celdirici_dagilimi_2024_2026.csv`):** 2024–2026 YDT’lerinde 8 bölümdeki `165` sorunun `660` yanlış seçeneğine birincil model etiketi verilmiştir. İkinci geçiş uyumu, 8 bölümden seçilen `140` yanlış seçeneklik alt örneklemde birincil etiketin birebir aynı kalma oranıdır (`125/140 = %89,3`). Her bölümün `uyum_n` ve `uyum_toplam` değerleri o bölümde tekrar incelenen tüm etiketleri kapsar. Dağılım tablosunda bu değerler her etiket satırında tekrarlandığı için toplama yaparken yalnızca özet tablosunu kullanın. Öğrencilerin hangi seçeneği işaretlediğini bu verilerden çıkaramayız.
 - **Eşit kelime bütçesi (`ydt_yds_esit_butce.csv`):** Aynı yazımdaki kelimeler karşılaştırılır (ASCII, küçük harf). Her hedef yıl için önceki her takvim yılından birer YDT ve YDS seçilip iki serideki en kısa uygun örneklemle sınırlı aynı yıllık kelime bütçesi (`7.103`, `3.119`, `3.564`, `818–866`, `20`) yerine koymadan çekilir; beklenen eşleşme hipergeometrik olasılıkla hesaplanır, yıl içindeki YDS oturumları eşit ağırlıkla ortalanır.
-- **Paragraf tutarlılığı (`paragraf_tutarliligi.csv`):** Anlam bozan cümle (Q76–80) sorularında durak sözcükleri (stop words) dışındaki alfabetik kelimelerle komşu cümleler arası Jaccard örtüşmesi ölçülür. `45` soruluk ölçütler tüm konumları (I–V), `39` soruluk ölçütler yalnız cevap anahtarının iç konumlarda (II–IV) olduğu soruları kapsar; `bridge` (köprü) bir cümle çıkarıldığında öncesiyle sonrası arasındaki örtüşmeyi, `gain` bu köprü ile cümlenin kendi komşu ortalaması arasındaki farkı ölçer.
+- **Paragraf tutarlılığı (`paragraf_tutarliligi.csv`):** Anlam bozan cümle (Q76–80) sorularında sık kullanılan işlev kelimeleri dışındaki alfabetik kelimelerle komşu cümleler arası Jaccard örtüşmesi ölçülür. `lemma` sözlük maddelerini, `surface` kelimelerin metindeki biçimlerini karşılaştırır. Köprü ölçütü sözlük maddeleriyle beklenen puanı geçerken (15,33 ve 12,54), aynı hesabı birebir yazımla yaptığımızda bu fark kaybolur (12,33 ve 12,46). `45` soruluk ölçütler tüm konumları (I–V), `39` soruluk ölçütler yalnız cevap anahtarının iç konumlarda (II–IV) olduğu soruları kapsar; `bridge` (köprü) bir cümle çıkarıldığında öncesiyle sonrası arasındaki örtüşmeyi, `gain` bu köprü ile cümlenin kendi komşu ortalaması arasındaki farkı ölçer.
+
+## Yıllara göre beklenen eşleşmeler
+
+[T11 tablosunun](ydt_yds_esit_butce.csv) ilk satırında beş yılın toplamı var. Her yılın ilk dört kelime sorusundaki 20 seçeneği, önceki yılların kitapçıklarından eşit sayıda kelime alındığında kaç kez bulmayı bekleriz? Örneğin 2026 için 2018–2025 sınavlarını kullandım. Her geçmiş yıldan sınav başına 7.103 İngilizce kelime alındığını varsaydım.
+
+| YDT yılı | Önceki YDT’lerde (20 üzerinden) | Önceki YDS’lerde (20 üzerinden) |
+| --- | ---: | ---: |
+| 2022 | 5,91 | 8,94 |
+| 2023 | 11,86 | 13,30 |
+| 2024 | 7,91 | 10,88 |
+| 2025 | 8,83 | 12,27 |
+| 2026 | 10,40 | 9,11 |
+
+T11’de yıllık değerleri toplamadan önce yuvarlamadım.
 
 ## Kaynak ve lisans
 

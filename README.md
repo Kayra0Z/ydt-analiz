@@ -68,7 +68,7 @@ Peki 14. sorudaki ikili bağlaçlarda da öyle mi? 9 YDT’nin 6’sında ve 19 
 
 2018–2026 arasındaki dokuz İngilizce YDT’nin her birinde **dört bağlaç sorusu** vardı. 11 ve 12. sorularda birer bağlaç, 14. soruda ikili bağlaç soruldu. Dördüncüsü 16–20 arasındaki cloze testinde yer aldı. [Soru sırası](data/sinav_yapisi.csv) · [Cloze testindeki boşluklar](data/cloze_bosluk_turleri.csv)
 
-[Bu 36 sorunun](data/dil_bilgisi_baglac.csv) doğru cevaplarını işlevlerine göre grupladım. Doğru cevapların **17’si zıtlık**, **9’u ikili bağlaç**, **5’i sebep–sonuç** grubunda.
+[Bu 36 sorunun](data/dil_bilgisi_baglac.csv) doğru cevaplarını gruplarken ikili bağlaçları ayrı tuttum. Diğerlerini anlamlarına göre ayırdım. Doğru cevapların **17’si zıtlık**, **9’u ikili bağlaç**, **5’i sebep–sonuç** grubunda.
 
 Maç üç örnekte de yağmura rağmen devam ediyor. Bir de yağmurdan nasıl söz edildiğine bakın.
 
@@ -143,7 +143,7 @@ Beş boşluk, tek metin. [En kısa metin 2021’de 105, en uzunu 2025’te 217 k
 
 2019’da Freud’un rüyalar hakkındaki görüşlerini, 2018’de Amazon’daki ormansızlaşmayı anlatan birer parça çıktı. İkisi de **182 kelime**. Üçer soruyu da ekleyince aralarında **129 kelime** fark var.
 
-![Freud ve Amazon parçalarının ikisi de 182 kelime. Sorularla birlikte toplamları 375 ve 504 kelimeye çıkıyor.](charts/03-okuma-setleri.png)
+<img src="charts/03-okuma-setleri.png" width="530" alt="Freud ve Amazon parçalarının ikisi de 182 kelime. Sorularla birlikte toplamları 375 ve 504 kelimeye çıkıyor.">
 
 Farkın **124 kelimesi** seçeneklerden, kalan **5 kelimesi** soru köklerinden geliyor.
 
@@ -181,7 +181,7 @@ Dokuz yılda aralarında yalnızca 40 kelime var. Okuma bölümünün %46,2’si
 Parçaya göre hangisini söyleyebilirsiniz?
 
 1. *On an average weekday, the café had fewer customers before the change.*
-2. *More people visited the café because it stopped playing music.*
+2. *The average number of customers per weekday doubled because the café stopped playing music.*
 
 <details>
 <summary>Hangi seçenek metne bir neden ekliyor?</summary>
@@ -273,17 +273,15 @@ Metro önerisinden sonra. Ece’nin son sözü taksiye de uyabilirdi. Burada ara
 
 > *The museum reopened only after the repairs were completed.*
 
-Müzenin onarımı pazartesi bitmiş, müze cuma açılmış olsun. Yukarıdaki cümle hâlâ doğru. Peki şu ikisinden hangisi o dört güne izin veriyor?
+Onarım pazartesi bitti, müze cuma günü açıldı. Yukarıdaki cümle bu durumda doğru olur. Peki hangi seçenek aynı anlamı koruyor?
 
-1. *The museum did not reopen until the repairs were finished.*
-2. *The museum reopened as soon as the repairs were finished.*
+1. *By the time the museum reopened, the repairs had already been completed.*
+2. *The museum reopened as soon as the repairs were completed.*
 
 <details>
-<summary>Hangi seçenekte müze cuma günü açılabilir?</summary>
+<summary>İki cümle arasında nasıl karar verebilirsiniz?</summary>
 
-İlkinde. *As soon as* dediğiniz anda müzeyi pazartesi açtınız.
-
-*Only after* ve *not … until* bize müzenin onarım bitmeden açılmadığını söylüyor. Aradan ne kadar zaman geçtiğini ikisi de söylemiyor.
+Birinci seçenek olayların sırasını koruyor. Müze açıldığında onarım bitmişti. İkinci cümledeki *as soon as* ise müzenin onarım biter bitmez açıldığını söylüyor. Sorudaki *only after* bize bu kadarını söylemiyor.
 
 </details>
 
@@ -318,11 +316,11 @@ Boşluğa yalnızca kütüphanenin geçen yıl genişletildiğini yazarsanız, s
 1. Araştırmacılar tedavinin ağrıyı azaltabileceğini saptadı.
 2. Araştırmacılar tedavinin ağrıyı azalttığını saptadı.
 
-İlk çeviride *could* kelimesini nerede görüyorsunuz? “Azalt**abil**eceğini” sözcüğünün içinde. İkinci çeviride o olasılık kayboluyor. Araştırmacılar bu kez tedavinin ağrıyı gerçekten azalttığını söylüyor.
+İlk çeviride *could* kelimesini nerede görüyorsunuz? “Azalt**abil**eceğini” sözcüğünün içinde. İkinci çeviride tedavinin ne yapabileceğinden söz edilmiyor. Araştırmacılar bu kez tedavinin ağrıyı gerçekten azalttığını söylüyor.
 
 [Dokuz yılda](data/ceviri_ve_kisayollar.csv) seçenekler arasındaki ortalama kelime benzerliği İngilizceden Türkçeye çeviride **%51,4**, Türkçeden İngilizceye çeviride **%62,1** çıktı. Her yıl İngilizce seçenekler birbirine daha çok benziyordu. İki dilde kelimeler farklı biçimlerde çekimlendiği için bu oranlardan hangi yönde çevirinin daha zor olduğunu çıkaramayız.
 
-![Çeviride seçenekler en çok 2024’te birbirine benzedi. Ortalama benzerlik Türkçe seçeneklerde %65,1, İngilizce seçeneklerde %69,4 oldu.](charts/04-ceviri-benzerligi.png)
+<img src="charts/04-ceviri-benzerligi.png" width="530" alt="Çeviride seçenekler en çok 2024’te birbirine benzedi. Ortalama benzerlik Türkçe seçeneklerde %65,1, İngilizce seçeneklerde %69,4 oldu.">
 
 Aradaki fark 2019’da en büyüktü. Türkçe seçeneklerde benzerlik %38,6, İngilizce seçeneklerde %63,7’ydi. 2022’de iki oran birbirine yaklaştı (%51,5 ve %53,6). 2024’te ikisi de dokuz yılın en yüksek değerine ulaştı (**%65,1 ve %69,4**).
 
@@ -367,14 +365,26 @@ III. cümle de aynı kavşaktan, aynı bisiklet yolundan söz ediyor. Hatta kır
 
 [Dokuz yılın sayımında](data/yillik_kelime_sayilari.csv) ortak parçaları bir kez, çeviri sorularının yalnızca İngilizce tarafını aldım. Bu sayılar basılı metnin uzunluğunu gösteriyor. Bir soruyu çözmenin ne kadar sürdüğünü buradan çıkaramayız.
 
-[2021 ve 2025 kitapçıklarını](data/yillik_kelime_sayilari.csv) yan yana koyun. Beş okuma parçasının toplam uzunluğu yalnızca **41 kelime** arttı. Bu parçaların altındaki 15 sorunun şıklarına ise **498 kelime** eklendi. Bu tabloda soru köklerini saymadım.
+<img src="charts/01-kitapcik-uzunlugu.png" width="530" alt="YDT’de kitapçık başına eklenen 1.190 İngilizce kelimenin yaklaşık 787’si seçeneklerde, geri kalanı soru köklerinde ve ortak parçalarda.">
+
+Peki okuma bölümünde ne değişti? [İlk altı sınavla son üç sınavın ortalamalarını](data/yillik_kelime_sayilari.csv) karşılaştırdım. Beş parçanın toplamı **69 kelime** uzadı. Bu parçalara ait 15 sorunun seçeneklerindeki artış ise **yaklaşık 278 kelime**.
+
+| Sınav başına ortalama | 2018–2023 | 2024–2026 |
+| --- | ---: | ---: |
+| Beş okuma parçası | 890 | 959 |
+| Bu parçaların 75 seçeneği | 816 | 1.093,7 |
+
+<details>
+<summary>2021 ve 2025 kitapçıklarını çözdüyseniz fark neden daha belirgin?</summary>
+
+Dokuz sınav içinde okuma sorularının şıkları en kısa 2021’deydi. 2025 ise 2024’ün ardından ikinci sıradaydı. Bu iki kitapçıkta parçalar arasında yalnızca 41, seçenekler arasında 498 kelime fark var. İki tabloda da soru köklerini ayrı tuttum.
 
 | Okuma bölümündeki kelime sayısı | 2021 | 2025 | Fark |
 | --- | ---: | ---: | ---: |
 | Beş okuma parçası | 935 | 976 | +41 |
 | Bu parçaların 75 seçeneği | 618 | 1.116 | **+498** |
 
-![2024–2026 YDT’lerinde kitapçık başına yaklaşık 1.190 kelimelik artışın %66,1’i seçeneklerden geliyor.](charts/01-kitapcik-uzunlugu.png)
+</details>
 
 ### Yıllara göre YDT kitapçıkları
 
@@ -442,7 +452,7 @@ Bir okuma parçasını üç soru paylaşıyor. Parçanın üçte birini, soru k�
 
 Okumadan hemen sonra gelen **dört bölümün dördünde de** soru başına daha fazla İngilizce var. Örneğin paragraf tamamlamada paragraf ortalama 78,6 kelime, beş seçeneğin toplamı da 88 kelime. Sonraki soruda yepyeni bir paragraf var.
 
-![Soru başına İngilizce kelime sayısında paragraf tamamlama 166,6 ile ilk, okuma 131,7 ile beşinci sırada.](charts/02-bolum-metin-yapisi.png)
+<img src="charts/02-bolum-metin-yapisi.png" width="530" alt="Soru başına ortalama İngilizce kelime sayısında paragraf tamamlama 166,6 ile ilk, okuma 131,7 ile beşinci sırada.">
 
 [Bölüm bölüm ortak metin, soru kökü ve seçenek uzunlukları](data/bolum_metin_yapisi.csv)
 
@@ -463,7 +473,7 @@ Her yılın seçeneklerini 2018’den başlayarak o yıldan önceki bütün İng
 
 ### Eski YDT’lerdeki yanlış şıklar sonraki yıllarda doğru cevap oluyor mu?
 
-2022–2026 İngilizce YDT’lerinin ilk dört sorusundaki **20 doğru cevabın 3’ü** daha önce yine ilk dört soruda yanlış şık olarak çıkmıştı. Aramayı eski kitapçıkların tamamına genişletince sayı **11’e** çıkıyor. Örneğin bir kelime, eski bir okuma sorusunun yanlış seçeneklerinden birinde cümle içinde geçmiş olabilir.
+2022–2026’da ilk dört sorunun 20 doğru cevabından **3’ü** daha önce yine ilk dört soruda yanlış şık olarak çıkmıştı. Eski kitapçıklardaki bütün soruların yanlış şıklarına bakınca sayı **11’e** çıkıyor. Bunların **4’ü** eski kitapçıklarda yalnızca yanlış şıklarda geçiyordu. Diğer 7’sine metinlerde veya soru köklerinde de rastladım.
 
 | Önceki YDT’lerde aynı yazımla nerede geçti? | 100 seçenekten | 20 doğru cevaptan |
 | --- | ---: | ---: |
@@ -473,16 +483,18 @@ Her yılın seçeneklerini 2018’den başlayarak o yıldan önceki bütün İng
 
 [Her satır bir üsttekini de kapsıyor.](data/kelime_tekrarlari.csv) Aynı kelime eski sınavlarda kaç kez geçerse geçsin, yeni sınavda bulunduğu seçenek için tek eşleşme saydım.
 
-Peki eski sınavlarda **yalnızca yanlış şıklarda** geçen kaç doğru cevap vardı? 11’in 4’ü. Diğer 7’sine metinlerde veya soru köklerinde de rastladım. Bir kelimeyi daha önce görmüş olmak, yeni cümlede hangi anlamıyla kullanıldığını bildiğinizi göstermez.
+Bu 11 eşleşme yıllara eşit dağılmadı. Önceki sınavların herhangi bir yanlış şıkkında geçen doğru cevap sayısı 2022’den itibaren sırasıyla **3, 2, 3, 3 ve 0**. Örneğin 2026’da eski sınavların bütün yanlış şıklarını tarasanız bile dört doğru cevaptan hiçbirini aynı yazımla bulamazdınız.
+
+Peki bir yanlış şıkkı çalışırken neye bakabilirsiniz?
 
 [Otobüs örneğinde](#115-sorular-kelime-ve-dil-bilgisi) seferler sıklaşıyordu. Amaç bekleme süresini kısaltmaktı (*reduce waiting times*).
 
-Aynı boşluğa *measure* (ölçmek) yazabilmek için cümlede neyi değiştirirdiniz?
+Hangi durumda *reduce* yerine *measure* (ölçmek) derdiniz?
 
 <details>
 <summary>Cümleyi biraz değiştirelim</summary>
 
-*The researchers used data from passengers’ travel cards to _____ waiting times at each bus stop.*
+*To find out how long passengers waited, the researchers used stopwatches to _____ waiting times at each bus stop.*
 
 Bu kez araştırmacılar her durakta kaç dakika beklendiğini **ölçüyorlar**. Cevap *measure*.
 
@@ -490,10 +502,10 @@ Bu kez araştırmacılar her durakta kaç dakika beklendiğini **ölçüyorlar**
 
 [YDT kelime listesi PDF](https://englishafl.site/ydt-yds-kelime-listesi-englishafl.pdf) dosyası ve [Anki destesi](https://ankiweb.net/shared/info/495098837) aynı 1.300 kelimeyi içeriyor. [3.239 kelimelik Extended listesi](https://englishafl.site/ydt-yds-kelime-listesi-extended-englishafl.pdf) de ücretsiz. Kendi okuduklarınızdan kelime seçip kaydetmek için [EnglishAFL Sözlük](https://sozluk.englishafl.site) var.
 
-<details>
-<summary>Geçmiş sınavlardan 1.300 kelime seçseydik sonraki sınavın ne kadarını kapsardı?</summary>
+Her YDT’den önce elimizdeki eski sınavlardan 1.300 kelime seçseydik ne olurdu? Bunu görmek için her yıla ayrı listeler hazırladım. **Buradaki yüzdeler, indirdiğiniz PDF veya Anki destesinin kapsamını göstermiyor.**
 
-Bu karşılaştırmada kullanılan listeler bugünkü EnglishAFL listesinden farklı. Her yıl için yalnızca o yıldan önce yayımlanan kitapçıklardan iki ayrı liste hazırladım.
+<details>
+<summary>İki farklı kelime seçme yönteminin sonuçları</summary>
 
 Peki 2022’de kelime tekrarları tablosunda **6/20** seçenek varken filtreli listede nasıl **8/20** eşleşme çıkıyor? İlkinde 2018–2021 arasındaki dört YDT’yi taradım. İkincisinde o yılların YDS’lerini de ekleyince elimde 13 kitapçık vardı. Ayrıca kelimeleri sıralayıp eledim ve daha önce gördüğüm çekimli biçimleri de kabul ettim. Aradaki iki eşleşmeyi tek başına YDS’ye bağlayamayız.
 
@@ -525,7 +537,7 @@ Bu hesapta okuma parçalarını ASCII ile saydım. 2022–2026 için toplam 4.58
 
 Model her yanlış seçeneğe bir ana etiket verdi. Bir soruda üç seçenek aynı etiketi aldıysa “Yanlış seçenek” sütununa üç, “Soru” sütununa bir ekledim.
 
-| Bölüm | En sık görülen model etiketi | Yanlış seçenek | Soru | İkinci kontrolde aynı etiket |
+| Bölüm | En sık görülen model etiketi | Yanlış seçenek | Soru | Bölüm geneli · Etiket uyumu |
 | --- | --- | ---: | ---: | ---: |
 | Cümle tamamlama | Konu veya anlam bağlantısı kopuyor | 69/96 | 23/24 | 20/20 |
 | Okuma | Metnin desteklemediği bilgi ekleniyor | 70/180 | 37/45 | 33/36 |
@@ -538,7 +550,9 @@ Model her yanlış seçeneğe bir ana etiket verdi. Bir soruda üç seçenek ayn
 
 Örneğin paragraf tamamlamada sonraki cümleyle bağlantının koptuğu **21/60** seçenek **6/15** soruda toplanmış. Konudan sapma daha az seçenekte (**17/60**) ama daha fazla soruda (**8/15**) karşımıza çıkıyor.
 
-Model sekiz bölümden aldığım 140 yanlış seçeneği ikinci kez sınıflandırdı. Aynı ana etiketi alanların oranı **125/140 = %89,3**. Son sütun her bölümde yeniden kontrol edilen tüm etiketleri kapsıyor. Bu oran iki değerlendirme arasındaki uyumu gösteriyor. Etiketlerin yüzde kaçının doğru olduğunu buradan bilemeyiz.
+**Son sütun nasıl okunur?** Model okuma bölümünde 36 yanlış seçeneği ikinci kez değerlendirdi. Bunların 33’üne ilk seferle aynı etiketi verdi. Bu sütundaki 33/36, okuma bölümünde yeniden incelenen tüm seçenekleri kapsıyor.
+
+Sekiz bölümde yeniden değerlendirilen 140 seçeneğin 125’inde etiket aynı kaldı (%89,3). Bu oran modelin kendi içinde ne kadar tutarlı olduğunu gösteriyor. Etiketlerin kaçının doğru olduğunu bilmiyoruz.
 
 [Sekiz bölümün özeti](data/celdirici_ozet_2024_2026.csv), [tüm etiketlerin yıllık dağılımı](data/celdirici_dagilimi_2024_2026.csv) ve [okumadaki 180 yanlış seçenek](data/okuma_celdirici_2024_2026.csv).
 
@@ -580,16 +594,20 @@ YDS’de aynı parçayı dört soru paylaşıyor, YDT’de üç. Parçayı, soru
 
 Parça uzunluğunu hesaplarken 45 YDT ve 95 YDS parçasının tamamını kullandım. Sekiz YDS parçasının sorularında veri eksikti. Bu yüzden soru başına düşen kelime sayısını 45 YDT ve 87 YDS parçası üzerinden hesapladım. YDT ortalamasının bu karşılaştırmada 131,8, bölüm tablosunda 131,7 çıkması [kelimeleri sayma yönteminden](#kelimeleri-nasıl-saydım) kaynaklanıyor.
 
-![Dokuz yılın tamamında YDS’nin okuma parçaları daha uzun. Soru başına düşen İngilizce metin ise yedi yılda YDT’de daha fazla.](charts/05-ydt-yds-okuma.png)
+<img src="charts/05-ydt-yds-okuma.png" width="530" alt="Dokuz yılın tamamında YDS’nin okuma parçaları daha uzun. Soru başına düşen İngilizce metin ise yedi yılda YDT’de daha fazla.">
 
 ### YDT’nin kelimeleri eski YDS’lerde de var mı?
 
 19 YDS’nin tamamını tararsanız elinizde 9 YDT’ye göre çok daha fazla metin olur. Peki her yıl iki sınavdan da eşit sayıda kelime seçseydik 2022–2026 YDT’lerinin ilk dört sorusundaki 100 seçeneğin kaçına aynı yazımla rastlardık?
 
-Kitapçığın tamamından seçim yaptığımızda [100 seçenekte beklenen eşleşme sayısı](data/ydt_yds_esit_butce.csv) YDS’de **54,50**, YDT’de **44,90**. Yalnızca kelime sorularının şıklarından seçersek YDT **10,00**, YDS **6,69**. Bunlar olası seçimlerin ortalaması. Önceki YDT’lerin tamamını taradığımda bulduğum [46 eşleşme](#ydtde-kelime-tekrarları) ise doğrudan sayım.
+Kitapçığın tamamından seçim yaptığımızda [100 seçenekte beklenen eşleşme sayısı](data/ydt_yds_esit_butce.csv) YDS’de **54,50**, YDT’de **44,90**. Yalnızca kelime sorularının şıklarından seçersek bu kez YDT önde (10,00’a karşı 6,69).
+
+Bu, beş yılın toplamı. [Yıl yıl bakınca](data/README.md#yıllara-göre-beklenen-eşleşmeler) 2026’da kitapçığın tamamından seçim yapıldığında bile eski YDT’ler öne geçiyor. Aynı yazımdaki kelimelerin farklı anlamlarda kullanılıp kullanılmadığını bu hesapla göremiyoruz.
 
 <details>
 <summary>YDT ve YDS için kelime sayısını nasıl eşitledim?</summary>
+
+Önceki YDT’lerin tamamını taradığımda bulduğum [46 eşleşme](#ydtde-kelime-tekrarları) doğrudan sayım. 44,90 ise daha az kelime seçseydik kaç eşleşme bulacağımızın ortalaması.
 
 YDS’de beş kelime sorusunun toplam 25 seçeneği var, YDT’de dört sorunun 20 seçeneği. YDS’deki 25 seçeneği ayrı ayrı kâğıtlara yazıp bir torbaya attığınızı düşünün. Çektiğiniz kâğıdı geri koymadan 20 tane seçiyorsunuz.
 
@@ -619,7 +637,7 @@ YDS çözmek YDT puanınızı artırır mı? Burada yararlandığım çalışmal
 
 Son denemenizde yanlış yaptığınız bir soruyu açın. Çözümüne bakmadan önce seçeneği işaretlemenize neden olan kelimelerin altını çizin. Sonra bu kelimelerin karşılığını metinde arayın.
 
-Diyelim ki [müze sorusunda](#4953-sorular-anlamca-en-yakın-cümle-restatement) *as soon as* seçeneğini işaretlediniz. Deneme defterinize şu tek cümleyi yazmanız yeterli.
+Diyelim ki [müze sorusunda](#4953-sorular-anlamca-en-yakın-cümle-restatement) *as soon as* seçeneğini işaretlediniz. Deneme defterinize şöyle bir not düşebilirsiniz.
 
 > Onarım bittikten sonra açıldığını okudum. Cevapta ise onarım biter bitmez açıldığını söyledim.
 
@@ -697,7 +715,7 @@ DİL puanıyla öğrenci alan başlıca lisans programları şunlardır:
 
 [Kelime sayımı](#kelimeleri-nasıl-saydım) · [Resmî kaynaklar](#resmî-kaynaklar) · [Araştırmalar](#araştırmalar) · [Hata bildirimi](#bir-hata-mı-gördünüz) · [Atıf](#lisans-ve-atıf)
 
-Aralık 2026 itibarıyla 2018–2026 arasında yapılan **9 İngilizce YDT’yi (720 soru)** ve **19 İngilizce YDS’yi (1.520 soru)** inceledim. Her hesapta bu sınavların tamamı yok. Kelime tekrarları için 2022–2026 YDT’lerinin ilk dört sorusunu, çeldiriciler için 2024–2026 YDT’lerinin sekiz bölümünü aldım. Paragrafı bozan cümlede köprü hesabına yalnızca doğru cevabı II, III veya IV olan 39 soru girdi.
+Aralık 2026 itibarıyla 2018–2026 arasında yapılan **9 İngilizce YDT’yi (720 soru)** ve **19 İngilizce YDS’yi (1.520 soru)** inceledim. Her hesapta bu sınavların tamamı yok. Kelime tekrarları için 2022–2026 YDT’lerinin ilk dört sorusunu, çeldiriciler için 2024–2026 YDT’lerinin sekiz bölümünü aldım.
 
 [10 sekmeli Excel çalışma kitabı](ydt-analiz-2018-2026.xlsx), [veri sözlüğü](data/README.md) ve aşağıdaki 17 CSV dosyasının tamamı ücretsizdir. Grafik hazırlayacaksanız [hangi sütunların birlikte kullanılabileceğine](data/README.md#grafik-hazırlarken) bakın.
 
@@ -713,9 +731,14 @@ Aralık 2026 itibarıyla 2018–2026 arasında yapılan **9 İngilizce YDT’yi 
 
 ### Kelimeleri nasıl saydım?
 
-Ana sayımda metni Unicode NFKC biçimine dönüştürüp harf dizilerini saydım. Kelime içindeki kesme işaretlerini ve kısa çizgileri korudum. Aynı kelime on kez geçiyorsa toplama on kez girdi. Birden fazla soruya ait ortak parçayı ise kitapçıkta basıldığı gibi bir kez aldım.
+Ortak parçaları bir kez, seçeneklerin her birini ayrı ayrı saydım. Çeviride yalnızca İngilizce kelimeleri hesaba kattım.
 
-Yönergeleri ve cümle numaralarını dışarıda bıraktım. Çevirilerin yalnızca İngilizce tarafını saydım. 64–69’da soru kökleri, 70–75’te seçenekler hesaba girdi. Bir bölümde o türden İngilizce metin yoksa tabloda ilgili hücreyi boş bıraktım.
+<details>
+<summary>İki sayım yöntemi ve dönem karşılaştırması</summary>
+
+Ana sayımda metni Unicode NFKC biçimine dönüştürüp harf dizilerini saydım. Kelime içindeki kesme işaretlerini ve kısa çizgileri korudum. Aynı kelime on kez geçiyorsa toplama on kez girdi.
+
+Yönergeleri ve cümle numaralarını dışarıda bıraktım. Çeviride 64–69’da soru kökleri, 70–75’te seçenekler hesaba girdi. Bir bölümde o türden İngilizce metin yoksa tabloda ilgili hücreyi boş bıraktım.
 
 **Neden bir yerde 131,7, başka bir yerde 131,8 yazıyor?** YDT–YDS okuma karşılaştırmasında ve 1.300 kelimelik liste denemesinde ASCII sayımını kullandım. Bu sayım yalnızca A–Z ve a–z harflerini tanıyor. Unicode bunların dışındaki harfleri de tanıdığı için bir kelimenin nerede bitip diğerinin nerede başladığı değişebiliyor.
 
@@ -729,10 +752,12 @@ Yönergeleri ve cümle numaralarını dışarıda bıraktım. Çevirilerin yaln�
 
 **Yılları başka bir yerden ayırsak artışın çoğu yine seçeneklerden mi gelirdi?** Evet. Sınavları tarih sırasına dizip iki tarafta da en az üç kitapçık kalacak şekilde 2020, 2021, 2022 ve 2023’ün ardından ayrı ayrı böldüm. Seçeneklerin toplam artıştaki payı **%60,5–%66,5** arasında kaldı.
 
-Dönem ortalamalarının farkını sayıları yuvarlamadan önce hesapladım. Bu yüzden tabloda gördüğünüz iki ortalamayı birbirinden çıkarınca bazı satırlarda 0,1 kelimelik fark çıkabilir.
+Dönem ortalamalarını birbirinden çıkardıktan sonra sonucu yuvarladım. Bu yüzden tabloda gördüğünüz yuvarlanmış sayılarla hesap yaparsanız son basamak değişebilir.
+
+</details>
 
 <details>
-<summary>Ek hesaplar · Seçenek uzunluğu ve ortak kelimeler</summary>
+<summary>Okuma sorularında seçenek uzunluğu ve ortak kelimeler</summary>
 
 2018–2026 İngilizce YDT’lerinin okuma bölümünde her yıl 15 soru üzerinden üç seçim kuralını karşılaştırdım.
 
@@ -745,21 +770,7 @@ Dönem ortalamalarının farkını sayıları yuvarlamadan önce hesapladım. Bu
 | Parçayla en fazla ortak kelimesi olan seçenek | 2,81 |
 | Beş seçenekten rastgele birini seçmenin beklenen puanı | 3,00 |
 
-En uzun seçeneğin puanı dokuz yılın beşinde 3’ün üstünde, birinde tam 3, üçünde 3’ün altındaydı. Son üç yılın 45 sorusunda toplam 3 + 1,5 + 4,5 = **9 puan**.
-
-**Paragraftaki ortak kelimeler**
-
-[76–80. sorularda](data/paragraf_tutarliligi.csv) sık kullanılan işlev kelimelerini dışarıda bıraktım. Kalan kelimeleri sözlük maddelerine göre karşılaştırıp iki yol denedim.
-
-- **En zayıf komşuluk**. Hangi cümlenin yanındakilerle en az ortak noktası var? I ve V’in de birer komşusu olduğu için 45 sorunun tamamına bakabildim.
-- **En güçlü köprü**. Hangi cümleyi çıkarınca iki yanında kalan cümleler birbirine en çok benziyor? Bisiklet yolu örneğinde III’ü çıkarıp II ile IV’ü yan yana okumuştuk. I’i veya V’i çıkarınca böyle bir çift kalmıyor. Cevabın I ya da V olduğu **6 soruyu dışarıda bıraktım**. Geriye cevabı II, III veya IV olan 39 soru kaldı.
-
-| Kural | Soru | Tek seçimde isabet | Paylaştırılmış puan | Konuma göre beklenti |
-| --- | ---: | ---: | ---: | ---: |
-| En zayıf komşuluk | 45 | 3/27 | 5,33 | 8,18 |
-| En güçlü köprü | 39 | 15/38 | 15,33 | 12,54 |
-
-İlk kural 45 sorunun 27’sinde tek bir cümle seçebildi, bunların 3’ünde doğruyu buldu. İkinci kuralda bu sayılar 38 ve 15. Son sütunda cümlelerin paragraftaki yerlerini hesaba katan beklenen puan var. Köprü kuralı kendi beklentisini geçti ama sınavda hangi altı soruyu baştan ayıracağınızı bilmiyorsunuz.
+En yüksek puan 2019’da çıktı (7/15). En uzun seçeneğin puanı dokuz yılın beşinde 3’ün üstünde, birinde tam 3, üçünde 3’ün altındaydı. Son üç yılın 45 sorusunda toplam 3 + 1,5 + 4,5 = **9 puan**.
 
 </details>
 
