@@ -36,8 +36,8 @@ Bu klasör, **İngilizce YDT Analizi (2018–2026)** çalışmasının 18 toplu 
 | T09 | `ceviri_ve_kisayollar.csv` | 9 | 2018–2026 çeviri seçenek çiftleri ortalama Jaccard benzerliği (`en_tr_jaccard_pct`, `tr_en_jaccard_pct` ve tekrarlı biçimler) ile okuma sorularındaki yüzeysel tahmin kuralları (eşitlik paylaştırmalı puan, /15). |
 | T09 | `paragraf_tutarliligi.csv` | 8 | Anlam bütünlüğünü bozan cümle (Q76–80) sorularında kök ve birebir biçim tabanlı komşu örtüşmesi ölçütleri (`tekil_secim`, `tekil_isabet`, `paylastirmali_puan`, `konum_korumali_beklenti`). |
 | — | `okuma_celdirici_2024_2026.csv` | 6 | 2024–2026 YDT’lerindeki 45 okuma sorusu (180 yanlış seçenek) için model kodlamalı çeldirici alt tablosu (`celdirici_dagilimi_2024_2026.csv` okuma alt kümesiyle uyumlu). |
-| T10 | `okuma_oturumlari.csv` | 28 | Her kitapçık için parça ve soru grubu sayıları, kelime toplamları ve eksik veri nedeniyle ikinci hesapta dışarıda kalan soru aralıkları. |
-| T10 | `ydt_yds_karsilastirma.csv` | 9 | 2018–2026 YDT ve YDS okuma metrikleri: parça uzunluğu, tam blok, soru başına blok (YDT 3, YDS 4 soru) ve NAWL 1.2 akademik kelime yüzdesi (ASCII, önce oturumlara sonra yıllara eşit ağırlık verildi. Parça uzunluğunda 45 YDT ve 95 YDS parçası, sorular dahil edildiğinde 45 YDT ve 87 YDS parçası kullanıldı). |
+| T10 | `okuma_oturumlari.csv` | 28 | Her kitapçık için parça ve soru grubu sayıları, kelime toplamları ve kitapçıktan yeniden sayılan sorular. |
+| T10 | `ydt_yds_karsilastirma.csv` | 9 | 2018–2026 YDT ve YDS okuma metrikleri: parça uzunluğu, tam blok, soru başına blok (YDT 3, YDS 4 soru) ve NAWL 1.2 akademik kelime yüzdesi (ASCII, önce oturumlara sonra yıllara eşit ağırlık verildi. Her iki hesapta da 45 YDT ve 95 YDS parçası kullanıldı). |
 | T11 | `ydt_yds_esit_butce.csv` | 5 | 2022–2026 Q1–4 100 seçeneği için yıl başına eşit kelime bütçesinde (hipergeometrik, yerine koymadan) önceki YDT ve YDS’den beklenen eşleşmeler. |
 | T12 | `bolum_ic_yapilari.csv` | 15 | Bölüm içi sabit yapılar ve çift sütun sayımları: Q1–4 sözcük türü sırası (9/9), çift boşluklu fiil/edat sütun benzersizliği, ikili bağlaç 2. sütun tekrarı, boşluk/replik konumları, okuma seti uzunluk kıyaslaması ve Q76–80 paragraf uç değerleri (`ydt_deger`, `ydt_payda`, `yds_deger`, `yds_payda`, `birim`). |
 
@@ -56,10 +56,10 @@ Bu klasör, **İngilizce YDT Analizi (2018–2026)** çalışmasının 18 toplu 
 
 1. Parça uzunluğu için `parca_kelime` toplamını `parca_sayisi` değerine bölün. Bu hesaba beş parçanın tamamı giriyor.
 2. Soru başına uzunluk için `tam_grup_kelime` toplamını önce `tam_grup_sayisi` değerine, sonra YDT’de 3’e, YDS’de 4’e bölün. Bir grup, parçayla birlikte ona bağlı tüm soru köklerini ve seçenekleri içerir.
-3. Bir sorunun kökü veya seçeneklerinden biri eksikse o parçanın grubunu ikinci hesaptan çıkardım. Son sütunda bu grupların soru aralıklarını görebilirsiniz. Eksik olan, elimdeki metin aktarımı. ÖSYM’nin yayımladığı kitapçıkta soru eksik olduğu anlamına gelmiyor.
+3. Son sütun, metin aktarımında soru köküyle seçeneklerin veya iki sorunun birbirine karıştığı yerleri gösteriyor. Beş YDS kitapçığındaki bu on sorunun her birinde kökü ve beş seçeneği kitapçık üzerinden yeniden saydım. İki hesapta da tüm parçalar yer alıyor.
 4. Aynı sınavın aynı yıldaki oturum ortalamalarına eşit ağırlık verin. Ardından dokuz yılın ortalamasını alın. Ara sonuçları yuvarlamayın.
 
-**Eksik veriler sonucu değiştiriyor mu?** İkinci hesabı bir de eksik soru bulunan beş YDS kitapçığını bütünüyle çıkararak yaptım. Geriye her yıldan en az bir sınav kaldı. Bu 14 kitapçıkla YDS ortalaması soru başına 126,2 kelimeden 124,7’ye indi. YDT ortalaması 131,8 kelimeydi. Her iki hesapta da YDS yalnızca 2019 ve 2023’te öne geçti.
+**Bu beş kitapçığı çıkarırsak sonuç değişir mi?** Kalan 14 YDS kitapçığıyla her yılı yine temsil edebiliyoruz. Soru başına ortalama 126,0 kelimeden 124,7’ye iniyor. YDT ortalaması 131,8 kelime. Her iki hesapta da YDS yalnızca 2019 ve 2023’te öne geçiyor.
 
 [Yıllık karşılaştırmada](ydt_yds_karsilastirma.csv) `ydt_nawl_pct` ve `yds_nawl_pct` sütunları yalnızca okuma parçalarına ait. Her parçada spaCy’nin harflerden oluşan kelimeler olarak ayırdığı birimleri saydım. Bunların yüzde kaçının NAWL 1.2’deki biçimlerle eşleştiğine baktım. Büyük ve küçük harf ayrımı yapmadım. Tekrarları her geçişte saydım. Önce parçaların yüzdelerini, ardından oturumları ve yılları kendi içlerinde eşit ağırlıkla ortaladım.
 

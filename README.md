@@ -592,11 +592,11 @@ Yabancı Dil Bilgisi Seviye Tespit Sınavı’nda (YDS) fazladan beş okuma, be�
 
 [2018–2026 arasında](data/ydt_yds_karsilastirma.csv) dokuz yılın dokuzunda da YDS’nin okuma parçaları ortalama olarak daha uzundu. Yıllık ortalamaları karşılaştırınca YDS’de parça başına **215,1**, YDT’de **182,8** kelime düşüyor.
 
-Parçanın altındaki soruları da sayınca iş değişiyor. **Dokuz yılın yedisinde soru başına daha çok İngilizce YDT’de çıktı.** YDT’de ortalama **131,8**, YDS’de **126,2** kelime. YDS’nin öne geçtiği iki yıl 2019 ve 2023.
+Parçanın altındaki soruları da sayınca iş değişiyor. **Dokuz yılın yedisinde soru başına daha çok İngilizce YDT’de çıktı.** YDT’de ortalama **131,8**, YDS’de **126,0** kelime. YDS’nin öne geçtiği iki yıl 2019 ve 2023.
 
 YDS’de aynı parçayı dört soru paylaşıyor, YDT’de üç. Parçayı, soru köklerini ve seçenekleri birer kez sayıp toplamı YDS’de dörde, YDT’de üçe bölüyorum.
 
-Parça uzunluğunu hesaplarken 45 YDT ve 95 YDS parçasının tamamını kullandım. Metinleri çıkarırken [sekiz YDS parçasına](data/okuma_oturumlari.csv) bağlı soruların bazı bölümleri eksik kaldı. Bu yüzden soru başına düşen kelime sayısını 45 YDT ve 87 YDS parçası üzerinden hesapladım. Eksik sorusu olan kitapçıkları bütünüyle çıkardığımda da [aynı yedi yılda YDT önde kaldı](data/README.md#okuma-ortalamalarını-nasıl-kontrol-edebilirsiniz).
+Her iki hesapta da [45 YDT ve 95 YDS parçasının tamamını](data/okuma_oturumlari.csv) kullandım. [Oturum ve yıl ortalamalarını](data/README.md#okuma-ortalamalarını-nasıl-kontrol-edebilirsiniz) verilerden kendiniz de hesaplayabilirsiniz.
 
 YDT ortalamasının bu karşılaştırmada 131,8, bölüm tablosunda 131,7 çıkması [kelimeleri sayma yönteminden](#kelimeleri-nasıl-saydım) kaynaklanıyor.
 
