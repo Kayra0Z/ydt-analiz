@@ -4,20 +4,19 @@
 
 **Yarısından fazlası.** 2018–2026 arasındaki dokuz İngilizce YDT’de toplam 70.468 İngilizce kelime saydım. Bunların **40.312’si (%57,2) son 37 sorudaydı**. Bu hesaba çeviri sorularının Türkçe kısımları girmiyor.
 
-Bir denemede süreniz yetmediğinde aklınıza ilk olarak uzun okuma parçaları gelebilir. Oysa yalnızca bu parçaların altındaki seçenekleri topladığınızda bile neredeyse parçalar kadar metin çıkıyor.
-
-Bu rehber için 2018–2026 arasındaki dokuz İngilizce YDT’nin 720 sorusunu inceledim. Parçalarla seçeneklerin uzunluğunu ayrı ayrı saydım, eski sınavlardaki kelimelerin nerelerde tekrar çıktığına baktım. Aşağıda soru sırasını izleyerek her bölümde neyle karşılaşacağınızı örneklerle anlattım. Bir de “Çıkmış YDT’leri bitirdim, şimdi ne çözeyim?” diyenler için YDT’yi 19 İngilizce YDS kitapçığıyla karşılaştırdım.
+Bu rehber için dokuz sınavdaki 720 soruyu tek tek inceledim. Parçalarla seçeneklerin uzunluğunu ayrı ayrı saydım, eski sınavlardaki kelimelerin nerelerde tekrar çıktığına baktım. Aşağıda soru sırasını izleyerek her bölümde neyle karşılaşacağınızı örneklerle anlattım. Bir de “Çıkmış YDT’leri bitirdim, şimdi ne çözeyim?” diyenler için YDT’yi 19 İngilizce YDS kitapçığıyla karşılaştırdım.
 
 - [Soru dağılımı](#1den-80e-soru-dağılımı) ve [soru türlerine göre örnekler](#soru-soru-ydt)
-- [Deneme analizi ve çalışma notları](#deneme-analizi-ve-çalışma-notları)
+- [Kelime tekrarları](#ydtde-kelime-tekrarları) ve [YDS karşılaştırması](#ydtye-hazırlanırken-yds-çözmeli-misiniz)
+- [Deneme analizi](#deneme-analizi-ve-çalışma-notları) ve [çalışma kaynakları](#işinize-yarayabilecek-linkler)
 - [Başvuru, puan hesabı ve tercihler](#başvuru-puan-hesabı-ve-tercihler)
 - [Çıkmış sorular (PDF)](#yıllara-göre-ydt-kitapçıkları) ve [veriler (Excel ve CSV)](#veriler-yöntem-ve-kaynaklar)
 
 ## YDT’de dikkat çeken dört bulgu
 
-- [Kitapçıklar ne kadar uzadı?](#ydt-kitapçıkları-ne-kadar-uzadı) 2024–2026’da önceki altı yıla göre sınav başına ortalama **1.190 kelime** eklendi. Artışın üçte ikisi seçeneklerden geldi.
+- [Kitapçıklar ne kadar uzadı?](#ydt-kitapçıkları-ne-kadar-uzadı) 2024–2026’da önceki altı yıla göre sınav başına ortalama **1.190 İngilizce kelime** eklendi. Artışın üçte ikisi seçeneklerden geldi.
 - [Soruları da sayınca hangi parça daha uzun?](#parçanın-uzunluğu-ve-altındaki-üç-soru) Aynı sınavdaki farklı uzunlukta parçaları ikişer ikişer karşılaştırdım. **87 karşılaştırmanın 30’unda** soruları ve seçenekleri ekleyince kısa parçanın toplam kelime sayısı daha yüksek çıktı.
-- [Eski yanlış şıklar doğru cevap oluyor mu?](#eski-ydtlerdeki-yanlış-şıklar-sonraki-yıllarda-doğru-cevap-oluyor-mu) 2022–2026’da ilk dört sorunun **20 doğru cevabından 11’i** önceki YDT’lerde yanlış seçenek olarak aynı yazımla geçmişti.
+- [Eski yanlış şıklar doğru cevap oluyor mu?](#eski-ydtlerdeki-yanlış-şıklar-sonraki-yıllarda-doğru-cevap-oluyor-mu) 2022–2026’da ilk dört sorunun **20 doğru cevabından 11’i** 2018’den itibaren önceki YDT’lerin herhangi bir sorusunda yanlış şık olarak aynı yazımla geçmişti.
 - [Okuma sorusu başına hangi sınavda daha çok kelime düşüyor?](#ydtye-hazırlanırken-yds-çözmeli-misiniz) 2018–2026’da YDS’nin okuma parçaları her yıl daha uzundu. Soruları ve seçenekleri de sayınca **dokuz yılın yedisinde** soru başına YDT’de daha çok kelime düştü.
 
 ## 1’den 80’e soru dağılımı
@@ -74,13 +73,13 @@ Peki 14. sorudaki ikili bağlaçlarda da öyle mi? 9 YDT’nin 6’sında ve 19 
 
 > *I don’t know _____ he’ll call _____ send a message.*
 
-İkinci boşluktaki *or* hem *either … or* hem de *whether … or* ile uyumlu. İlk boşluğa döndüğünüzde *I don’t know* ifadesini görüyorsunuz. “Arayacak mı, mesaj mı atacak bilmiyorum” derken *I don’t know whether he’ll call or send a message* diyoruz.
+İkinci boşluktaki *or* hem *either … or* hem de *whether … or* ile uyumlu. Ama *either* kullansaydık *he’ll either call or send a message* derdik. Burada *I don’t know* ifadesinden sonra dolaylı bir soru geliyor. “Arayacak mı, mesaj mı atacak bilmiyorum” derken *I don’t know whether he’ll call or send a message* diyoruz.
 
 #### YDT’de bağlaç soruları
 
 2018–2026 arasındaki dokuz İngilizce YDT’nin her birinde **dört bağlaç sorusu** vardı. 11 ve 12. sorularda birer bağlaç, 14. soruda ikili bağlaç soruldu. Dördüncüsü 16–20 arasındaki cloze testinde yer aldı.
 
-Bu 36 sorunun doğru cevaplarını gruplarken ikili bağlaçları ayrı tuttum. Diğerlerini anlamlarına göre ayırdım. Doğru cevapların **17’si zıtlık**, **9’u ikili bağlaç**, **5’i sebep–sonuç** grubunda. ([Veri](data/dil_bilgisi_baglac.csv))
+Bu 36 sorunun dokuzunda ikili bağlaç vardı. Kalan 27 sorunun **17’sinde zıtlık**, 5’inde sebep–sonuç, 4’ünde zaman, 1’inde koşul bildiren bağlaç doğru cevaptı. ([Veri](data/dil_bilgisi_baglac.csv))
 
 Zıtlık en sık karşıma çıkan ilişkiydi. Şu üç cümlede de maç yağmura rağmen devam ediyor. Yağmurdan söz ederken kullanılan yapıya dikkat edin.
 
@@ -96,7 +95,7 @@ Boşluğa *little* mı, *few* mu geleceğini anlamak için sonraki isme bakın. 
 
 *On Monday* derken *on* günü belirtiyor. *Depend on* derken edatı fiille birlikte öğreniyorsunuz. *Depend* karşılığında “bağlı olmak” diyebildiğiniz hâlde sorudaki boşluk hâlâ boş kalabilir. 15. sorudaysa *because of* gibi birkaç kelimeden oluşan bir edat öbeği arıyorsunuz. *The match was cancelled because of the rain* cümlesinde *because of* yerine yalnızca *because* yazmak isterseniz devamını da değiştirmeniz gerekir: *because it was raining*.
 
-9 ve 10. sorulardaki dört boşluğa cloze testindeki edatı da ekleyince sınav başına beş boşluk çıkıyor. 15. soruda edat öbeğinin tamamı sorulduğu için onu bu hesaba katmadım.
+9 ve 10. sorulardaki dört boşluğa cloze testindeki edatı da ekleyince sınav başına beş boşluk çıkıyor. 15. soruda ve cloze testinin bir başka boşluğunda edat öbeğinin tamamı soruluyor. Bu ikisini ayrı saydım.
 
 2022–2026 YDT’lerindeki 25 edat boşluğunun 13’ünde aynı kullanıma daha önce rastladım. Her yıl için yalnızca önceki takvim yıllarında yapılan İngilizce YDT ve YDS’lere baktım. Örneğin 2024 YDT’sini 2018–2023 sınavlarıyla karşılaştırdım. ([Veri](data/dil_bilgisi_edat.csv))
 
@@ -141,7 +140,7 @@ Cloze testinde aynı parçadaki beş boşluğu dolduruyorsunuz. En kısa metin 2
 
 > *The island’s only ferry was out of service for a week. _____, visitors who had planned to travel by ferry had to change their plans.*
 
-*However* mı, *Therefore* mu? Önce *only* kelimesine bakın. Adanın tek feribotu bir hafta çalışmamış. O hafta feribotla gitmeyi düşünenlerin planlarını değiştirmesi de bunun sonucu. İkinci cümleye *Therefore* ile başlayabilirsiniz.
+*However* mı, *Therefore* mu? İkinci cümlede anlatılan şey, ilk cümledeki olayın beklenen sonucu mu? Adanın tek feribotu bir hafta çalışmamış. O hafta feribotla gitmeyi düşünenlerin planlarını değiştirmesi de bunun sonucu. İkinci cümleye *Therefore* ile başlayabilirsiniz.
 
 İkinci cümleyi *most visitors managed to reach the island on time* diye değiştirin. Şimdi *However* daha doğal.
 
@@ -405,17 +404,18 @@ Dönemleri ayırdığım yılı değiştirince de sonuç benzer. Son dönemi 202
 
 <img src="charts/01-kitapcik-uzunlugu.png" width="530" alt="YDT’de kitapçık başına eklenen 1.190 İngilizce kelimenin yaklaşık 787’si seçeneklerde, geri kalanı soru köklerinde ve ortak parçalarda.">
 
-Peki okuma bölümünde ne değişti? İlk altı sınavla son üç sınavın ortalamalarını karşılaştırdım. Beş parçanın toplamı **69 kelime** uzadı. Bu parçalara ait 15 sorunun seçeneklerindeki artış ise **yaklaşık 278 kelime**.
+Peki okuma bölümünde ne değişti? İlk altı sınavla son üç sınavın ortalamalarını karşılaştırdım. Beş parçanın toplamı **69 kelime** uzadı. Seçeneklere yaklaşık **278 kelime**, soru köklerine de **17 kelime** eklendi. Böylece okuma bölümü toplamda yaklaşık 364 kelime uzadı.
 
 | Sınav başına ortalama | 2018–2023 | 2024–2026 |
 | --- | ---: | ---: |
 | Beş okuma parçası | 890 | 959 |
 | Bu parçaların 75 seçeneği | 816 | 1.093,7 |
+| 15 soru kökü | 148,3 | 165,3 |
 
 <details>
 <summary>2021 ve 2025 kitapçıklarını çözdüyseniz fark neden daha belirgin?</summary>
 
-Dokuz sınav içinde okuma sorularının şıkları en kısa 2021’deydi. En uzun şıklar 2024’te, ikinci en uzun şıklar 2025’teydi. Bu iki kitapçıkta parçalar arasında yalnızca 41, seçenekler arasında 498 kelime fark var. İki tabloda da soru köklerini ayrı tuttum.
+Dokuz sınav içinde okuma sorularının şıkları en kısa 2021’deydi. En uzun şıklar 2024’te, ikinci en uzun şıklar 2025’teydi. Bu iki kitapçıkta parçalar arasında yalnızca 41, seçenekler arasında 498 kelime fark var. Aşağıdaki tabloda yalnızca parçalar ve seçenekler var.
 
 | Okuma bölümündeki kelime sayısı | 2021 | 2025 | Fark |
 | --- | ---: | ---: | ---: |
@@ -490,6 +490,16 @@ Okumadan hemen sonra gelen **dört bölümün dördünde de** soru başına daha
 
 <img src="charts/02-bolum-metin-yapisi.png" width="530" alt="Soru başına ortalama İngilizce kelime sayısında paragraf tamamlama 166,6 ile ilk, okuma 131,7 ile beşinci sırada.">
 
+## YDT’de sorulan kelimeler İngilizcede ne kadar yaygın?
+
+2018–2026 arasındaki dokuz İngilizce YDT’nin ilk dört sorusuna baktım. Bu 36 sorunun **20’sinde** doğru cevap, genel İngilizcede ortalama **100 bin kelimede en az bir kez** kullanılan bir kelimeydi.
+
+Üç soruda birer yanlış seçeneğin sıklığını bulamadım. Kalan 33 sorunun 9’unda doğru cevap beş seçenek arasında en sık, **yalnızca ikisinde** en seyrek kullanılan kelimeydi. Diğer 22 soruda sıralamanın ortasındaydı.
+
+<img src="charts/06-kelime-sikligi.png" width="530" alt="33 soruda doğru cevap 9 kez en sık, 2 kez en seyrek kullanılan kelimeydi. 22 soruda arada kaldı.">
+
+Elbette bu sayılardan soruların ne kadar zor olduğunu anlayamayız. Sık sık karşınıza çıkan bir kelimenin bile soruda kullanılan anlamını ilk kez görüyor olabilirsiniz. [Yıllara göre veriler (CSV)](data/kelime_sikligi.csv) ve [sayım yöntemi](data/README.md#kelime-sıklığı).
+
 ## YDT’de kelime tekrarları
 
 Burada yalnızca ilk dört soruya baktım. Beşinci sorudaki phrasal verb’leri bu sayıya katmadım.
@@ -507,9 +517,17 @@ Burada yalnızca ilk dört soruya baktım. Beşinci sorudaki phrasal verb’leri
 
 Her yılın seçeneklerini 2018’den başlayarak o yıldan önceki bütün İngilizce YDT’lerde aradım. 2022 için 2018–2021’e, 2026 için 2018–2025’e baktım. **2026’da** yirmi seçeneğin yarısından fazlasını eski kitapçıklarda buldum. Dört doğru cevaptan ise yalnızca birini.
 
+### Benzer sıklıktaki kelimelerden hangisi daha önce çıkmış?
+
+İngilizcede sık kullanılan bir kelimeye eski sınavlarda da rastlamamız doğal. Bunun etkisini azaltmak için aynı sorudaki seçenekleri karşılaştırdım.
+
+2022–2026’daki 20 kelime sorusunun her birinde doğru cevaba kullanım sıklığı bakımından en yakın yanlış şıkkı seçtim. Bir kelimenin diğerinin iki katından daha sık kullanıldığı çiftleri eleyince **14 soru** kaldı. Her çifti o sınavdan önceki dört YDT’de aradım.
+
+**6 soruda yalnızca doğru cevap, 4 soruda yalnızca yanlış seçenek** daha önce geçmişti. Bir soruda ikisini de buldum, üçünde ikisini de bulamadım. Aradaki iki soruluk fark, eski bir sınavdan hatırladığınız şıkkı tercih etmek için zayıf bir gerekçe. [Yıllık sonuçlar (CSV)](data/kelime_eslestirme.csv) ve [eşleştirme yöntemi](data/README.md#benzer-sıklıktaki-seçenekler).
+
 ### Eski YDT’lerdeki yanlış şıklar sonraki yıllarda doğru cevap oluyor mu?
 
-2022–2026’da ilk dört sorunun 20 doğru cevabından **3’ü** daha önce yine ilk dört soruda yanlış şık olarak çıkmıştı. Eski kitapçıklardaki bütün soruların yanlış şıklarına bakınca sayı **11’e** çıkıyor. Bu 11 kelimenin 7’sine metinlerde veya soru köklerinde de rastladım.
+2022–2026’da ilk dört sorunun 20 doğru cevabından **3’ü** daha önce yine ilk dört soruda yanlış şık olarak çıkmıştı. 2018’den itibaren önceki kitapçıkların bütün sorularındaki yanlış şıklara bakınca sayı **11’e** çıkıyor. Bu 11 kelimenin 7’sine metinlerde veya soru köklerinde de rastladım.
 
 | Önceki YDT’lerde aynı yazımla nerede geçti? | 100 seçenekten | 20 doğru cevaptan |
 | --- | ---: | ---: |
@@ -633,7 +651,7 @@ Bu hesap 45 YDT ve 95 YDS parçasının tamamını kapsıyor. Kelime sayısında
 
 Her yıl için bir YDT ve bir YDS kitapçığından eşit sayıda kelime seçtiğimizi düşünün. Seçimi kitapçığın herhangi bir yerinden yaparsak 100 seçeneğin yaklaşık **55’ine YDS’de, 45’ine YDT’de** rastlamayı bekliyoruz. Yalnızca kelime sorularının şıklarına bakarsak sonuç tersine dönüyor. Eski YDT’lerde yaklaşık **10**, eski YDS’lerde **7** eşleşme bekliyoruz.
 
-Bu ortalamalar tek bir sınavda kaç kelimeyle karşılaşacağınızı söylemiyor. Örneğin 2026’nın 20 seçeneğini eski kitapçıkların tümünden eşit sayıda kelime seçerek aradığımda bu kez YDT öne geçti. [Yıllara göre sonuçlar](data/README.md#yıllara-göre-beklenen-eşleşmeler)
+Burada kelime sayısını eşitledim. İki sınavda soru türlerinin dağılımı hâlâ farklı. Bu ortalamalar tek bir sınavda kaç kelimeyle karşılaşacağınızı söylemiyor. Örneğin 2026’nın 20 seçeneğini eski kitapçıkların tümünden eşit sayıda kelime seçerek aradığımda bu kez YDT öne geçti. [Yıllara göre sonuçlar](data/README.md#yıllara-göre-beklenen-eşleşmeler)
 
 <details>
 <summary>YDT ve YDS için kelime sayısını nasıl eşitledim?</summary>
@@ -692,7 +710,7 @@ Son iki denemenizde boş bıraktığınız sorulara bakın. Kaçına sıra gelme
 
 Diyelim ki iki denemede de son beş sorunuz boş. Birinde bu sorulara yetişemediniz ve sonradan hepsini çözdünüz. Diğerinde vaktiniz vardı ama paragrafın akışını hangi cümlenin bozduğunu bulamadınız. İlkinde süreyi hangi bölümde harcadığınıza bakın. İkincisinde şüphelendiğiniz cümleyi çıkarıp öncesiyle sonrasını art arda okuyun. İki cümle birbirine nasıl bağlanıyor?
 
-Okurken de bunu deneyebilirsiniz. [Seviyenize uygun bir kitaptan](https://englishafl.site/sayfalar/ingilizce-okuma-listesi/) bir paragraf seçip her cümlenin öncekiyle nasıl bağlandığına bakın. Bilmediğiniz bir kelime için sürekli sekme değiştirmek dikkatinizi dağıtıyorsa kitabı [EnglishAFL Sözlük’te](https://sozluk.englishafl.site) açabilirsiniz.
+Okurken de bunu deneyebilirsiniz. Bir paragrafın ortasından bir cümleyi kapatın. Öncesini ve sonrasını okuyunca arada neyin eksik olduğunu anlayabiliyor musunuz?
 
 ## Başvuru, puan hesabı ve tercihler
 
@@ -719,7 +737,7 @@ Her testte dört yanlış bir doğruyu götürür. Örneğin YDT’de 60 doğru 
 
 Diploma notunuz 80 ise OBP’niz 400, katkısı **48 puan**.
 
-2025’te ÖSYM sizi bir programa merkezî olarak yerleştirdiyse kayıt yaptırmasanız bile 2026’da OBP katsayınız kural olarak yarıya düşer. ÖSYM’nin spor bilimleri programları için düzenlediği Özel Yetenek Sınavı (ÖZYES) ile yapılan merkezî yerleştirmeler de buna dahil. Üniversitenin kendi özel yetenek sınavıyla öğrenci aldığı programlarda ise katsayınız ancak kayıt yaptırdıysanız düşer.
+2025’te ÖSYM sizi bir programa merkezî olarak yerleştirdiyse kayıt yaptırmasanız bile 2026’da OBP katsayınız kural olarak yarıya düşer.
 
 Katsayı yarıya düştüğünde 80 diploma notunun katkısı 48 yerine **24 puan** olur. Mezuniyetle ilgili istisnalar için [2026 YKS Kılavuzu’ndaki OBP bölümüne](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/basvuru_kilavuz06022026.pdf#page=37) bakın.
 
@@ -737,14 +755,15 @@ YDT’ye hangi dilden girerseniz girin DİL başarı sıralaması ortak. Ancak h
 
 Aralık 2026 itibarıyla 2018–2026 arasında yapılan **9 İngilizce YDT’yi (720 soru)** ve **19 İngilizce YDS’yi (1.520 soru)** inceledim. Her hesapta bu sınavların tamamı yok. Kelime tekrarları için 2022–2026 YDT’lerinin ilk dört sorusunu, çeldiriciler için 2024–2026 YDT’lerinin sekiz bölümünü aldım.
 
-[10 sekmeli Excel çalışma kitabı](ydt-analiz-2018-2026.xlsx), [veri sözlüğü](data/README.md) ve aşağıdaki 18 CSV dosyasının tamamı ücretsizdir.
+[10 sekmeli Excel çalışma kitabı](ydt-analiz-2018-2026.xlsx), [veri sözlüğü](data/README.md) ve aşağıdaki 20 CSV dosyasının tamamı ücretsizdir.
 
 | İncelemek istediğiniz konu | CSV dosyaları |
 | --- | --- |
 | Soru türleri ve sıralama | [Sınav yapısı](data/sinav_yapisi.csv), [Bölümlerin iç yapıları](data/bolum_ic_yapilari.csv) |
 | Kitapçık uzunluğu | [Yıllık kelime sayıları](data/yillik_kelime_sayilari.csv), [18 bölümün kelime payları](data/bolum_kelime_paylari.csv) |
 | Bölüm başına metin | [Ortak metin, soru kökü ve seçenekler](data/bolum_metin_yapisi.csv), [45 okuma parçası](data/okuma_parcalari_45.csv) |
-| Kelime ve dil bilgisi | [Kelime tekrarları ve simülasyon](data/kelime_tekrarlari.csv), [Cloze boşlukları](data/cloze_bosluk_turleri.csv), [Bağlaçlar](data/dil_bilgisi_baglac.csv), [Edatlar](data/dil_bilgisi_edat.csv) |
+| Kelime | [Kullanım sıklığı](data/kelime_sikligi.csv), [Eski sınavlarda tekrar](data/kelime_tekrarlari.csv), [Benzer sıklıktaki seçenekler](data/kelime_eslestirme.csv) |
+| Dil bilgisi | [Cloze boşlukları](data/cloze_bosluk_turleri.csv), [Bağlaçlar](data/dil_bilgisi_baglac.csv), [Edatlar](data/dil_bilgisi_edat.csv) |
 | Yanlış seçenekler | [Sekiz bölümün özeti](data/celdirici_ozet_2024_2026.csv), [Etiketlerin yıllık dağılımı](data/celdirici_dagilimi_2024_2026.csv), [Okuma çeldiricileri](data/okuma_celdirici_2024_2026.csv) |
 | Kelime benzerliği ve tahmin kuralları | [Çeviri benzerliği ve okuma kestirmeleri](data/ceviri_ve_kisayollar.csv), [Paragraf tutarlılığı](data/paragraf_tutarliligi.csv) |
 | YDT ve YDS | [Okuma karşılaştırması](data/ydt_yds_karsilastirma.csv), [Oturumlara göre sayımlar](data/okuma_oturumlari.csv), [Ortalama hesabı](data/README.md#okuma-ortalamalarını-nasıl-kontrol-edebilirsiniz), [Eşit kelime bütçesi](data/ydt_yds_esit_butce.csv) |
@@ -821,4 +840,19 @@ Verileri ve tabloları **CC BY 4.0** lisansıyla paylaşıyorum. Kaynak göstere
 
 > Kayra Yılmaz (2026). İngilizce YDT Rehberi ve Soru Analizi (2018–2026). EnglishAFL. https://github.com/Kayra0Z/ydt-analiz (CC BY 4.0).
 
-[Soru dağılımına dön](#1den-80e-soru-dağılımı)
+## İşinize yarayabilecek linkler
+
+[YDT’ye nasıl çalışılır?](https://englishafl.site/sayfalar/ydt-nasil-calisilir/) yazısında neden kitap okumaya bu kadar önem verdiğimi ve denemelerdeki yanlışlarınızdan nasıl yararlanabileceğinizi anlattım.
+
+### Denemeden sonra
+
+- [YDT ve YDS kelime listeleri](https://englishafl.site/sayfalar/ydt-kelime-listesi/) — Eksiklerinizi görmek için 1.300 kelimelik listeye göz atabilirsiniz. Aynı sayfada 3.239 kelimelik Extended liste de var. İkisinde de her anlam için ayrı bir örnek cümle bulacaksınız.
+- [Phrasal verb listesi](https://englishafl.site/sayfalar/ydt-phrasal-verb-listesi/) — 160 phrasal verb’ün tek kelimelik İngilizce karşılıklarını ve Türkçe anlamlarını bir arada görebilirsiniz.
+- [Preposition listesi](https://englishafl.site/sayfalar/ydt-preposition-listesi/) — Hangi isim, sıfat ve fiilin hangi edatla kullanıldığını örnek cümlelerle inceleyebilirsiniz.
+- [Bağlaçlar listesi](https://englishafl.site/sayfalar/ydt-baglaclar-listesi/) — Bağlaçları anlamlarına göre grupladım. Örneğin zıtlık bildiren bağlaçların hepsini bir arada görebilirsiniz.
+
+### İngilizce okumak ve dinlemek için
+
+- [İngilizce okuma listem](https://englishafl.site/sayfalar/ingilizce-okuma-listesi/) — Kitapları ve kısa metinleri A1’den C2’ye kadar seviyelerine göre ayırdım. Ücretsiz okuyabileceklerinizin bağlantılarını da ekledim.
+- [EnglishAFL Sözlük](https://sozluk.englishafl.site/) — Kitabınızı açıp okurken bilmediğiniz kelimelerin üzerine dokunarak anlamlarına bakabilir, daha sonra tekrar etmek istediklerinizi kaydedebilirsiniz.
+- [İngilizce kaynakları listem](https://englishafl.site/sayfalar/ingilizce-kaynaklari/) — Makale okuyabileceğiniz siteleri, kitap arşivlerini, podcast’leri ve İngilizce çalışırken kullanabileceğiniz araçları burada topladım.

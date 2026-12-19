@@ -1,4 +1,4 @@
-"""Generate five mobile-friendly static figures for YDT Analiz.
+"""Generate six mobile-friendly static figures for YDT Analiz.
 
 Reads ONLY aggregate CSV files from `<repo_root>/data/` and writes PNG (220 dpi) + SVG
 figures into `<repo_root>/charts/`.
@@ -240,6 +240,23 @@ def chart_05_ydt_vs_yds(data_dir: Path, out_dir: Path):
     p.save(out_dir, "05-ydt-yds-okuma")
 
 
+def chart_06_frequency(data_dir: Path, out_dir: Path):
+    rows = load_csv(data_dir, "kelime_sikligi.csv")
+    counts = [sum(int(row[key]) for row in rows) for key in ("en_sik", "arada", "en_seyrek")]
+    total = sum(counts)
+    p = Plate(326, "İNGİLİZCE YDT   /   2018–2026", "Doğru cevap ne kadar yaygın?",
+              "Genel İngilizcede kullanım sıklığına göre")
+    p.label(LEFT, 119, f"her sorunun beş seçeneğini karşılaştırdım ({total} soru).", 13, INK_MUTED)
+    for i, (name, n) in enumerate(zip(["En sık", "Arada", "En seyrek"], counts)):
+        mid = 158 + 38 * i
+        width = 218 * n / max(counts)
+        p.label(LEFT, mid, name, 14, bold=True)
+        p.bar(105, mid, width, 19, SLATE if i == 1 else ACCENT)
+        p.label(114 + width, mid, str(n), 15, bold=True)
+    p.label(LEFT, 266, "İlk dört soru. Eksik verisi olan sorular hariç.", 12, INK_MUTED)
+    p.save(out_dir, "06-kelime-sikligi")
+
+
 def build_all(repo_root: Path = DEFAULT_ROOT) -> list[str]:
     init_rc()
     data_dir = repo_root / "data"
@@ -251,12 +268,14 @@ def build_all(repo_root: Path = DEFAULT_ROOT) -> list[str]:
     chart_03_reading_sets(data_dir, charts_dir)
     chart_04_translation_similarity(data_dir, charts_dir)
     chart_05_ydt_vs_yds(data_dir, charts_dir)
+    chart_06_frequency(data_dir, charts_dir)
     return [
         "01-kitapcik-uzunlugu.png",
         "02-bolum-metin-yapisi.png",
         "03-okuma-setleri.png",
         "04-ceviri-benzerligi.png",
         "05-ydt-yds-okuma.png",
+        "06-kelime-sikligi.png",
     ]
 
 

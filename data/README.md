@@ -11,7 +11,7 @@ Bu klasör, **İngilizce YDT Analizi (2018–2026)** çalışmasının 18 toplu 
 - **ASCII karşılaştırması:** YDT–YDS okuma karşılaştırması ve 1.300 kelimelik tarihsel simülasyon orijinal ASCII sayımını (`[A-Za-z]+(?:['’-][A-Za-z]+)*`) kullanır. Dokuz yıllık YDT toplamında Unicode–ASCII farkı `-31` kelimedir (`yillik_kelime_sayilari.csv` içinde her iki sütun birlikte verilir).
 - **Ortak anahtarlar ve ondalık ayracı:** Bölümler arası eşleştirme için `bolum_kodu` (18 alt bölüm) ve `grup_kodu` (11 geniş grup) kullanılır. CSV dosyalarında ondalık ayracı nokta (`.`) olarak yazılır; oranlar pay ve payda sütunlarıyla ayrı saklanır.
 
-## Dosya listesi (18 CSV) ve tablo kimlikleri (`T01`–`T12`)
+## Dosya listesi (20 CSV) ve tablo kimlikleri (`T01`–`T12`)
 
 | Tablo | Dosya | Satır | İçerik ve temel sütunlar |
 | :---: | :--- | ---: | :--- |
@@ -23,6 +23,8 @@ Bu klasör, **İngilizce YDT Analizi (2018–2026)** çalışmasının 18 toplu 
 | T05 | `yillik_kelime_sayilari.csv` | 9 | 2018–2026 yıllık İngilizce kelime sayıları (`okuma_parcalari`, `okuma_secenekleri`, `tum_secenekler`, `soru_kokleri`, `cloze`, `toplam_unicode`, `toplam_ascii`, `fark_unicode_eksi_ascii`). |
 | T05 | `bolum_kelime_paylari.csv` | 18 | 18 sınav alt bölümünün 9 yıllık NFKC Unicode toplamı (`toplam_9y`), yıllık ortalaması (`yillik_ort`), kitapçık payı (`kitapcik_pay_pct`), dönem ortalamaları ve min–maks aralığı. |
 | T06 | `okuma_parcalari_45.csv` | 45 | 2018–2026 arasındaki 45 okuma parçası için özgün Türkçe konu başlığı, `parca_kelime`, `uc_kok_kelime`, `onbes_secenek_kelime`, `toplam_set_kelime` ve `secenek_parcadan_uzun` (0/1). |
+| T07 | `kelime_eslestirme.csv` | 10 | Önceki dört YDT’de tekrarlar ve aynı soruda sıklığı yakın iki seçeneğin karşılaştırması. Yıl başına iki eşik. |
+| T07 | `kelime_sikligi.csv` | 9 | YDT’de ilk dört sorunun doğru cevapları için genel İngilizce kullanım sıklığı ve aynı sorudaki seçeneklerle karşılaştırma. |
 | T07 | `kelime_tekrarlari.csv` | 6 | 2022–2026 yılları ve toplam satırı için önceki YDT’lerde (2018–önceki yıl) Q1–4 birebir yazım tekrarları (`secenek_*`, `dogru_*`) ve 1.300 kelimelik otomatik tarihsel simülasyon (`sim1300_*`, ASCII). |
 | T08 | `dil_bilgisi_baglac.csv` | 7 | 9 YDT ve 19 YDS’deki doğrulanmış 150 bağlaç sorusunun doğru cevap anlam kategorileri (`ydt_cloze_disi`, `ydt_cloze`, `yds_cloze_disi`, `yds_cloze`, `toplam_150`). |
 | T08 | `dil_bilgisi_edat.csv` | 3 | 9 YDT (45 boşluk) ve 19 YDS’deki (114 boşluk) edat boşluk türleri ile 2022–2026 YDT’de önceki takvim yıllarının YDT ve YDS’leriyle eşleşen kullanım sayıları (`ydt_2022_2026_bosluk`, `ydt_2022_2026_onceki_tekrar`). |
@@ -33,6 +35,20 @@ Bu klasör, **İngilizce YDT Analizi (2018–2026)** çalışmasının 18 toplu 
 | T10 | `ydt_yds_karsilastirma.csv` | 9 | 2018–2026 YDT ve YDS okuma metrikleri: parça uzunluğu, tam blok, soru başına blok (YDT 3, YDS 4 soru) ve NAWL 1.2 akademik kelime yüzdesi (ASCII, önce oturumlara sonra yıllara eşit ağırlık verildi. Her iki hesapta da 45 YDT ve 95 YDS parçası kullanıldı). |
 | T11 | `ydt_yds_esit_butce.csv` | 5 | 2022–2026 Q1–4 100 seçeneği için yıl başına eşit kelime bütçesinde (hipergeometrik, yerine koymadan) önceki YDT ve YDS’den beklenen eşleşmeler. |
 | T12 | `bolum_ic_yapilari.csv` | 15 | Bölüm içi sabit yapılar ve çift sütun sayımları: Q1–4 sözcük türü sırası (9/9), çift boşluklu fiil/edat sütun benzersizliği, ikili bağlaç 2. sütun tekrarı, boşluk/replik konumları, okuma seti uzunluk kıyaslaması ve Q76–80 paragraf uç değerleri (`ydt_deger`, `ydt_payda`, `yds_deger`, `yds_payda`, `birim`). |
+
+### Kelime sıklığı
+
+[Wordfreq 3.1.1](https://github.com/rspeer/wordfreq) İngilizce verisinde seçeneklerin küçük harfe çevrilmiş yazımını aradım. Çekimli biçimleri birleştirmedim. Aynı yazımın farklı anlamları birlikte sayılıyor. Her soru ayrı sayıldı. Sıklıklar genel İngilizce için tahmindir. Öğrencilerin soruları ne ölçüde doğru yanıtladığını göstermez.
+
+Doğru cevapları milyon kelimede 1’den az, 1’den 10’a kadar (10 hariç) ve 10 veya üzeri olarak ayırdım (Zipf sınırları 3 ve 4). Ardından her doğru cevabı yalnızca kendi sorusundaki diğer dört seçenekle karşılaştırdım. Dördünden de yüksekse `en_sik`, dördünden de düşükse `en_seyrek`, diğer durumlarda `arada` sütununa ekledim. Bir seçeneği sözlükte bulunmayan üç soruyu yalnızca bu ikinci hesaptan çıkardım (`eksik_verili_soru`).
+
+### Benzer sıklıktaki seçenekler
+
+2022–2026 İngilizce YDT’lerinin ilk dört sorusunda her doğru cevabı aynı sorunun genel İngilizcede kullanım sıklığı en yakın yanlış seçeneğiyle eşleştirdim. Wordfreq’te bulunmayan yanlış seçenekleri adaylar arasından çıkardım. Eşit uzaklıkta iki aday olursa alfabetik sırada ilkini alacak şekilde hesapladım. Seçim sırasında geçmiş sınavlara bakmadım.
+
+Her yıl yalnızca önceki dört İngilizce YDT’nin tamamında, aynı yazımla arama yaptım. Örneğin 2026 için 2022–2025’i kullandım. `eski_sinavda_secenek` ve `eski_sinavda_dogru` o yılın 20 seçeneği ve 4 doğru cevabı içinde bulunanları gösterir. Bu iki sayı aynı yılın iki satırında tekrarlanır. **Toplarken tek eşik seçin.**
+
+`zipf_fark_ust_sinir_yuzde_bir` sütunundaki 30, en fazla 0,30 Zipf farkı (yaklaşık iki kat) demek. Bu sınırı aşan altı soruyu çift hesabından çıkardım. 14 çiftin 6’sında yalnız doğru, 4’ünde yalnız yanlış, 1’inde iki seçenek de geçmişti. 3 çiftte ikisi de geçmemişti. Sınırı 0,15’e indirince kalan 9 çiftte aynı sırayla 4, 2, 0 ve 3 sonucunu aldım. Bu ikinci grup ilk grubun içinde. Eşleştirme kelimelerin anlamını veya öğrencilerin onları ne kadar iyi bildiğini ölçmüyor.
 
 ## Ek yöntem ayrıntıları
 
