@@ -145,7 +145,7 @@ def chart_01_booklet_length(data_dir: Path, out_dir: Path):
 def chart_02_section_anatomy(data_dir: Path, out_dir: Path):
     rows = load_csv(data_dir, "bolum_metin_yapisi.csv")
     p = Plate(650, "İNGİLİZCE YDT   /   2018–2026", "Soru başına kelime sayısı",
-              "Ortalama İngilizce kelime sayısı · 9 sınav")
+              "Dokuz sınavın ortalaması, İngilizce kelime sayısı")
     values = {r["grup_kodu"]: float(r["soru_basi_toplam"]) for r in rows}
     names = {"irrelevant_sentence": "Anlam bütünlüğünü bozan cümle",
              "translation_en_tr": "İngilizceden Türkçeye", "translation_tr_en": "Türkçeden İngilizceye"}
@@ -178,7 +178,7 @@ def chart_03_reading_sets(data_dir: Path, out_dir: Path):
     for i, (row, title) in enumerate(zip(pair, ("Freud ve rüyalar", "Amazon’da ormansızlaşma"))):
         y = 146 + 86 * i
         p.label(LEFT, y, title, 14, bold=True)
-        p.label(RIGHT, y, row["yil"] + " · " + row["sorular"].replace("-", "–"), 12, INK_MUTED, align="right")
+        p.label(RIGHT, y, row["yil"] + ", " + row["sorular"].replace("-", "–"), 12, INK_MUTED, align="right")
         x = LEFT
         for field, color in zip(fields, colors):
             width = 296 * int(row[field]) / max(first, second)
@@ -215,7 +215,7 @@ def chart_04_translation_similarity(data_dir: Path, out_dir: Path):
         # A shared 0–100% scale for the two answer languages.
         for j, (value, color) in enumerate(((a, SLATE), (b, ACCENT))):
             p.bar(149, y - 5 + j * 10, 150 * value / 100, 7, color)
-    p.label(LEFT, 437, "108 soru  ·  1.080 seçenek çifti  ·  Yıllık ortalamalar", 11.5, INK_MUTED)
+    p.label(LEFT, 437, "108 soruda 1.080 seçenek çifti, yıllık ortalamalar", 11.5, INK_MUTED)
     p.save(out_dir, "04-ceviri-benzerligi")
 
 
@@ -238,7 +238,7 @@ def chart_05_ydt_vs_yds(data_dir: Path, out_dir: Path):
             p.label(82 + width, mid, fmt_tr(value, 1), 15, bold=True)
     p.bar(LEFT, 265, RIGHT - LEFT, 1, GRID)
     p.label(LEFT, 422, "YDT’de her parçaya 3, YDS’de 4 soru düşüyor.", 13)
-    p.label(LEFT, 443, "Soru hesabına 45 YDT ve 87 YDS parçası girdi.", 12, INK_MUTED)
+    p.label(LEFT, 443, "Toplam 135 YDT ve 380 YDS okuma sorusu.", 12, INK_MUTED)
     p.save(out_dir, "05-ydt-yds-okuma")
 
 

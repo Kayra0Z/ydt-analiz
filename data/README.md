@@ -43,12 +43,46 @@ Bu klasör, **İngilizce YDT Analizi (2018–2026)** çalışmasının 18 toplu 
 
 ## Ek yöntem ayrıntıları
 
-- **1.300 kelimelik tarihsel simülasyon (`kelime_tekrarlari.csv`):** Her hedef YDT (2022–2026) için yalnız önceki takvim yıllarına ait **YDT ve YDS** kitapçıkları (`13, 16, 19, 22, 26` sınav) kullanılır; hedef yılın hiçbir YDT veya YDS sınavı havuza girmez. İngilizce metinler `spaCy en_core_web_md` ile sözlük maddesine (lemma) indirgenir ve otomatik sınıflandırıcı (`sort.py`) ile CEFR-J 1.5, Octanove C1/C2, NAWL 1.2 ve genel İngilizce Zipf sıklığına göre `keep / review / drop` sepetlerine ayrılır. **Filtresiz** liste tüm sözcüklerden, **filtreli** liste `drop` sepeti (temel A1–A2, özel ad, tekil nadir jargon) çıkarıldıktan sonra kalan `keep + review` sepetinden önce göründüğü farklı sınav sayısı, ardından toplam geçiş sayısı ve alfabetik sıra ile ilk `1.300` sözlük maddesini seçer. Hedef YDT’de eşleşme, bu 1.300 maddenin geçmiş sınavlarda görülmüş çekimli biçimleri de dahil edilerek ASCII sayımla ölçülür (`4.583` okuma kelimesi; Unicode toplamı `4.575`, fark `8`). Ayrı `spaCy` sözlük maddesi (lemma) kontrolünde önceki YDT’lerde yalnız yanlış seçeneklerde görülenlerin tekrarı `20/100` seçenek ve `6/20` doğru cevaptır (yıllık `[3, 4, 4, 4, 5]` ve `[3, 1, 0, 2, 0]`).
+- **1.300 kelimelik tarihsel simülasyon (`kelime_tekrarlari.csv`):** Her hedef YDT (2022–2026) için yalnız önceki takvim yıllarına ait **YDT ve YDS** kitapçıkları (`13, 16, 19, 22, 26` sınav) kullanılır; hedef yılın hiçbir YDT veya YDS sınavı havuza girmez. İngilizce metinler `spaCy en_core_web_md` ile sözlük maddesine (lemma) indirgenir ve otomatik olarak CEFR-J 1.5, Octanove C1/C2, NAWL 1.2 ve genel İngilizce Zipf sıklığına göre `keep / review / drop` sepetlerine ayrılır. **Filtresiz** liste tüm sözcüklerden, **filtreli** liste `drop` sepeti (temel A1–A2, özel ad, tekil nadir jargon) çıkarıldıktan sonra kalan `keep + review` sepetinden önce göründüğü farklı sınav sayısı, ardından toplam geçiş sayısı ve alfabetik sıra ile ilk `1.300` sözlük maddesini seçer. Hedef YDT’de eşleşme, bu 1.300 maddenin geçmiş sınavlarda görülmüş çekimli biçimleri de dahil edilerek ASCII sayımla ölçülür (`4.583` okuma kelimesi; Unicode toplamı `4.575`, fark `8`). Ayrı `spaCy` sözlük maddesi (lemma) kontrolünde önceki YDT’lerde yalnız yanlış seçeneklerde görülenlerin tekrarı `20/100` seçenek ve `6/20` doğru cevaptır (yıllık `[3, 4, 4, 4, 5]` ve `[3, 1, 0, 2, 0]`).
 - **Çeviri benzerliği (`ceviri_ve_kisayollar.csv`):** Her çeviri sorusundaki 5 seçeneğin oluşturduğu `10` çift arasında küçük harfe çevrilmiş (Türkçe seçeneklerde Türkçe büyük/küçük harf kuralıyla) sözcük kümelerinin ortalama Jaccard benzerliği (`|A ∩ B| / |A ∪ B|`); noktalama hariç, işlev sözcükleri dahil, çekimli biçimler ayrı sayılır. Tekrarlı sütunlar çoklu küme (multiset) Jaccard’ı kullanır.
 - **Edatlar (`dil_bilgisi_edat.csv`).** Her kitapçıkta iki çift boşluklu soruya cloze testlerindeki tekli edat boşlukları eklenir. YDT’de 5, YDS’de 6 boşluk sayılır. Edat öbeği soruları kapsam dışındadır. Her hedef boşluk için önceki takvim yıllarının YDT ve YDS’lerinde aynı kullanım sınıfı ve aynı kalıp etiketi aranır. Etiketler anlam temelli grupta daha geniş bir ilişkiyi, kelimeye bağlı grupta belirli bir kelimeyle kullanımı gösterir. Eşleşme sayısı boşluk başına en fazla birdir.
-- **Model kodlamalı çeldiriciler (`celdirici_ozet_2024_2026.csv`, `celdirici_dagilimi_2024_2026.csv`):** 2024–2026 YDT’lerinde 8 bölümdeki `165` sorunun `660` yanlış seçeneğine birincil model etiketi verilmiştir. İkinci geçiş uyumu, 8 bölümden seçilen `140` yanlış seçeneklik alt örneklemde birincil etiketin birebir aynı kalma oranıdır (`125/140 = %89,3`). Her bölümün `uyum_n` ve `uyum_toplam` değerleri o bölümde tekrar incelenen tüm etiketleri kapsar. Dağılım tablosunda bu değerler her etiket satırında tekrarlandığı için toplama yaparken yalnızca özet tablosunu kullanın. Öğrencilerin hangi seçeneği işaretlediğini bu verilerden çıkaramayız.
+- **Model kodlamalı çeldiriciler (`celdirici_ozet_2024_2026.csv`, `celdirici_dagilimi_2024_2026.csv`):** 2024–2026 YDT’lerinde 8 bölümdeki `165` sorunun `660` yanlış seçeneğine birincil model etiketi verilmiştir. İkinci geçiş uyumu, 8 bölümden seçilen `140` yanlış seçeneklik alt örneklemde iki modelin aynı ana etiketi verme oranıdır (`125/140 = %89,3`). Her bölümün `uyum_n` ve `uyum_toplam` değerleri o bölümde tekrar incelenen tüm etiketleri kapsar. Dağılım tablosunda bu değerler her etiket satırında tekrarlandığı için toplama yaparken yalnızca özet tablosunu kullanın. Öğrencilerin hangi seçeneği işaretlediğini bu verilerden çıkaramayız.
 - **Eşit kelime bütçesi (`ydt_yds_esit_butce.csv`):** Aynı yazımdaki kelimeler karşılaştırılır (ASCII, küçük harf). Her hedef yıl için önceki her takvim yılından birer YDT ve YDS seçilip iki serideki en kısa uygun örneklemle sınırlı aynı yıllık kelime bütçesi (`7.103`, `3.119`, `3.564`, `818–866`, `20`) yerine koymadan çekilir; beklenen eşleşme hipergeometrik olasılıkla hesaplanır, yıl içindeki YDS oturumları eşit ağırlıkla ortalanır.
 - **Paragraf tutarlılığı (`paragraf_tutarliligi.csv`):** Anlam bozan cümle (Q76–80) sorularında sık kullanılan işlev kelimeleri dışındaki alfabetik kelimelerle komşu cümleler arası Jaccard örtüşmesi ölçülür. `lemma` sözlük maddelerini, `surface` kelimelerin metindeki biçimlerini karşılaştırır. Köprü ölçütü sözlük maddeleriyle beklenen puanı geçerken (15,33 ve 12,54), aynı hesabı birebir yazımla yaptığımızda bu fark kaybolur (12,33 ve 12,46). `45` soruluk ölçütler tüm konumları (I–V), `39` soruluk ölçütler yalnız cevap anahtarının iç konumlarda (II–IV) olduğu soruları kapsar; `bridge` (köprü) bir cümle çıkarıldığında öncesiyle sonrası arasındaki örtüşmeyi, `gain` bu köprü ile cümlenin kendi komşu ortalaması arasındaki farkı ölçer.
+
+## Yanlış seçenekler nasıl sınıflandırıldı?
+
+[Özet tabloda](celdirici_ozet_2024_2026.csv) 2024–2026 YDT’lerinin 21–75. sorularını inceledim. Her soruda cevap anahtarındaki seçeneği ayırdım. Diğer dört seçenek için dil modeli, sorunun türüne göre aşağıdaki ölçütlerden birini ana gerekçe olarak seçti. Bir seçenek birden çok açıdan sorunlu olsa da [dağılım tablosunda](celdirici_dagilimi_2024_2026.csv) yalnızca ana etiketi saydım.
+
+| Bölüm | Model hangi ayrımları yaptı? |
+| --- | --- |
+| Cümle tamamlama | Önce zamir veya zaman uyuşmazlığına, sonra aynı yargıdaki bağlaç ve anlam yönüne baktı. İkisi de yoksa kopukluğu konu veya anlam ilişkisine bağladı. |
+| Okuma | Metinle çelişme, desteksiz bilgi ekleme, iki kişi ya da neden ile sonucu karıştırma, kapsamı değiştirme, kesinliği abartma ve yazarın tutumunu yanlış yorumlama. |
+| Diyalog | Önceki söze cevap vermeme, önceki söze uyup sonrakiyle uyuşmama, yan konuya geçme ve konuşanın tutumunu tersine çevirme. |
+| Anlamca en yakın cümle | Mantık bağı, miktar veya derece, olasılık veya niyet, özne veya olay sırası, bilgi ekleme veya çıkarma. |
+| Duruma uygun ifade | İletişim amacını boşa çıkarma, yanlış üslup, durumun bir ayrıntısını yanlış anlama ve aşırı tepki. |
+| Paragraf tamamlama | Sırasıyla geçiş ifadesi, sonraki cümlenin gönderme yaptığı kavram, önceki cümlenin kurduğu bağ ve yan konuya sapma. İlk uyan ölçüt seçildi. |
+| Her iki çeviri yönü | Özne, çatı, yan cümle ilişkisi, niteleyicinin bağlandığı öge, kelime anlamı, kip, derece ve eksik ya da fazla bilgi. |
+
+**İki model ne kadar sık aynı kararı verdi?** İlk çalışmada sorular bölüm ve sınava göre gruplandı. Örneklem seçiminde çeviri için yön, diğer bölümler için yıl da dikkate alındı. Seçilen 35 YDT sorusunu ikinci model, cevap anahtarını görerek ama ilk etiketleri görmeden sınıflandırdı. İki modelin ana etiketi 140 yanlış seçeneğin 125’inde aynıydı. Bir öğretmenin değerlendirmesiyle karşılaştırmadığımız için buradan doğruluk oranı çıkaramayız.
+
+**Kılavuzdaki örnekler.** Kontrol için seçilen üç paragraf tamamlama sorusundan ikisi (2025’te 61, 2026’da 59) elimdeki kılavuzda da örnek olarak geçiyor. İkinci modelin bu örnekleri görüp görmediğini doğrulayamadım. İki sorunun sekiz yanlış seçeneğinde de modeller aynı etiketi verdi. Bunları çıkarınca 33 soruda 132 yanlış seçenek kalıyor. Modeller bunların 117’sinde aynı etiketi verdi (%88,6).
+
+Çalışma kayıtlarında ikinci model `Flash`, cümle ve paragraf tamamlama bölümlerinin son sınıflandırmasında ilk model `Pro` adıyla geçiyor. Tüm bölümler için kesin model sürümlerini ve ilk komutların tam metnini doğrulayamadım. Yukarıdaki tablo, sınıflandırma kılavuzunun özeti.
+
+### Diyaloglarda ikinci bir kontrol
+
+Yukarıdaki 35 soruluk örneklemden ayrı olarak 2024, 2025 ve 2026 İngilizce YDT kitapçıklarında 44–48. soruların tamamını yeniden incelettim. Gemini Helium (XHigh) üç kitapçığı ve cevap anahtarlarını gördü. İlk etiketleri görmedi. Her yanlış seçenek için aynı dört gerekçeden birini seçmesini istedim. Birden fazlası uyuyorsa hangisine öncelik vereceğini belirtmedim.
+
+| Ana gerekçe | İlk sınıflandırma | Helium |
+| --- | ---: | ---: |
+| Sonraki replikle uyuşmuyor | 31 | 24 |
+| Önceki söze cevap vermiyor | 8 | 13 |
+| Yan konuya geçiyor | 18 | 19 |
+| Konuşanın tutumunu veya rolünü tersine çeviriyor | 3 | 4 |
+| **Toplam** | **60** | **60** |
+
+İki değerlendirme 60 seçeneğin 49’unda aynı sonuca vardı. Helium, 2024’te 47, 2025’te 46 ve 2026’da 48. soruda hiçbir seçeneğe “sonraki replikle uyuşmuyor” etiketini vermedi. [Özet tablodaki](celdirici_ozet_2024_2026.csv) 10/12 ise ilk çalışmada kontrol edilen üç diyaloga ait. Bu iki kontrolün sonuçlarını toplamadım.
 
 ## Okuma ortalamalarını nasıl kontrol edebilirsiniz?
 
@@ -79,4 +113,4 @@ T11’de yıllık değerleri toplamadan önce yuvarlamadım.
 
 ## Kaynak ve lisans
 
-Kayra · [EnglishAFL](https://englishafl.site) · Veri ve tablolar **CC BY 4.0** ile paylaşılmıştır; kaynak gösterilerek ve değişiklik yapıldıysa belirtilerek kullanılabilir.
+Kayra ([EnglishAFL](https://englishafl.site)). Veri ve tablolar **CC BY 4.0** ile paylaşılmıştır; kaynak gösterilerek ve değişiklik yapıldıysa belirtilerek kullanılabilir.

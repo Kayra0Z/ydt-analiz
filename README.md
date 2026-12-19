@@ -1,18 +1,23 @@
 # İngilizce YDT Rehberi ve Soru Analizi (2018–2026)
 
-[Kayra · EnglishAFL](https://englishafl.site/) · [Excel tablosu](ydt-analiz-2018-2026.xlsx) · [Veriler ve kaynaklar](#veriler-yöntem-ve-kaynaklar)
+Kayra ([EnglishAFL](https://englishafl.site/))
+
+[Excel tablosunu indirin](ydt-analiz-2018-2026.xlsx) veya [verileri ve kaynakları inceleyin](#veriler-yöntem-ve-kaynaklar).
 
 İngilizce YDT’de **80 soru için 120 dakikanız** var. Diyelim ki soruları sırayla çözdünüz ve 43. soruyu yeni bitirdiniz. Beş okuma parçası da geride kaldı. Peki okuyacağınız İngilizce metnin ne kadarı hâlâ önünüzde?
 
 **Yarısından fazlası.** 2018–2026 arasındaki dokuz İngilizce YDT’de toplam 70.468 İngilizce kelime saydım. Bunların [40.312’si (%57,2) son 37 sorudaydı](#43-sorudan-sonra-ne-kadar-metin-kalıyor). Bu hesaba çeviri sorularının Türkçe kısımları girmiyor.
 
-[**Soru dağılımı**](#1den-80e-soru-dağılımı) · [Deneme analizi](#deneme-analizi-ve-çalışma-notları) · [Öğretmenler için](#öğretmenler-için) · [Başvuru ve puan hesabı](#başvuru-puan-hesabı-ve-tercihler)
+- [Soru dağılımı](#1den-80e-soru-dağılımı) ve [soru türlerine göre örnekler](#soru-soru-ydt)
+- [Deneme analizi](#deneme-analizi-ve-çalışma-notları) ve [öğretmenler için sınıf etkinlikleri](#öğretmenler-için)
+- [Başvuru, puan hesabı ve tercihler](#başvuru-puan-hesabı-ve-tercihler)
 
-- [YDT kitapçıkları ne kadar uzadı?](#ydt-kitapçıkları-ne-kadar-uzadı)
-- [Çıkmış kelimeler ne sıklıkla tekrarlanıyor?](#ydtde-kelime-tekrarları)
-- [Eski yanlış şıklar sonraki yıllarda doğru cevap oluyor mu?](#eski-ydtlerdeki-yanlış-şıklar-sonraki-yıllarda-doğru-cevap-oluyor-mu)
-- [Yanlış seçenekler nasıl kuruluyor?](#yanlış-seçenekler-nasıl-kuruluyor)
-- [YDT’ye hazırlanırken YDS çözmeli misiniz?](#ydtye-hazırlanırken-yds-çözmeli-misiniz)
+## YDT’de dikkat çeken dört bulgu
+
+- [Kitapçıklar ne kadar uzadı?](#ydt-kitapçıkları-ne-kadar-uzadı) 2024–2026’da önceki altı yıla göre sınav başına ortalama **1.190 kelime** eklendi. Artışın üçte ikisi seçeneklerden geldi.
+- [Soruları da sayınca hangi parça daha uzun?](#parçanın-uzunluğu-ve-altındaki-üç-soru) Aynı sınavdaki farklı uzunlukta parçaları ikişer ikişer karşılaştırdım. **87 karşılaştırmanın 30’unda** soruları ve seçenekleri ekleyince kısa parçanın toplam kelime sayısı daha yüksek çıktı.
+- [Eski yanlış şıklar doğru cevap oluyor mu?](#eski-ydtlerdeki-yanlış-şıklar-sonraki-yıllarda-doğru-cevap-oluyor-mu) 2022–2026’da [ilk dört sorunun](#ydtde-kelime-tekrarları) **20 doğru cevabından 11’i** önceki YDT’lerde yanlış seçenek olarak aynı yazımla geçmişti.
+- [Okuma sorusu başına hangi sınavda daha çok kelime düşüyor?](#ydtye-hazırlanırken-yds-çözmeli-misiniz) 2018–2026’da YDS’nin okuma parçaları her yıl daha uzundu. Soruları ve seçenekleri de sayınca **dokuz yılın yedisinde** soru başına YDT’de daha çok kelime düştü.
 
 ## 1’den 80’e soru dağılımı
 
@@ -66,7 +71,7 @@ Peki 14. sorudaki ikili bağlaçlarda da öyle mi? 9 YDT’nin 6’sında ve 19 
 
 #### YDT’de bağlaç soruları
 
-2018–2026 arasındaki dokuz İngilizce YDT’nin her birinde **dört bağlaç sorusu** vardı. 11 ve 12. sorularda birer bağlaç, 14. soruda ikili bağlaç soruldu. Dördüncüsü 16–20 arasındaki cloze testinde yer aldı. [Soru sırası](data/sinav_yapisi.csv) · [Cloze testindeki boşluklar](data/cloze_bosluk_turleri.csv)
+2018–2026 arasındaki dokuz İngilizce YDT’nin her birinde **dört bağlaç sorusu** vardı. 11 ve 12. sorularda birer bağlaç, 14. soruda ikili bağlaç soruldu. Dördüncüsü [16–20 arasındaki cloze testinde](data/cloze_bosluk_turleri.csv) yer aldı.
 
 [Bu 36 sorunun](data/dil_bilgisi_baglac.csv) doğru cevaplarını gruplarken ikili bağlaçları ayrı tuttum. Diğerlerini anlamlarına göre ayırdım. Doğru cevapların **17’si zıtlık**, **9’u ikili bağlaç**, **5’i sebep–sonuç** grubunda.
 
@@ -271,7 +276,9 @@ Deniz’in yerine önce *Let’s drive there*, sonra *How about taking the metro
 
 Metro önerisinden sonra. Ece’nin son sözü taksiye de uyabilirdi. Burada aracı tahmin etmeden de iki seçenekten birini eleyebiliyorsunuz.
 
-[45 diyaloğun 43’ünde](data/bolum_ic_yapilari.csv) boşluktan sonra en az bir replik daha vardı. 2024–2026’daki **15 sorunun 15’inde de** dil modeli en az bir yanlış seçeneği “sonraki replikle uyuşmuyor” diye işaretledi. [60 yanlış seçeneğin 31’i](data/celdirici_ozet_2024_2026.csv) bu etiketi aldı. Öğrencilerin bu seçenekleri ne sıklıkla işaretlediğini bilmiyoruz.
+[45 diyaloğun 43’ünde](data/bolum_ic_yapilari.csv) boşluktan sonra en az bir replik daha vardı. İki cevap da önceki soruya uyuyorsa bir sonraki sözü sırayla ikisinin ardından okuyun. Konser örneğinde belirleyici ipucu park yeriyle ilgili cümleydi.
+
+2024–2026’daki 15 diyalogda ilk model [60 yanlış seçeneğin 31’ini](data/celdirici_ozet_2024_2026.csv) “sonraki replikle uyuşmuyor” diye sınıflandırdı. Bir seçeneğin birden fazla kusuru olabilir. [Aynı seçenekler tekrar değerlendirildiğinde ne değişti?](#yanlış-seçenekler-nasıl-kuruluyor)
 
 ### 49–53. sorular: Anlamca en yakın cümle (Restatement)
 
@@ -368,6 +375,8 @@ III. cümle de aynı kavşaktan, aynı bisiklet yolundan söz ediyor. Hatta kır
 2018–2023’te bir İngilizce YDT kitapçığında ortalama **7.433**, 2024–2026’da **8.623** İngilizce kelime vardı. Sınav başına yaklaşık **1.190 kelimelik artışın 787 kelimesi (%66,1) seçeneklerden** geliyor.
 
 [Dokuz yılın sayımında](data/yillik_kelime_sayilari.csv) ortak parçaları bir kez, çeviri sorularının yalnızca İngilizce tarafını aldım. Bu sayılar basılı metnin uzunluğunu gösteriyor. Bir soruyu çözmenin ne kadar sürdüğünü buradan çıkaramayız.
+
+Karşılaştırmayı 2024 yerine 2021, 2022 veya 2023’ten başlatsak da artışın çoğu [yine seçeneklerden geliyor](#kelimeleri-nasıl-saydım).
 
 <img src="charts/01-kitapcik-uzunlugu.png" width="530" alt="YDT’de kitapçık başına eklenen 1.190 İngilizce kelimenin yaklaşık 787’si seçeneklerde, geri kalanı soru köklerinde ve ortak parçalarda.">
 
@@ -477,7 +486,7 @@ Her yılın seçeneklerini 2018’den başlayarak o yıldan önceki bütün İng
 
 ### Eski YDT’lerdeki yanlış şıklar sonraki yıllarda doğru cevap oluyor mu?
 
-2022–2026’da ilk dört sorunun 20 doğru cevabından **3’ü** daha önce yine ilk dört soruda yanlış şık olarak çıkmıştı. Eski kitapçıklardaki bütün soruların yanlış şıklarına bakınca sayı **11’e** çıkıyor. Bunların **4’ü** eski kitapçıklarda yalnızca yanlış şıklarda geçiyordu. Diğer 7’sine metinlerde veya soru köklerinde de rastladım.
+2022–2026’da ilk dört sorunun 20 doğru cevabından **3’ü** daha önce yine ilk dört soruda yanlış şık olarak çıkmıştı. Eski kitapçıklardaki bütün soruların yanlış şıklarına bakınca sayı **11’e** çıkıyor. Bu 11 kelimenin 7’sine metinlerde veya soru köklerinde de rastladım.
 
 | Önceki YDT’lerde aynı yazımla nerede geçti? | 100 seçenekten | 20 doğru cevaptan |
 | --- | ---: | ---: |
@@ -487,7 +496,9 @@ Her yılın seçeneklerini 2018’den başlayarak o yıldan önceki bütün İng
 
 [Her satır bir üsttekini de kapsıyor.](data/kelime_tekrarlari.csv) Aynı kelime eski sınavlarda kaç kez geçerse geçsin, yeni sınavda bulunduğu seçenek için tek eşleşme saydım.
 
-Bu 11 eşleşme yıllara eşit dağılmadı. Önceki sınavların herhangi bir yanlış şıkkında geçen doğru cevap sayısı 2022’den itibaren sırasıyla **3, 2, 3, 3 ve 0**. Örneğin 2026’da eski sınavların bütün yanlış şıklarını tarasanız bile dört doğru cevaptan hiçbirini aynı yazımla bulamazdınız.
+[100 seçeneğin 18’i ve 20 doğru cevabın 4’ü](data/kelime_tekrarlari.csv) eski YDT’lerde **yalnızca yanlış şıklarda** geçmişti. Örneğin bir kelime eski bir sınavda hem yanlış şıkta hem okuma parçasında geçtiyse bu sayıya girmiyor.
+
+Önceki sınavların herhangi bir yanlış şıkkında geçen doğru cevap sayısı 2022’den itibaren sırasıyla **3, 2, 3, 3 ve 0**. Örneğin 2026’da eski sınavların bütün yanlış şıklarını tarasanız bile dört doğru cevaptan hiçbirini aynı yazımla bulamazdınız.
 
 Peki bir yanlış şıkkı çalışırken neye bakabilirsiniz?
 
@@ -515,7 +526,7 @@ Peki 2022’de kelime tekrarları tablosunda **6/20** seçenek varken filtreli l
 
 1. **Kitapçıklar.** 2022, 2023, 2024, 2025 ve 2026 için sırasıyla 13, 16, 19, 22 ve 26 İngilizce YDT ve YDS kitapçığı kullandım. Sınavın yapıldığı takvim yılından tek bir YDT veya YDS bile almadım.
 2. **Sözlük maddeleri.** spaCy’nin `en_core_web_md` modeliyle her kelimenin sözlük maddesini (*lemma*) buldum. Örneğin *go* ile *went* aynı maddede buluşuyor.
-3. **İki liste.** Filtresiz listeye bütün maddeler adaydı. Diğeri için `sort.py` ile maddeleri `keep`, `review` ve `drop` gruplarına ayırdım. Ölçütler CEFR-J 1.5, Octanove C1/C2, NAWL 1.2 ve kelimenin genel İngilizcedeki kullanım sıklığıydı (Zipf). Yalnızca `drop` grubunu çıkardım. Temel A1–A2 kelimeleri, özel adlar ve tek sınavda geçen seyrek alan terimleri bu gruptaydı.
+3. **İki liste.** Filtresiz listeye bütün maddeler adaydı. Diğeri için maddeleri otomatik olarak `keep`, `review` ve `drop` gruplarına ayırdım. Ölçütler CEFR-J 1.5, Octanove C1/C2, NAWL 1.2 ve kelimenin genel İngilizcedeki kullanım sıklığıydı (Zipf). Yalnızca `drop` grubunu çıkardım. Temel A1–A2 kelimeleri, özel adlar ve tek sınavda geçen seyrek alan terimleri bu gruptaydı.
 4. **İlk 1.300 madde.** Bir kelime ne kadar çok farklı sınavda geçiyorsa sıralamada o kadar yukarı çıktı. Eşitlikte önce toplam geçiş sayısına, sonra alfabetik sıraya baktım. İki listeden de ilk 1.300 maddeyi aldım. Yeni sınavda eşleşme ararken bunların önceki kitapçıklarda gördüğüm çekimli biçimlerini de kabul ettim.
 
 | 2022–2026’da eşleşenler | Filtresiz liste | Filtreli liste |
@@ -534,14 +545,18 @@ Bu hesapta okuma parçalarını ASCII ile saydım. 2022–2026 için toplam 4.58
 
 ## Yanlış seçenekler nasıl kuruluyor?
 
-2024–2026 İngilizce YDT’lerinde [sekiz bölümdeki 165 sorunun 660 yanlış seçeneğini](data/celdirici_ozet_2024_2026.csv) bir dil modeliyle sınıflandırdım. Öğrencilerin hangi şıkları işaretlediğini bilmiyoruz. Diyalog sorularının **15’inde de** en az bir seçenek sonraki replikle uyuşmuyordu. Denemede iki seçenek arasında kaldığınızda boşluktan sonraki kişinin neye cevap verdiğini kontrol edin.
+2024–2026 İngilizce YDT’lerinde [sekiz bölümdeki 165 sorunun 660 yanlış seçeneğini](data/celdirici_ozet_2024_2026.csv) dil modelleriyle sınıflandırdım. Her yanlış seçenek için tek bir ana gerekçe seçildi. Öğrencilerin hangi şıkkı neden işaretlediğini bilmiyoruz.
+
+Bir örnek düşünün. “Konsere nasıl gidelim?” sorusuna “Konserden sonra yemek yiyelim mi?” cevabını verirseniz hem soruyu yanıtsız bırakır hem de konuyu değiştirirsiniz. [Sınıflandırmada](data/README.md#yanlış-seçenekler-nasıl-sınıflandırıldı) bunlar iki ayrı etiket. Hangisini öncelediğiniz sayıları değiştiriyor.
+
+İlk sınıflandırmada “sonraki replikle uyuşmuyor” etiketi 15 diyaloğun tamamında en az bir kez kullanıldı. Aynı soruları ilk etiketleri göstermeden Gemini Helium’a verdiğimde bu sayı **12’ye** düştü. [İki değerlendirmede](data/README.md#diyaloglarda-ikinci-bir-kontrol) 60 yanlış seçeneğin 49’u aynı etiketi aldı. Dolayısıyla her diyalogda bu yolla bir şık eleyebileceğinizi söyleyemem.
 
 <details>
 <summary>Sekiz bölümde en sık görülen çeldiriciler</summary>
 
 Model her yanlış seçeneğe bir ana etiket verdi. Bir soruda üç seçenek aynı etiketi aldıysa “Yanlış seçenek” sütununa üç, “Soru” sütununa bir ekledim.
 
-| Bölüm | En sık görülen model etiketi | Yanlış seçenek | Soru | Bölüm geneli · Etiket uyumu |
+| Bölüm | En sık görülen model etiketi | Yanlış seçenek | Soru | Bölümdeki etiket uyumu |
 | --- | --- | ---: | ---: | ---: |
 | Cümle tamamlama | Konu veya anlam bağlantısı kopuyor | 69/96 | 23/24 | 20/20 |
 | Okuma | Metnin desteklemediği bilgi ekleniyor | 70/180 | 37/45 | 33/36 |
@@ -554,9 +569,9 @@ Model her yanlış seçeneğe bir ana etiket verdi. Bir soruda üç seçenek ayn
 
 Örneğin paragraf tamamlamada sonraki cümleyle bağlantının koptuğu **21/60** seçenek **6/15** soruda toplanmış. Konudan sapma daha az seçenekte (**17/60**) ama daha fazla soruda (**8/15**) karşımıza çıkıyor.
 
-**Son sütun nasıl okunur?** Model okuma bölümünde 36 yanlış seçeneği ikinci kez değerlendirdi. Bunların 33’üne ilk seferle aynı etiketi verdi. Bu sütundaki 33/36, okuma bölümünde yeniden incelenen tüm seçenekleri kapsıyor.
+**Son sütun nasıl okunur?** İkinci model, ilk etiketleri görmeden okuma bölümündeki 36 yanlış seçeneği değerlendirdi. İki model 33 seçenekte aynı etiketi verdi. Bu sütundaki 33/36, okuma bölümünde yeniden incelenen tüm seçenekleri kapsıyor.
 
-Sekiz bölümde yeniden değerlendirilen 140 seçeneğin 125’inde etiket aynı kaldı (%89,3). Bu oran modelin kendi içinde ne kadar tutarlı olduğunu gösteriyor. Etiketlerin kaçının doğru olduğunu bilmiyoruz.
+Sekiz bölümden seçilen 35 sorunun 140 yanlış seçeneğinde iki modelin etiketleri **125 kez örtüştü (%89,3)**. Bu bir uyum ölçüsü. İki model aynı hatayı da yapabilir. Kılavuzda örnek olarak geçen iki soruyu [hesaptan çıkarınca](data/README.md#yanlış-seçenekler-nasıl-sınıflandırıldı) uyum %88,6 oluyor.
 
 [Sekiz bölümün özeti](data/celdirici_ozet_2024_2026.csv), [tüm etiketlerin yıllık dağılımı](data/celdirici_dagilimi_2024_2026.csv) ve [okumadaki 180 yanlış seçenek](data/okuma_celdirici_2024_2026.csv).
 
@@ -639,7 +654,9 @@ YDS çözmek YDT puanınızı artırır mı? Burada yararlandığım çalışmal
 
 ## Deneme analizi ve çalışma notları
 
-[Zamanı takip etmek](#süre-nerede-gidiyor) · [İki şık arasında kalmak](#son-iki-seçenek-arasında-kaldığınızda) · [Aynı nette takılmak](#netleriniz-aynı-kalıyorsa) · [Öğretmenler için](#öğretmenler-için)
+- [Süre nerede gidiyor?](#süre-nerede-gidiyor)
+- [Son iki seçenek arasında kaldığınızda](#son-iki-seçenek-arasında-kaldığınızda)
+- [Netleriniz aynı kalıyorsa](#netleriniz-aynı-kalıyorsa)
 
 Son denemenizde yanlış yaptığınız bir soruyu açın. Çözümüne bakmadan önce seçeneği işaretlemenize neden olan kelimelerin altını çizin. Sonra bu kelimelerin karşılığını metinde arayın.
 
@@ -667,13 +684,23 @@ Son iki denemenizde boş bıraktığınız sorulara bakın. Kaçına sıra gelme
 
 Diyelim ki iki denemede de son beş sorunuz boş. Birinde bu sorulara yetişemediniz ve sonradan hepsini çözdünüz. Diğerinde vaktiniz vardı ama paragrafın akışını hangi cümlenin bozduğunu bulamadınız. İlkinde süreyi hangi bölümde harcadığınıza bakın. İkincisinde şüphelendiğiniz cümleyi çıkarıp öncesiyle sonrasını art arda okuyun. İki cümle birbirine nasıl bağlanıyor?
 
-[İngilizce okumak için kitap önerileri](https://englishafl.site/sayfalar/ingilizce-okuma-listesi/) · [EnglishAFL Sözlük](https://sozluk.englishafl.site) · [YDT’ye Nasıl Çalışılır?](https://englishafl.site/sayfalar/ydt-nasil-calisilir/) · [Telegram](https://t.me/s/englishafl)
+Okuma alışkanlığı edinmek için [seviyenize göre bir kitap seçebilir](https://englishafl.site/sayfalar/ingilizce-okuma-listesi/) ve [EnglishAFL Sözlük’te](https://sozluk.englishafl.site) okuyabilirsiniz. [YDT’ye Nasıl Çalışılır?](https://englishafl.site/sayfalar/ydt-nasil-calisilir/) yazısında çalışma önerilerini, [Telegram’da](https://t.me/s/englishafl) yeni kaynakları bulabilirsiniz.
 
 ### Öğretmenler için
 
-1. **Süre farkı parçada mı, sorularda mı?** 2021 ve 2025’in okuma bölümlerinde parçalar arasında 41, seçenekler arasında 498 kelime fark vardı. Öğrenciler her parçaya başlarken, ilk okumayı bitirince ve üçüncü soruyu cevaplayınca saati yazsın. İkinci süreye soru köklerini okumanın ve parçaya geri dönmenin de girdiğini hesaba katın.
-2. **Önce öğrenci anlatsın.** “Parçanın hangi cümlesi size bu seçeneği düşündürdü?” diye sorun. Sonra öğrencinin gerekçesini [2024–2026 çeldirici etiketleriyle](data/celdirici_dagilimi_2024_2026.csv) karşılaştırın. Modelin “metin dışı ekleme” dediği seçeneği öğrenci tek bir kelimeyi yanlış anladığı için işaretlemiş olabilir. Model seçeneği sınıflandırıyor, öğrencinin hatasını ölçmüyor.
-3. **44–63 arasındaki 20 soru için tek bir süre tutun.** Kronometreyi durdurmadan her beş soruda bir geçen süreyi ve boş bırakılan soru sayısını yazın. Sonraki denemede toplam süre aynı kalsa bile sınıfın hangi beşli grupta daha çok duraksadığını görebilirsiniz.
+**Parçalar aynı uzunluktaysa sorular da aynı sürede çözülür mü?** [Okuma dizininden](data/okuma_parcalari_45.csv) 2019’daki Freud (38–40) ve 2018’deki Amazon (41–43) parçalarını bulun. [Kitapçıklardan](#yıllara-göre-ydt-kitapçıkları) ilgili sayfaları açın. İki parça da 182 kelime. Öğrencilerden önce yalnızca parçaları okumalarını, ardından üçer soruyu çözmelerini isteyin. Her aşamanın süresini ayrı kaydetsinler.
+
+| Sınıfta karşılaştırın | Freud | Amazon |
+| --- | ---: | ---: |
+| Parça | 182 kelime | 182 kelime |
+| Soru kökleri ve seçenekler | 193 kelime | 322 kelime |
+| Toplam | 375 kelime | 504 kelime |
+
+Tabloyu göstermeden önce “Hangi parça size daha uzun geldi?” diye sorun. Süreler ikinci aşamada ayrıştıysa öğrencilerden geri dönüp okudukları bir cümleyi ve onları o cümleye götüren seçeneği göstermelerini isteyin. İki parçanın uzunluğu aynı olsa da öğrencilerin konuya ve kelimelere aşinalığı değişebilir.
+
+**Önce öğrenci anlatsın.** “Parçanın hangi cümlesi size bu seçeneği düşündürdü?” diye sorun. Sonra öğrencinin gerekçesini [2024–2026 çeldirici etiketleriyle](data/celdirici_dagilimi_2024_2026.csv) karşılaştırın. Modelin “metin dışı ekleme” dediği seçeneği öğrenci tek bir kelimeyi yanlış anladığı için işaretlemiş olabilir. Model seçeneği sınıflandırıyor, öğrencinin hatasını ölçmüyor.
+
+**44–63 arasındaki 20 soru için tek bir süre tutun.** Kronometreyi durdurmadan her beş soruda bir geçen süreyi ve boş bırakılan soru sayısını yazın. Sonraki denemede toplam süre aynı kalsa bile sınıfın hangi beşli grupta daha çok duraksadığını görebilirsiniz.
 
 ## Başvuru, puan hesabı ve tercihler
 
@@ -719,7 +746,10 @@ DİL puanıyla öğrenci alan başlıca lisans programları şunlardır:
 
 ## Veriler, yöntem ve kaynaklar
 
-[Kelime sayımı](#kelimeleri-nasıl-saydım) · [Resmî kaynaklar](#resmî-kaynaklar) · [Araştırmalar](#araştırmalar) · [Hata bildirimi](#bir-hata-mı-gördünüz) · [Atıf](#lisans-ve-atıf)
+[Kelimeleri nasıl saydım?](#kelimeleri-nasıl-saydım)
+
+- [Resmî kaynaklar](#resmî-kaynaklar) ve [araştırmalar](#araştırmalar)
+- [Hata bildirimi](#bir-hata-mı-gördünüz) ve [atıf bilgileri](#lisans-ve-atıf)
 
 Aralık 2026 itibarıyla 2018–2026 arasında yapılan **9 İngilizce YDT’yi (720 soru)** ve **19 İngilizce YDS’yi (1.520 soru)** inceledim. Her hesapta bu sınavların tamamı yok. Kelime tekrarları için 2022–2026 YDT’lerinin ilk dört sorusunu, çeldiriciler için 2024–2026 YDT’lerinin sekiz bölümünü aldım.
 
@@ -733,7 +763,7 @@ Aralık 2026 itibarıyla 2018–2026 arasında yapılan **9 İngilizce YDT’yi 
 | Kelime ve dil bilgisi | [Kelime tekrarları ve simülasyon](data/kelime_tekrarlari.csv), [Cloze boşlukları](data/cloze_bosluk_turleri.csv), [Bağlaçlar](data/dil_bilgisi_baglac.csv), [Edatlar](data/dil_bilgisi_edat.csv) |
 | Yanlış seçenekler | [Sekiz bölümün özeti](data/celdirici_ozet_2024_2026.csv), [Etiketlerin yıllık dağılımı](data/celdirici_dagilimi_2024_2026.csv), [Okuma çeldiricileri](data/okuma_celdirici_2024_2026.csv) |
 | Kelime benzerliği ve tahmin kuralları | [Çeviri benzerliği ve okuma kestirmeleri](data/ceviri_ve_kisayollar.csv), [Paragraf tutarlılığı](data/paragraf_tutarliligi.csv) |
-| YDT ve YDS | [Okuma karşılaştırması](data/ydt_yds_karsilastirma.csv), [kitapçık bazında hesap](data/README.md#okuma-ortalamalarını-nasıl-kontrol-edebilirsiniz), [Eşit kelime bütçesi](data/ydt_yds_esit_butce.csv) |
+| YDT ve YDS | [Okuma karşılaştırması](data/ydt_yds_karsilastirma.csv), [Oturumlara göre sayımlar](data/okuma_oturumlari.csv), [Ortalama hesabı](data/README.md#okuma-ortalamalarını-nasıl-kontrol-edebilirsiniz), [Eşit kelime bütçesi](data/ydt_yds_esit_butce.csv) |
 
 ### Kelimeleri nasıl saydım?
 
@@ -807,4 +837,4 @@ Verileri ve tabloları **CC BY 4.0** lisansıyla paylaşıyorum. Kaynak göstere
 
 > Kayra (2026). İngilizce YDT Rehberi ve Soru Analizi (2018–2026). EnglishAFL. https://github.com/Kayra0Z/ydt-analiz (CC BY 4.0).
 
-[Soru dağılımına dön](#1den-80e-soru-dağılımı) · [EnglishAFL](https://englishafl.site/)
+[Soru dağılımına dön](#1den-80e-soru-dağılımı)
