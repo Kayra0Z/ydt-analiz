@@ -3,7 +3,8 @@ message: "Bu çalışmadaki verileri veya grafikleri kullanırken lütfen aşağ
 type: dataset
 title: "İngilizce YDT Rehberi ve Soru Analizi (2018–2026)"
 authors:
-  - alias: "Kayra"
+  - family-names: "Yılmaz"
+    given-names: "Kayra"
     affiliation: "EnglishAFL"
     website: "https://englishafl.site"
 repository-code: "https://github.com/Kayra0Z/ydt-analiz"

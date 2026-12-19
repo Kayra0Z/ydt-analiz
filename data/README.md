@@ -4,16 +4,9 @@ Bu klasör, **İngilizce YDT Analizi (2018–2026)** çalışmasının 18 toplu 
 
 > **Telif ve gizlilik notu:** Bu klasörde ÖSYM soru metni, okuma parçası alıntısı veya cevap anahtarı bulunmaz. Tüm dosyalar yalnızca toplu sayısal ölçümlerden ve bu çalışma için yazılmış özgün Türkçe konu başlıklarından oluşur.
 
-## Grafik hazırlarken
-
-- **Kitapçık uzunluğu.** [Yıllık kelime sayıları](yillik_kelime_sayilari.csv) tablosunda her yıl için `toplam_unicode` sütununu kullanın. Bu toplamın dört bileşeni `okuma_parcalari`, `cloze`, `soru_kokleri` ve `tum_secenekler`. Okuma sorularının seçenekleri (`okuma_secenekleri`) zaten `tum_secenekler` içinde. Örneğin 2025’te 976 + 217 + 2.543 + 5.022 = 8.758. Okuma seçeneklerindeki 1.116 kelimeyi bir daha eklemeyin.
-- **Okuma bölümü.** [45 parçanın tablosunda](okuma_parcalari_45.csv) yalnızca parçayı karşılaştırmak için `parca_kelime`, üç soruyu ve seçeneklerini de hesaba katmak için `toplam_set_kelime` sütununu kullanın. Her yıl beş satır var.
-- **YDT ve YDS.** İki sınav için de [aynı karşılaştırma tablosunu](ydt_yds_karsilastirma.csv) kullanın. Buradaki ASCII sayımı ile ana tablodaki Unicode sayımı bazı sözcükleri farklı böler.
-- **Kelime tekrarları.** [Yıllık tabloda](kelime_tekrarlari.csv) son satır beş yılın toplamı. Yılları toplarken bu satırı dışarıda bırakın. Her yılın ilk dört sorusunda 20 seçenek ve dört doğru cevap var. `secenek_yanlis` ve `dogru_yanlis` önceki YDT’lerin herhangi bir yanlış seçeneğinde geçenleri sayar. Sonu `_1_4` ile biten sütunlar aramayı önceki sınavların ilk dört sorusuyla sınırlar. `_yalniz_yanlis` ise önceki sınavlarda yanlış seçenekler dışında hiç geçmeyenleri sayar. Bu gruplar örtüşür.
-
 ## Ortak sayım kuralları
 
-- **NFKC Unicode sayımı:** YDT kitapçık uzunlukları, bölüm metin anatomisi, Cloze uzunlukları ve 45 okuma parçası dizini `[^\W\d_]+(?:['’-][^\W\d_]+)*` düzenli ifadesiyle NFKC normalizasyonu sonrası sayılmıştır. Ortak parçalar bir kez, çevirilerin yalnız İngilizce tarafı (EN→TR kök, TR→EN seçenekler) alınmış; yönergeler ve Romen rakamları (I–V) çıkarılmıştır.
+- **NFKC Unicode sayımı:** YDT kitapçık uzunlukları, bölümlerin uzunlukları, Cloze uzunlukları ve 45 okuma parçası dizini `[^\W\d_]+(?:['’-][^\W\d_]+)*` düzenli ifadesiyle NFKC normalizasyonu sonrası sayılmıştır. Ortak parçalar bir kez, çevirilerin yalnız İngilizce tarafı (EN→TR kök, TR→EN seçenekler) alınmış; yönergeler ve Romen rakamları (I–V) çıkarılmıştır.
 - **Yapısal olarak bulunmayan bileşenler:** `bolum_metin_yapisi.csv` dosyasında yapısal olarak o bölümde yer almayan bileşenler (ör. EN→TR çeviride İngilizce seçenekler, TR→EN çeviride İngilizce kökler, anlam bozan cümlede Romen rakamlı seçenekler, Cloze testinde ayrı soru kökleri) `0` değil boş hücre (`""`) ile gösterilir.
 - **ASCII karşılaştırması:** YDT–YDS okuma karşılaştırması ve 1.300 kelimelik tarihsel simülasyon orijinal ASCII sayımını (`[A-Za-z]+(?:['’-][A-Za-z]+)*`) kullanır. Dokuz yıllık YDT toplamında Unicode–ASCII farkı `-31` kelimedir (`yillik_kelime_sayilari.csv` içinde her iki sütun birlikte verilir).
 - **Ortak anahtarlar ve ondalık ayracı:** Bölümler arası eşleştirme için `bolum_kodu` (18 alt bölüm) ve `grup_kodu` (11 geniş grup) kullanılır. CSV dosyalarında ondalık ayracı nokta (`.`) olarak yazılır; oranlar pay ve payda sütunlarıyla ayrı saklanır.
@@ -23,7 +16,7 @@ Bu klasör, **İngilizce YDT Analizi (2018–2026)** çalışmasının 18 toplu 
 | Tablo | Dosya | Satır | İçerik ve temel sütunlar |
 | :---: | :--- | ---: | :--- |
 | T01 | `sinav_yapisi.csv` | 18 | 1–80 YDT bölüm sırası, soru sayısı (`ydt_soru`), pay (`ydt_pay_pct`) ve YDS karşılığı (`yds_soru`). 9 YDT ve 19 YDS kitapçığının tamamında sabit. |
-| T02 | `bolum_metin_yapisi.csv` | 11 | 11 geniş YDT bölümünün 9 yıllık ve soru başına İngilizce metin anatomisi (`soru_basi_ortak`, `soru_basi_kok`, `soru_basi_secenek`, `soru_basi_toplam`, `soru_basi_ortanca`, `secenek_yayilim_ortanca`, `yapi_notu`). |
+| T02 | `bolum_metin_yapisi.csv` | 11 | 11 geniş YDT bölümünün 9 yıllık ve soru başına İngilizce kelime sayıları (`soru_basi_ortak`, `soru_basi_kok`, `soru_basi_secenek`, `soru_basi_toplam`, `soru_basi_ortanca`, `secenek_yayilim_ortanca`, `yapi_notu`). |
 | T03 | `cloze_bosluk_turleri.csv` | 10 | 2018–2026 yıllık Cloze testi parça/seçenek kelime sayıları ve 5 boşluklu sabit yapı (`fiil_yapisi`, `edat`, `edat_obegi`, `baglac`, `kelime`, `phrasal_verb`) + toplam satırı. |
 | T04 | `celdirici_ozet_2024_2026.csv` | 8 | 2024–2026 YDT’lerinde model kodlamalı 8 bölümün önde gelen çeldirici etiketi, seçenek pay/paydası (`secenek_n`, `secenek_toplam`), etkilenen soru ve ikinci geçiş uyumu (`uyum_n`, `uyum_toplam`). |
 | T04 | `celdirici_dagilimi_2024_2026.csv` | 40 | 2024–2026 YDT’lerinde 8 bölümdeki 660 yanlış seçeneğin tüm birincil model etiketleri, yıllık dağılımları (`yil_2024`–`yil_2026`) ve uyum sayıları. |
@@ -52,7 +45,7 @@ Bu klasör, **İngilizce YDT Analizi (2018–2026)** çalışmasının 18 toplu 
 
 ## Yanlış seçenekler nasıl sınıflandırıldı?
 
-[Özet tabloda](celdirici_ozet_2024_2026.csv) 2024–2026 YDT’lerinin 21–75. sorularını inceledim. Her soruda cevap anahtarındaki seçeneği ayırdım. Diğer dört seçenek için dil modeli, sorunun türüne göre aşağıdaki ölçütlerden birini ana gerekçe olarak seçti. Bir seçenek birden çok açıdan sorunlu olsa da [dağılım tablosunda](celdirici_dagilimi_2024_2026.csv) yalnızca ana etiketi saydım.
+[Özet tabloda](celdirici_ozet_2024_2026.csv) 2024–2026 YDT’lerinin 21–75. sorularını inceledim. Her soruda cevap anahtarındaki seçeneği ayırdım. Diğer dört seçenek için yapay zekâ, sorunun türüne göre aşağıdaki ölçütlerden birini ana gerekçe olarak seçti. Bir seçenek birden çok açıdan sorunlu olsa da [dağılım tablosunda](celdirici_dagilimi_2024_2026.csv) yalnızca ana etiketi saydım.
 
 | Bölüm | Model hangi ayrımları yaptı? |
 | --- | --- |
@@ -113,4 +106,4 @@ T11’de yıllık değerleri toplamadan önce yuvarlamadım.
 
 ## Kaynak ve lisans
 
-Kayra ([EnglishAFL](https://englishafl.site)). Veri ve tablolar **CC BY 4.0** ile paylaşılmıştır; kaynak gösterilerek ve değişiklik yapıldıysa belirtilerek kullanılabilir.
+Kayra Yılmaz ([EnglishAFL](https://englishafl.site)). Veri ve tablolar **CC BY 4.0** ile paylaşılmıştır; kaynak gösterilerek ve değişiklik yapıldıysa belirtilerek kullanılabilir.

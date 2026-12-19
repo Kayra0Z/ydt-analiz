@@ -12,5 +12,5 @@ soru_araligi,bolum_kodu,olcut_kodu,olcut_tr,ydt_deger,ydt_payda,yds_deger,yds_pa
 29-43,reading_comprehension,rc_choices_longer_than_passage,15 seçeneğin parçadan uzun olduğu okuma setleri,19,45,,,parca,19 uzun; 1 eşit (2020 Q38–40); 25 kısa
 44-48,dialogue_completion,dlg_after_blank_turn,Boşluktan sonra en az bir konuşma sırası bulunması,43,45,,,soru,25 sondan bir önceki; 18 daha erken; 2 en sonda
 59-63,paragraph_completion,pc_blank_middle,Boşluğun paragraf ortasında olması,44,45,,,soru,1 soruda boşluk başta; 0 soruda sonda
-76-80,irrelevant_sentence,irr_paragraph_min,Anlam bozan cümlede en kısa paragraf,71,,,,kelime,"45 soru (225 cümle); ortanca 100, ortalama 102.9 kelime"
+76-80,irrelevant_sentence,irr_paragraph_min,Anlam bozan cümlede en kısa paragraf,71,,,,kelime,"45 soru (225 cümle), ortalama 102,9 kelime"
 76-80,irrelevant_sentence,irr_paragraph_max,Anlam bozan cümlede en uzun paragraf,138,,,,kelime,Cümle uzunluğu ortanca 20 (9–45 kelime)

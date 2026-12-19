@@ -88,7 +88,7 @@ class Plate:
         self.label(LEFT, 99, subtitle, 13, INK_MUTED)
         self.bar(LEFT, height - 41, RIGHT - LEFT, 1, AXIS)
         self.label(LEFT, height - 21, "englishafl.site", 11, INK_MUTED, bold=True)
-        self.label(RIGHT, height - 21, "Kayra   /   CC BY 4.0", 11, INK_MUTED, align="right")
+        self.label(RIGHT, height - 21, "Kayra", 11, INK_MUTED, align="right")
 
     def label(self, x, y, text, size=14, color=INK, *, align="left", bold=False, serif=False):
         self.ax.text(x, y, text, va="center", ha=align, color=color, fontsize=size,
@@ -121,31 +121,29 @@ def chart_01_booklet_length(data_dir: Path, out_dir: Path):
         ("Okuma ve cloze parçaları", period("okuma_parcalari", "cloze"), SLATE),
     ]
     total = late - early
-    p = Plate(442, "İNGİLİZCE YDT   /   2018–2026", f"Kitapçık başına {fmt_tr(total)} ek kelime",
-              "Bir sınavdaki ortalama İngilizce kelime sayısı")
-    for x, label, value in [(LEFT, "2018–2023", early), (220, "2024–2026", late)]:
-        p.label(x, 139, label, 13, INK_MUTED)
-        p.label(x, 168, fmt_tr(value), 28, serif=True, bold=True)
-    p.label(160, 165, "→", 24, INK_MUTED)
-    p.label(LEFT, 218, "Artış nereden geliyor?", 16, bold=True)
-    x = LEFT
+    p = Plate(482, "İNGİLİZCE YDT   /   2018–2026", "YDT kitapçığı ne kadar uzadı?",
+              "Sınav başına ortalama İngilizce kelime sayısı")
+    for x, label, value in [(100, "2018–2023", early), (300, "2024–2026", late)]:
+        p.label(x, 140, label, 13, INK_MUTED, align="center")
+        p.label(x, 169, fmt_tr(value), 27, serif=True, bold=True, align="center")
+    p.label(200, 166, "→", 22, INK_MUTED, align="center")
+    p.bar(LEFT, 202, RIGHT - LEFT, 1, GRID)
+    p.label(LEFT, 228, f"{fmt_tr(total)} kelimelik artışın dağılımı", 16, bold=True)
     for i, (name, (a, b), color) in enumerate(parts):
-        width = (RIGHT - LEFT) * (b - a) / total
-        p.bar(x, 250, width, 23, color)
-        x += width
-        y = 288 + 35 * i
-        p.bar(LEFT, y, 10, 10, color)
-        p.label(42, y, name)
-        p.label(294, y, "+" + fmt_tr(b - a, 1), align="right", bold=True)
-        p.label(RIGHT, y, "%" + fmt_tr(100 * (b - a) / total, 1), align="right", color=color, bold=True)
-    p.label(LEFT, 383, "Yuvarlama nedeniyle yüzdelerin toplamı %100’ü aşabilir.", 11, INK_MUTED)
+        y = 268 + i * 57
+        p.label(LEFT, y, name, 13, bold=True)
+        p.label(299, y, "+" + fmt_tr(b - a, 1), 13, align="right")
+        p.label(RIGHT, y, "%" + fmt_tr(100 * (b - a) / total, 1), 13, align="right", color=color, bold=True)
+        p.bar(LEFT, y + 18, RIGHT - LEFT, 8, GRID)
+        p.bar(LEFT, y + 18, (RIGHT - LEFT) * (b - a) / total, 8, color)
+    p.label(LEFT, 425, "Yuvarlama nedeniyle yüzdelerin toplamı %100’ü aşabilir.", 11, INK_MUTED)
     p.save(out_dir, "01-kitapcik-uzunlugu")
 
 
 def chart_02_section_anatomy(data_dir: Path, out_dir: Path):
     rows = load_csv(data_dir, "bolum_metin_yapisi.csv")
-    p = Plate(650, "İNGİLİZCE YDT   /   2018–2026", "Soru başına kelime sayısı",
-              "Dokuz sınavın ortalaması, İngilizce kelime sayısı")
+    p = Plate(650, "İNGİLİZCE YDT   /   2018–2026", "Bir soruda kaç kelime var?",
+              "Soru kökü, seçenekler ve varsa parçanın payı")
     values = {r["grup_kodu"]: float(r["soru_basi_toplam"]) for r in rows}
     names = {"irrelevant_sentence": "Anlam bütünlüğünü bozan cümle",
              "translation_en_tr": "İngilizceden Türkçeye", "translation_tr_en": "Türkçeden İngilizceye"}
@@ -160,7 +158,7 @@ def chart_02_section_anatomy(data_dir: Path, out_dir: Path):
         p.label(RIGHT, y, fmt_tr(values[key], 1), 14, color, align="right", bold=True)
         p.bar(LEFT, y + 14, 300 * values[key] / max(values.values()), 6, color)
     p.label(LEFT, 477, "Çeviride yalnızca İngilizce kısımlar", 13, INK_MUTED, bold=True)
-    p.label(LEFT, 590, "Ortak parçalar sorulara eşit paylaştırıldı.", 12, INK_MUTED)
+    p.label(LEFT, 590, "Ortak metni soru sayısına böldüm.", 12, INK_MUTED)
     p.save(out_dir, "02-bolum-metin-yapisi")
 
 
@@ -171,8 +169,8 @@ def chart_03_reading_sets(data_dir: Path, out_dir: Path):
     words = int(pair[0]["parca_kelime"])
     if words != int(pair[1]["parca_kelime"]):
         raise ValueError("Selected passages must have equal word counts")
-    p = Plate(467, "İNGİLİZCE YDT   /   OKUMA", f"İki parça da {words} kelime",
-              f"Sorular ve şıklarla fark {second - first} kelimeye çıkıyor.")
+    p = Plate(467, "İNGİLİZCE YDT   /   OKUMA", f"İki okuma parçası da {words} kelime",
+              f"Üç soru ve şıkları eklenince fark {second - first} kelime.")
     fields = ["parca_kelime", "uc_kok_kelime", "onbes_secenek_kelime"]
     colors = [SLATE, "#a68653", ACCENT]
     for i, (row, title) in enumerate(zip(pair, ("Freud ve rüyalar", "Amazon’da ormansızlaşma"))):
@@ -200,8 +198,8 @@ def chart_03_reading_sets(data_dir: Path, out_dir: Path):
 
 def chart_04_translation_similarity(data_dir: Path, out_dir: Path):
     rows = load_csv(data_dir, "ceviri_ve_kisayollar.csv")
-    p = Plate(498, "İNGİLİZCE YDT   /   2018–2026", "Çeviri şıkları ne kadar benzer?",
-              "İki seçenekteki farklı kelimelerin yüzde kaçı ortak?")
+    p = Plate(498, "İNGİLİZCE YDT   /   2018–2026", "Çeviri şıklarında ortak kelimeler",
+              "İki şıkta geçen kelimelerin yüzde kaçı ortak?")
     p.label(132, 139, "Türkçe", 13, SLATE, align="right", bold=True)
     p.label(RIGHT, 139, "İngilizce", 13, ACCENT, align="right", bold=True)
     for i, row in enumerate(rows):
@@ -221,11 +219,11 @@ def chart_04_translation_similarity(data_dir: Path, out_dir: Path):
 
 def chart_05_ydt_vs_yds(data_dir: Path, out_dir: Path):
     rows = load_csv(data_dir, "ydt_yds_karsilastirma.csv")
-    p = Plate(500, "İNGİLİZCE   /   2018–2026", "YDT ve YDS’de okuma yükü",
-              "Dokuz yılın ortalaması, İngilizce kelime sayısı")
+    p = Plate(500, "İNGİLİZCE   /   2018–2026", "YDT ve YDS’de okuma soruları",
+              "2018–2026 ortalaması, İngilizce kelime sayısı")
     for y, field, label, note in [
         (143, "parca_ort", "Bir okuma parçası", "YDT’de 45, YDS’de 95 parça"),
-        (303, "soru_basi", "Bir okuma sorusu", "Parça, soru kökleri ve seçenekler birlikte"),
+        (303, "soru_basi", "Soru başına düşen kelime sayısı", "Parça ve soruların toplamı, soru sayısına bölündü."),
     ]:
         p.label(LEFT, y, label, 16, bold=True)
         p.label(LEFT, y + 23, note, 12.5, INK_MUTED)
