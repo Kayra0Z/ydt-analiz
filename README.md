@@ -12,6 +12,8 @@ Bu rehber için dokuz sınavdaki 720 soruyu tek tek inceledim. Parçalarla seçe
 - [Başvuru, puan hesabı ve tercihler](#başvuru-puan-hesabı-ve-tercihler)
 - [Çıkmış sorular (PDF)](#yıllara-göre-ydt-kitapçıkları) ve [veriler (Excel ve CSV)](#veriler-yöntem-ve-kaynaklar)
 
+> Bu repo, gerçek YDT metinlerinin bolca AI kullanımıyla analiz edilmesiyle hazırlandı. Bu bir referans kaynağı, veriler ve sunum kafa karıştırıcı olabilir, sitemizde [bu analizi baz alarak yazdığım daha anlaşılabilir yazılar](https://englishafl.site/ydt-yds-kaynaklari/) var.
+
 ## YDT’de dikkat çeken dört bulgu
 
 - [Kitapçıklar ne kadar uzadı?](#ydt-kitapçıkları-ne-kadar-uzadı) 2024–2026’da önceki altı yıla göre sınav başına ortalama **1.190 İngilizce kelime** eklendi. Artışın üçte ikisi seçeneklerden geldi.
