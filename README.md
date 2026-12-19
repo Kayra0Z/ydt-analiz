@@ -832,10 +832,6 @@ Kitapçıklarla ilgili sayılar kendi ölçümlerim. Aşağıdaki çalışmalar 
 - Rupp, A. A., Garcia, P., & Jamieson, J. (2001). [*Combining Multiple Regression and CART To Understand Difficulty in Second Language Reading and Listening Comprehension Test Items*](https://eric.ed.gov/?id=EJ656670). *International Journal of Testing*, ERIC EJ656670.
 - Gelen, İ., & Çakır, K. (2025). [*An Examination of the Compatibility of the English Language Teaching Program Outcomes in Türkiye with the Foreign Language Test (YDT) in Terms of Various Variables*](https://dergipark.org.tr/tr/download/article-file/5114393#page=14). *Journal of Language Research (JLR)*, 9(2). DOI: `10.51726/jlr.1756382`. (14. sayfadaki tablo, 2020–2023 sınavları ile ders kitaplarının karşılaştırılmasındaki kategorileri gösteriyor.)
 
-### Bir hata mı gördünüz?
-
-Bir soruyu farklı yorumladıysanız [buradan yazabilirsiniz](https://github.com/Kayra0Z/ydt-analiz/issues). Sınav yılını, soru numarasını ve hangi noktada ayrıldığımızı belirtmeniz yeterli. Bir tabloda hata bulduysanız dosyanın adını ve ilgili satırı da ekleyin.
-
 ### Lisans ve atıf
 
 Verileri ve tabloları **CC BY 4.0** lisansıyla paylaşıyorum. Kaynak göstererek ve varsa yaptığınız değişiklikleri belirterek kullanabilirsiniz. Dosyalarda ÖSYM’ye ait soru metinleri, okuma parçaları veya cevap anahtarları yer almıyor.
