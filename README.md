@@ -217,7 +217,7 @@ Parçaya göre hangisini söyleyebilirsiniz?
 
 </details>
 
-2024–2026 YDT’lerinde yapay zekâ, okuma bölümündeki 180 yanlış seçeneğin 70’ini “metnin desteklemediği bir bilgi ekleme” diye sınıflandırdı. En sık görülen bu etikete **45 sorunun 37’sinde** rastladım. Bu sayılardan öğrencilerin hangi hataları ne sıklıkla yaptığını çıkaramayız. ([Veri](data/okuma_celdirici_2024_2026.csv))
+2024–2026’daki **45 okuma sorusunun 37’sinde**, metinde olmayan bir bilgi ekleyen en az bir yanlış şık var. Bu sayılardan öğrencilerin hangi hataları ne sıklıkla yaptığını çıkaramayız. ([Veri](data/okuma_celdirici_2024_2026.csv))
 
 <details>
 <summary>45 parçanın tamamı hangi konulardaydı?</summary>
@@ -294,7 +294,7 @@ Metro önerisinden sonra. Ece’nin son sözü taksiye de uyabilirdi. Burada ara
 
 45 diyaloğun 43’ünde boşluktan sonra en az bir replik daha vardı. İki cevap da önceki soruya uyuyorsa bir sonraki sözü sırayla ikisinin ardından okuyun. Konser örneğinde belirleyici ipucu park yeriyle ilgili cümleydi. ([Veri](data/bolum_ic_yapilari.csv))
 
-2024–2026’daki 15 diyalogda yapay zekâ ilk incelemede 60 yanlış seçeneğin 31’ini “sonraki replikle uyuşmuyor” diye sınıflandırdı. Bir seçeneğin birden fazla kusuru olabilir. [Aynı seçenekler tekrar değerlendirildiğinde ne değişti?](#yanlış-seçenekler-nasıl-kuruluyor)
+2024–2026’daki 15 diyalogda 60 yanlış seçeneğin 31’i önceki söze uyuyor ama sonraki replikle uyuşmuyor. İkinci bir incelemede bu sayı 24 çıktı, yani her soruda bu yolla şık eleyemezsiniz. ([Ayrıntılar](data/README.md#diyaloglarda-ikinci-bir-kontrol))
 
 ### 49–53. sorular: Anlamca en yakın cümle (Restatement)
 
@@ -577,35 +577,31 @@ Bu hesapta önceki sınavlarda karşılaştığım çekimli biçimleri de kabul 
 
 ## Yanlış seçenekler nasıl kuruluyor?
 
-2024–2026 İngilizce YDT’lerinde sekiz bölümdeki 165 sorunun 660 yanlış seçeneğini yapay zekâyla sınıflandırdım. Her yanlış seçenek için tek bir ana gerekçe seçildi. Öğrencilerin hangi şıkkı neden işaretlediğini bilmiyoruz. ([Veri](data/celdirici_ozet_2024_2026.csv))
+2024–2026 YDT’lerindeki 660 yanlış seçeneği neden yanlış olduklarına göre ayırınca şöyle bir tablo çıkıyor:
 
-Bir örnek düşünün. “Konsere nasıl gidelim?” sorusuna “Konserden sonra yemek yiyelim mi?” cevabını verirseniz hem soruyu yanıtsız bırakır hem de konuyu değiştirirsiniz. Sınıflandırmada bunlar iki ayrı etiket. Hangisini öncelediğiniz sayıları değiştiriyor.
+- **Okuma:** 180 yanlış seçeneğin 70’i metinde olmayan bir bilgi ekliyor.
+- **Cümle tamamlama:** 96 yanlış seçeneğin 69’unda konu veya anlam bağlantısı kopuyor.
+- **Diyalog:** 60 yanlış seçeneğin 31’i önceki söze uyuyor ama sonrakine uymuyor.
 
-İlk sınıflandırmada “sonraki replikle uyuşmuyor” etiketi 15 diyaloğun tamamında en az bir kez kullanıldı. Aynı soruları ilk etiketleri göstermeden Gemini Helium’a verdiğimde bu sayı **12’ye** düştü. İki değerlendirmede 60 yanlış seçeneğin 49’u aynı etiketi aldı. Dolayısıyla her diyalogda bu yolla bir şık eleyebileceğinizi söyleyemem. [İki sınıflandırmanın karşılaştırması](data/README.md#diyaloglarda-ikinci-bir-kontrol)
+Bir şık birden fazla nedenle yanlış olabilir, burada her biri için tek bir ana neden sayıldı. “Konsere nasıl gidelim?” sorusuna “Konserden sonra yemek yiyelim mi?” cevabını verirseniz hem soruyu yanıtsız bırakır hem de konuyu değiştirirsiniz. Öğrencilerin hangi şıkkı neden işaretlediğini bu sayılardan bilemeyiz. ([Veri](data/celdirici_ozet_2024_2026.csv), [Nasıl sınıflandırıldı?](data/README.md#yanlış-seçenekler-nasıl-sınıflandırıldı))
 
 <details>
 <summary>Sekiz bölümde en sık görülen çeldiriciler</summary>
 
-Tablonun son sütunu ilk çalışmada iki yapay zekânın ayrı ayrı değerlendirdiği 35 soruya ait. Diyalog satırındaki 10/12, bu örneklemdeki üç sorunun 12 yanlış seçeneğini kapsıyor. Yukarıdaki 49/60 ise daha sonra 15 diyaloğun tamamıyla yaptığım karşılaştırma.
+Bir soruda üç seçenek aynı nedenle yanlışsa “Yanlış seçenek” sütununa üç, “Soru” sütununa bir ekledim.
 
-Model her yanlış seçeneğe bir ana etiket verdi. Bir soruda üç seçenek aynı etiketi aldıysa “Yanlış seçenek” sütununa üç, “Soru” sütununa bir ekledim.
-
-| Bölüm | En sık görülen model etiketi | Yanlış seçenek | Soru | Bölümdeki etiket uyumu |
-| --- | --- | ---: | ---: | ---: |
-| Cümle tamamlama | Konu veya anlam bağlantısı kopuyor | 69/96 | 23/24 | 20/20 |
-| Okuma | Metnin desteklemediği bilgi ekleniyor | 70/180 | 37/45 | 33/36 |
-| Diyalog | Sonraki replikle uyuşmuyor | 31/60 | 15/15 | 10/12 |
-| Anlamca en yakın cümle | Bağlacın kurduğu ilişki değişiyor | 17/60 | 10/15 | 10/12 |
-| Duruma uygun düşen ifade | İletişim amacı bozuluyor | 23/60 | 9/15 | 13/16 |
-| Paragraf tamamlama | Sonraki cümleyle bağlantı kopuyor | 21/60 | 6/15 | 12/12 |
-| İngilizceden Türkçeye çeviri | Özne değişiyor | 20/72 | 12/18 | 13/16 |
-| Türkçeden İngilizceye çeviri | Bağlaç veya yan cümle değişiyor | 30/72 | 16/18 | 14/16 |
+| Bölüm | En sık görülen neden | Yanlış seçenek | Soru |
+| --- | --- | ---: | ---: |
+| Cümle tamamlama | Konu veya anlam bağlantısı kopuyor | 69/96 | 23/24 |
+| Okuma | Metnin desteklemediği bilgi ekleniyor | 70/180 | 37/45 |
+| Diyalog | Sonraki replikle uyuşmuyor | 31/60 | 15/15 |
+| Anlamca en yakın cümle | Bağlacın kurduğu ilişki değişiyor | 17/60 | 10/15 |
+| Duruma uygun düşen ifade | İletişim amacı bozuluyor | 23/60 | 9/15 |
+| Paragraf tamamlama | Sonraki cümleyle bağlantı kopuyor | 21/60 | 6/15 |
+| İngilizceden Türkçeye çeviri | Özne değişiyor | 20/72 | 12/18 |
+| Türkçeden İngilizceye çeviri | Bağlaç veya yan cümle değişiyor | 30/72 | 16/18 |
 
 Örneğin paragraf tamamlamada sonraki cümleyle bağlantının koptuğu **21/60** seçenek **6/15** soruda toplanmış. Konudan sapma daha az seçenekte (**17/60**) ama daha fazla soruda (**8/15**) karşımıza çıkıyor.
-
-**Son sütun nasıl okunur?** İkinci model, ilk etiketleri görmeden okuma bölümündeki 36 yanlış seçeneği değerlendirdi. İki model 33 seçenekte aynı etiketi verdi. Bu sütundaki 33/36, okuma bölümünde yeniden incelenen tüm seçenekleri kapsıyor.
-
-Sekiz bölümden seçilen 35 sorunun 140 yanlış seçeneğinde iki modelin etiketleri **125 kez örtüştü (%89,3)**. Bu bir uyum ölçüsü. İki model aynı hatayı da yapabilir. Sınıflandırma yönergesinde örnek olarak geçen iki soruyu hesaptan çıkarınca uyum %88,6 oluyor. [Sınıflandırma yöntemi](data/README.md#yanlış-seçenekler-nasıl-sınıflandırıldı)
 
 </details>
 
@@ -756,6 +752,8 @@ YDT’ye hangi dilden girerseniz girin DİL başarı sıralaması ortak. Ancak h
 ## Veriler, yöntem ve kaynaklar
 
 Aralık 2026 itibarıyla 2018–2026 arasında yapılan **9 İngilizce YDT’yi (720 soru)** ve **19 İngilizce YDS’yi (1.520 soru)** inceledim. Her hesapta bu sınavların tamamı yok. Kelime tekrarları için 2022–2026 YDT’lerinin ilk dört sorusunu, çeldiriciler için 2024–2026 YDT’lerinin sekiz bölümünü aldım.
+
+Yanlış seçenekler, her bölüm için belirlenen ölçütlere göre yapay zekâ yardımıyla etiketlendi.
 
 [10 sekmeli Excel çalışma kitabı](ydt-analiz-2018-2026.xlsx), [veri sözlüğü](data/README.md) ve aşağıdaki 20 CSV dosyasının tamamı ücretsizdir.
 
