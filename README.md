@@ -739,7 +739,7 @@ Diploma notunuz 80 ise OBP’niz 400, katkısı **48 puan**.
 
 Katsayı yarıya düştüğünde 80 diploma notunun katkısı 48 yerine **24 puan** olur. Mezuniyetle ilgili istisnalar için [2026 YKS Kılavuzu’ndaki OBP bölümüne](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/basvuru_kilavuz06022026.pdf#page=37) bakın.
 
-**Başarı sıranız** diğer adaylar arasında kaçıncı olduğunuzu gösterir. Özellikle öğretmenlik programlarında aranan başarı sırası koşuluna tercih yapacağınız yılın [ÖSYM kılavuzundan](https://www.osym.gov.tr/TR,8832/yks-yuksekogretim-kurumlari-sinavi.html) bakın.
+**Başarı sıranız** diğer adaylar arasında kaçıncı olduğunuzu gösterir. Özellikle öğretmenlik programlarında aranan başarı sırası koşuluna tercih yapacağınız yılın [ÖSYM kılavuzundan](https://www.osym.gov.tr/SinavGrubu/Index/2) bakın.
 
 ### Dilden hangi bölümleri tercih edebilirsiniz?
 
@@ -817,7 +817,7 @@ En yüksek puan 2019’da çıktı (7/15). En uzun seçeneğin puanı dokuz yıl
 
 - [2018–2026 İngilizce YDT kitapçıkları ve cevap anahtarları](#yıllara-göre-ydt-kitapçıkları)
 
-- [ÖSYM YKS sayfası](https://www.osym.gov.tr/TR,8832/yks-yuksekogretim-kurumlari-sinavi.html): Başvuru, sınav, puan hesabı ve tercih koşulları için ilgili yılın kılavuzları.
+- [ÖSYM YKS sayfası](https://www.osym.gov.tr/SinavGrubu/Index/2): Başvuru, sınav, puan hesabı ve tercih koşulları için ilgili yılın kılavuzları.
 - [YÖK Atlas](https://yokatlas.yok.gov.tr/): Lisans programları, kontenjanlar ve geçmiş yılların yerleştirme bilgileri.
 
 ### Araştırmalar

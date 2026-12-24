@@ -1,6 +1,6 @@
 # Veri Dosyaları Sözlüğü (`data/`)
 
-Bu klasör, **İngilizce YDT Analizi (2018–2026)** çalışmasının 18 toplu sayısal tablosunu makinece okunabilir UTF-8 CSV biçiminde sunar. Aynı tabloların biçimlendirilmiş 10 sekmeli Excel sürümü üst klasördeki `ydt-analiz-2018-2026.xlsx` çalışma kitabındadır.
+Bu klasör, **İngilizce YDT Analizi (2018–2026)** çalışmasının 20 toplu sayısal tablosunu makinece okunabilir UTF-8 CSV biçiminde sunar. Aynı tabloların biçimlendirilmiş 10 sekmeli Excel sürümü üst klasördeki `ydt-analiz-2018-2026.xlsx` çalışma kitabındadır.
 
 > **Telif ve gizlilik notu:** Bu klasörde ÖSYM soru metni, okuma parçası alıntısı veya cevap anahtarı bulunmaz. Tüm dosyalar yalnızca toplu sayısal ölçümlerden ve bu çalışma için yazılmış özgün Türkçe konu başlıklarından oluşur.
 
